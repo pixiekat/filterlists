@@ -1,5 +1,8 @@
 #!/bin/bash
 
+# @deprecated: use create_list.sh instead. This script is kept for historical reference only.
+#  - to be removed in a future release.
+
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 OUTPUT="$SCRIPT_DIR/../merged_blocklist.txt"
 TMPFILE=$(mktemp)
