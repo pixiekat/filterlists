@@ -1,0 +1,50 @@
+! Title: Pixiekat's Mega Block List (Router)
+! Version: 2026-10-23T14:44:08Z
+! Expires: 14 days
+! Homepage: https://codeberg.org/pixiekat/filterlists
+! Description: Pixiekat's merged block list for AdGuard Home (router recipe)
+
+! ===========================================================================
+! Source list: 💸 Anti-'Insane religious preachers' List
+! Provided by: https://github.com/DandelionSprout/adfilt/blob/master/Wiki/General-info.md#-english
+! Fetched from: https://raw.githubusercontent.com/DandelionSprout/adfilt/refs/heads/master/Sensitive%20lists/AntiPreacherList.txt
+! Upstream header removed on merge; all credit to the original author.
+! ===========================================================================
+! Note: Almost all entries were moved to https://raw.githubusercontent.com/DandelionSprout/adfilt/refs/heads/master/Sensitive%20lists/TabloidRemover.txt on 30 May 2026. I am trying to figure out what to do with the remaining few.
+
+# ——— UFOlogist insane preachers ———
+connectingconsciousness.org
+simonparkes.org
+legendarytimes.com
+ufoholic.com
+
+# ——— Hindu insane preachers ———
+vhp.org
+hinduhelpline.com
+abvp.org
+
+# ——— New Age insane preachers ———
+synergisticuniverse.com
+bodysoulspiritexpo.com
+wordmagicglobal.com
+
+# ——— Jewish insane preachers ———
+tabletmag.com
+ravberland.com
+
+# ——— Islamic insane preachers ———
+islamicexorcism.wordpress.com
+divinedreams.co
+
+# ——— Holistic insane preachers ———
+naturalnews.com
+
+# ——— Buddhist insane preachers ———
+aleph.to
+
+# ——— Insane preachers for other religions ———
+# None at the moment. Help is wanted and appreciated, especially for religions that currently have no entries in this list.
+# In particular, it turned out to be far more difficult than expected to find non-state-sponsored Muslim insane preachers than I expected, even ones from the Middle East or central Asia.
+
+# ——— Entries for uBlock Origin and AdGuard ———
+

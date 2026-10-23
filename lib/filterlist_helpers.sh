@@ -49,20 +49,17 @@
 # inconsistent about "Last modified" vs "Last Modified".
 FILTERLIST_META_KEYS='Title|Description|Expires|Homepage|Redirect|Version|Last[ -]modified|Last[ -]updated|Diff-Path|Diff-Expires|Diff-Name|Checksum'
 
-# ---------------------------------------------------------------------------
-# read_meta_value <file> <key-regex>
-#
-# Echo the value of the first "! Key: value" line in <file>, or nothing if the
-# key is absent. Used to build the credit banner before we throw the header
-# away.
-# ---------------------------------------------------------------------------
+# read_meta_value <file> <key>
+# Prints the value of a list header like "! Title: Foo" or "# Title: Foo".
+# Adblock-format lists use "!" comments; hosts/domain lists (like HaGeZi's)
+# use "#". Prints nothing (and still succeeds) if the key isn't present.
 read_meta_value() {
   local file="$1" key="$2"
-
-  # -m1 stops at the first hit; the sed strips "! Key:" and any padding, and
-  # the trailing sed drops carriage returns from CRLF-formatted upstreams.
-  grep -m1 -iE "^![[:space:]]*(${key})[[:space:]]*:" "$file" \
-    | sed -E "s/^![[:space:]]*(${key})[[:space:]]*:[[:space:]]*//I" \
+  # [!#] matches either comment style.
+  # The { ...; } group lets us forgive grep's "no match" exit code (1)
+  # while still failing on real errors like an unreadable file (exit 2).
+  { grep -m1 -iE "^[!#][[:space:]]*(${key})[[:space:]]*:" "$file" || [[ $? -eq 1 ]]; } \
+    | sed -E "s/^[!#][[:space:]]*(${key})[[:space:]]*:[[:space:]]*//I" \
     | tr -d '\r'
 }
 
@@ -111,6 +108,21 @@ strip_source_header() {
     # First real filter rule: the header is over.
     { in_header = 0; print }
   ' "$1"
+}
+
+# strip_format_headers <file>
+# Removes two kinds of upstream leftovers that survive a merge because they
+# were only "line 1" in their original file, not in ours:
+#   1. UTF-8 byte order marks (EF BB BF) — invisible, but they break parsing
+#   2. Format declarations like "[Adblock Plus 3.6]" or "[AdGuard]"
+strip_format_headers() {
+  local file="$1"
+  # Delete a BOM anywhere it appears at the start of a line
+  sed -i 's/^\xEF\xBB\xBF//' "$file"
+  # Delete whole lines that are just a bracketed format declaration
+  sed -i '/^\[\(Adblock\|AdGuard\|uBlock\)[^]]*\]$/d' "$file"
+  # Only strip known list-metadata keys, in either comment style
+  sed -i -E '/^[!#][[:space:]]*(Title|Description|Version|Expires|Last modified|Homepage|License|Issues|Disclaimer|Syntax|Number of entries|Important|Caution)[[:space:]]*:/Id' "$file"
 }
 
 # ---------------------------------------------------------------------------
@@ -201,4 +213,12 @@ dedupe_rules() {
     /^[ \t]*$/ { print; next }   # blank spacing: always kept, for readability
     !seen[$0]++                  # actual rules: first occurrence only
   ' "$1"
+}
+
+dedupe_rules_only() {
+  # Dedupe rules only; always keep comments and !# preprocessor directives,
+  # since repeated !#endif lines are meaningful and must not be collapsed.
+  awk '/^[!#]/ || /^$/ { print; next }   # comments, directives, blank lines: always keep
+      !seen[$0]++                       # rules: keep first occurrence only
+  ' "$TMPFILE"
 }
