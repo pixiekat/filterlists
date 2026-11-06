@@ -1,5 +1,5 @@
 ! Title: 🥶 Pixie's Blacklist
-! Version: 15October2026v1
+! Version: 6November2026v1
 ! Expires: 14 days
 ! Description: Ew, gross, get out of here! 
 ! Homepage: codeberg.org/pixiekat/filterlists
@@ -102,6 +102,45 @@
 
 ! RYD Return Youtube Dislikes
 www.youtube.com##.ryd-premium-teaser
+
+! Shitty community notes on Nitter.
+shi.meowing.de##.community-note
+
+! Digg.com cosmetic filters.
+! ==========================
+
+! Hide clusters for posts mentioning "tesla".
+digg.com##div[data-post-type="cluster"]:has(a[data-post-link-role="headline"] > h3[data-post-headline="true"]:has-text(/\btesla\b/i))
+digg.com##div[data-post-type="cluster"]:has([data-slot="item-content"] p[data-post-description="true"]:has-text(/\btesla\b/i))
+
+! Hide clusters for posts mentioning "spacex".
+digg.com##div[data-post-type="cluster"]:has(a[data-post-link-role="headline"] > h3[data-post-headline="true"]:has-text(/\bspacex\b/i))
+digg.com##div[data-post-type="cluster"]:has([data-slot="item-content"] p[data-post-description="true"]:has-text(/\bspacex\b/i))
+
+! Hide clusters for posts mentioning "elon musk".
+digg.com##div[data-post-type="cluster"]:has(a[data-post-link-role="headline"] > h3[data-post-headline="true"]:has-text(/\b(elon\s+)?musk\b/i))
+digg.com##div[data-post-type="cluster"]:has([data-slot="item-content"] p[data-post-description="true"]:has-text(/\b(elon\s+)?musk\b/i))
+
+! Hide clusters for posts mentioning "twitter", "x.com", "xai", or "grok".
+digg.com##div[data-post-type="cluster"]:has(a[data-post-link-role="headline"] > h3[data-post-headline="true"]:has-text(/\b(twitter|x\.com|xai|grok)\b/i))
+digg.com##div[data-post-type="cluster"]:has([data-slot="item-content"] p[data-post-description="true"]:has-text(/\b(twitter|x\.com|xai|grok)\b/i))
+
+!==========================
+
+! Blocks podcasts on pocketcasts.com.
+!====================================
+
+! Fascists
+pocketcasts.com##div[data-episode-row]:has(a[class*="podcastLink"]:has-text(/\b(erik\s+)?erickson\b/i))
+pocketcasts.com##div[data-episode-row]:has(a[class*="podcastLink"]:has-text(/\b(sean\s+)?hannity\b/i))
+
+! Shitty right wing assholes
+pocketcasts.com##div[data-episode-row]:has(a[class*="podcastLink"]:has-text(/\b(elon\s+)?musk\b/i))
+pocketcasts.com##div[data-episode-row]:has(a[class*="podcastLink"]:has-text(/\b(twitter|x\.com|xai|grok)\b/i))
+pocketcasts.com##div[data-episode-row]:has(a[class*="podcastLink"]:has-text(/\bspacex\b/i))
+pocketcasts.com##div[data-episode-row]:has(a[class*="podcastLink"]:has-text(/\btesla\b/i))
+
+!====================================
 
 ! Fascists
 ||stevehiltonforgovernor.com^$document,all,domain=~its-a-fascist.*
