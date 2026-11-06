@@ -18,7 +18,9 @@ citizensbank.com
 citizensbankonline.com
 cvs.com
 cwmars.com
+dollar.com
 dropbox.com
+dropboxusercontent.com
 ebay.com
 expedia.com
 flhsmv.gov
@@ -26,6 +28,7 @@ followmyhealth.com
 fpl.com
 greenwayhealth.com
 icloud.com
+icloud-content.com
 irs.gov
 libertysavingsbank.com
 linuxmint.com
@@ -43,8 +46,10 @@ mychart.org
 myflorida.com
 myhealthrecord.com
 myheritage.com
+mzstatic.com
 netflix.com
 paypal.com
+paypalobjects.com
 pearsoncmg.com
 publix.com
 publixcdn.com

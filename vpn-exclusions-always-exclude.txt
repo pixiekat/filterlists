@@ -71,6 +71,7 @@ dl.librewolf.net
 dl.vimm.net
 docker.com
 docker.io
+dollar.com
 domainname.shop
 dominos.com
 download.nlm.nih.gov
@@ -113,6 +114,7 @@ guardianproject.info
 gvt1.com
 harvard.edu
 hbomax.com
+hcaptcha.com
 hetzner.com
 homeagain.com
 hrblock.com
@@ -125,6 +127,7 @@ itsystems.org
 izzy.zw.is
 js.appboycdn.com
 kubrick.htvapps.com
+libertysavingsbank.com
 lifestance.com
 login.live.com
 login.microsoft.com
@@ -264,6 +267,8 @@ verizonwireless.com
 wbru.com
 wcvb.com
 weareher.com
+wendys.com
+whoop.com
 wonder.com
 ws.audioscrobbler.com
 www.petsbest.com

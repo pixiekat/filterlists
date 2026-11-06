@@ -1,5 +1,5 @@
-! Title: 💞 Pixie's Whitelist
-! Version: 15October2026v1
+! Title: 💞 Pixie's Whitelist - DEPRECATED
+! Version: 6November2026v1
 ! Expires: 14 days
 ! Description: The OK websites for me!
 ! Homepage: codeberg.org/pixiekat/filterlists
@@ -79,6 +79,9 @@ www.youtube.com#@#ytd-popup-container.ytd-app
 @@||analytics.google.com^$script,xhr,image,domain=spacecadetgrrl.me|pixiekat.net|netkitten.net|integraldata.cc|www.democracynow.org|www.autostraddle.com|forthem.com
 @@||js-agent.newrelic.com^$script,xhr,image,domain=www.democracynow.org|www.autostraddle.com|forthem.com
 
+! Unfucks sites relying on Firebase and Analytics
+@@||/analytics.js$script,from=electionnighthub.com
+
 ! Allow my favourite blogs and sites
 @@||autostraddle.com^$document
 @@||autostraddle.forthem.com^$document,all
@@ -114,6 +117,7 @@ www.youtube.com#@#ytd-popup-container.ytd-app
 @@||stv.d3.sc.omtrdc.net^$document
 @@||stv.sc.omtrdc.net^$document
 @@||stvandroid.2cnt.net^$document
+@@||conviva.com^$xhr,from=player.stv.tv
 
 ! BBC iPlayer
 @@||r.bbci.co.uk^$document
@@ -125,6 +129,8 @@ www.youtube.com#@#ytd-popup-container.ytd-app
 
 ! Deckblue
 @@||deck.blue^$document,all
+@@||firebaseinstallations.googleapis.com^$xhr,from=deck.blue
+@@||firebase.googleapis.com^$xhr,from=deck.blue
 
 ! WBRU Fixing
 @@||wbru.com^$document
@@ -171,7 +177,8 @@ www.youtube.com#@#ytd-popup-container.ytd-app
 @@||cloudfront.net^$image,from=www.allelitewrestling.com
 
 ! Unfucks literally everything about the Dreamhost Panel
-@@||cloudfront.net^$css,script,font,image,media,from=panel.dreamhost.com
+@@||klaviyo.com^$script,from=panel.dreamhost.com
+@@||/billing$script,from=panel.dreamhost.com
 
 ! Adobe can eat my ass honestly
 @@||cloudfront.net^$image,css,script,xhr,from=adobe.com
@@ -267,6 +274,7 @@ fmhy.net#@#.item:has(> [href="/ai"])
 #@#a[href*="rt.com"]
 ##a[href*="//rt.com"]
 ##a[href*=".rt.com/"]
+#@#a[href*="lgbtqnation.com"]
 
 ! Trans fucking rights; fuck Joanne Karen Rowling
 @@||jkrowlingcensoredthis.online
@@ -274,6 +282,16 @@ fmhy.net#@#.item:has(> [href="/ai"])
 ! Unblocks stripe.com dashboard, which uses cloudflare.
 @@||cloudfront.net^$script,image,css,domain=dashboard.stripe.com
 @@||r.stripe.com^$xhr,domain=dashboard.stripe.com
+
+! Fixes some errors on Pocketcasts
+@@||www.gravatar.com^$image,from=pocketcasts.com
+@@||arttrk.com^$media,from=pocketcasts.com
+
+! Unfucks various Cloudflare sites.
+@@||cloudfront.net^$media,xhr,from=pocketcasts.com
+@@||cloudfront.net^$script,from=bluemoji.io
+@@||cloudfront.net^$css,script,font,image,media,from=panel.dreamhost.com
+@@||cloudfront.net^$xhr,from=twitch.tv
 
 ! Work
 @@||acquia.com^$document,all
