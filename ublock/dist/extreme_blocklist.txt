@@ -1,0 +1,3371 @@
+! Title: Pixiekat's Block List - Extreme (Ublock)
+! Version: 2026-11-06T15:01:35Z
+! Expires: 14 days
+! Homepage: https://codeberg.org/pixiekat/filterlists
+! Description: Pixiekat's merged block list for uBlock Origin (extreme recipe)
+
+! ===========================================================================
+! Source list: GitHub Copilot Filters
+! Provided by: https://codeberg.org/rossabaker/github-copilot-filters
+! Fetched from: https://codeberg.org/rossabaker/github-copilot-filters/raw/branch/main/filters.txt
+! Upstream header removed on merge; all credit to the original author.
+! ===========================================================================
+# SPDX-FileCopyrightText: 2025 Ross A. Baker <ross@rossabaker.com>
+#
+# SPDX-License-Identifier: CC0-1.0
+
+
+# Exempt Copilot settings.  This is a conscious choice, and we
+# should let users opt out.
+@@||github.com/settings/copilot^$document,generichide,specifichide,elemhide
+@@||github.com/settings/copilot/*$document,generichide,specifichide,elemhide
+
+# General blunt force rules.  Use :not when the generic rules are
+# wrapping content that we do need to see.
+github.com##[href^="https://copilot-workspace.githubnext.com"]
+github.com##[href^="/copilot"]
+github.com##[class*="Copilot"]
+github.com##[class*="copilot"]:not([class="copilot-chat-enabled"])
+github.com##[id*="copilot"]:not([id="copilot-button-positioner"])
+github.com##[data-value="Chat with Copilot"]
+github.com##[data-hovercard-type="copilot"]
+
+# Hides the "Agents" button in the repo navigation panel
+github.com##nav[aria-label="Repository"] span[data-content="Agents"]:upward(2)
+
+# Hides the "Models" button in the repo navigation panel
+github.com##nav[aria-label="Repository"] span[data-content="Models"]:upward(2)
+
+# Hides Copilot as a suggested reviewer on PRs and issues.  The typo
+# in the id is intentional, and the ID is a magic number.
+github.com##[id="suggested-reviewier-175728472"]
+
+# Remove Copilot from Suggestions in reviewer dropdown
+github.com##label:has(input[value="175728472"])
+
+# Hide the "explain error" on the Actions details mennu
+github.com##li[aria-keyshortcuts="e"]:has(svg[class*="copilot"])
+
+# Button below text area on New Issue page
+github.com##button:has-text("Write with Copilot")
+
+# Appears just below a PR description as "Mention @copilot in a comment..."
+github.com##.js-discussion .Stack:has(svg.octicon-copilot)
+
+# Hide agent sessions on the dashboard
+github.com##div.dashboard h3:has-text("Agent sessions"):upward(3)
+
+# Buttons appear hovering over pull request or issue on the dashboard
+# A button and span are siblings, whose behavior varies by browser.
+# The :upward(1) hides the containing div that hides all actions.
+# This _could_ include desired actions, but only unwanted Copilot
+# actions have been observed in the wild.
+github.com##div.dashboard span:has-text("Assign to Copilot"):upward(1)
+github.com##div.dashboard span:has-text("Open in Copilot Chat"):upward(1)
+
+# Hide changelog entries that mention Copilot from the homepage
+# https://codeberg.org/rossabaker/github-copilot-filters/pulls/18
+github.com##.dashboard-changelog li:has(a[href*="copilot"])
+
+# Hide Copilot settings from the user navigation drawer
+# https://codeberg.org/rossabaker/github-copilot-filters/pulls/19
+github.com##div[aria-labelledby="global-user-nav-drawer-header"] li:has(> a[href="/settings/copilot"])
+
+# On issues and PR page, under assignees
+github.com##button:has(span:has-text("Assign to Copilot"))
+
+# Popup when opening a pull request: "Copilot can review pull requests"
+github.com##[data-analytics-visible*="copilot_code_review"]
+
+# On CodeQL issues, offers to fix it with Copilot above the code
+github.com##a:has-text("Copilot Autofix for CodeQL"):upward(3)
+
+# Blocks requests made on loading the new homepage
+# https://codeberg.org/rossabaker/github-copilot-filters/pulls/17
+||github.com/github-copilot/chat^
+
+# The "Fix with Copilot" button on broken Actions logs
+github.com##div[data-test-id="copilot-actions-fix-button"]
+
+# Remove the "Request Copilot review" button
+github.com##:has(> #suggested-reviewer-175728472)
+
+# Hide "Copilot started reviewing" timeline events
+github.com##.TimelineItem:has(a[aria-label^="View session"])
+
+# Remove the Agents tab in the repo navigation
+github.com##a[id="rgh-extensible-nav-agents"]:upward(li)
+
+
+! ===========================================================================
+! Source list: (untitled upstream list)
+! Fetched from: https://codeberg.org/rossabaker/github-copilot-filters/raw/branch/main/non-copilot-filters.txt
+! Upstream header removed on merge; all credit to the original author.
+! ===========================================================================
+# SPDX-FileCopyrightText: 2025 Ross A. Baker <ross@rossabaker.com>
+#
+# SPDX-License-Identifier: CC0-1.0
+#
+# These filters are unrelated to Copilot, but improve the experience
+# on GitHub in other ways.
+
+# Block achievements gamification
+github.com##[href$="?tab=achievements"]:upward(2)
+
+
+! ===========================================================================
+! Source list: Stevo's AI Blocklist (Extra)
+! Provided by: https://github.com/Stevoisiak/Stevos-AI-Blocklist
+! Fetched from: https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist-Extra.txt
+! Upstream header removed on merge; all credit to the original author.
+! ===========================================================================
+||https://chatgpt.com^$document
+||https://github.com/copilot^$document
+||ask.brave.com^$document
+||assistant.kagi.com^$document
+||chat.z.ai^$document
+||claude.ai^$document
+||dictionary.cambridge.org/assistant^$document
+||duck.ai^$document
+||euria.infomaniak.com^$document
+||copilot.microsoft.com^$document
+||gemma4-ai.com^$document
+||gemma4.chat/chat^$document
+||gemma4.com/chat^$document
+||grok.com^$document
+||gemini.google.com/app^$document
+||glyphy.io/name-generator^$document
+||imgflip.com/ai-meme^$document
+||kagi.com/summarizer^$document
+||lumo.proton.me^$document
+||nicevoice.org/ai-voice-generator^$document
+||notrack.ai/chat^$document
+||m365.cloud.microsoft/chat^$document
+||perchance.org/ai-chat^$document
+||poe.com^$document
+||qwen.ai^$document
+||search.brave.com/ask^$document
+||stackoverflow.com/ai-assist^$document
+||www.bing.com/images/create/ai-image-generator^$document
+||www.britannica.com/chatbot^$document
+||www.collinsdictionary.com/assistant^$document
+||www.deviantart.com/dreamup^$document
+||www.dummies.com/dummies-ai^$document
+||www.ecosia.org/ai-chat^$document
+||www.g2a.com/buddy^$document
+||www.kimi.ai^$document
+||www.kimi.com^$document
+||www.meta.ai^$document
+
+! === 1Password ===
+! -- https://1password.com/
+! AI promo
+1password.com#?#[data-testid="text-lockup"] .w-full.space-y-6.text-balance:has-text(Secure access for every human and AI agent)
+
+! -- https://www.1password.dev/ssh
+! Navbar - Security for AI
+www.1password.dev##.nav-tabs-item[href="/security-for-ai"]
+! Copy Page button
+www.1password.dev###page-context-menu
+
+! === AdBlock ===
+! -- https://adblockplus.org/en/
+! Banner for blocking ads in AI assistants 
+adblockplus.org##.abom-banner:has([href^="/en/ai-block-o-meter"])
+
+! -- https://helpcenter.getadblock.com/adblock-help-center/how-does-adblock-work
+! Use with AI/markdown button
+help.adblockplus.org,helpcenter.getadblock.com##ai-actions
+
+! === Addend Analytics ===
+! Header items
+addendanalytics.com##.addend-nav-list [href="https://addendanalytics.com/ai-consulting-services"]
+addendanalytics.com##.addend-nav-list [href="https://addendanalytics.com/services-applied-ai-consulting"]
+! Footer items
+addendanalytics.com##.addend-footer-grid [href="https://addendanalytics.com/services-applied-ai-consulting"]
+
+! === Adobe ===
+! -- https://www.adobe.com/apps/all/all-platforms (logged in)
+! "Chat with us" icon to open "Adobe Virtual Assistant"
+www.adobe.com###adbmsgCta
+! "Adobe Virtual Asssistant" chatbox
+www.adobe.com##.adbmsgContentContainer:has(> .adbmsgContentIframe[src^="https://cdn.prod.assistant.adobe.com/production/static/"])
+! Adobe Firefly card
+www.adobe.com##.appCard.FFC_FIREFLY_1\.0
+
+! === ADP ===
+! -- https://www.adp.com/
+! Chatbot (can be used to contact human)
+www.adp.com###embedded-messaging
+
+! === Amazon ===
+! -- https://www.amazon.com/
+! Promo tiles for Bee Frontier & Alexa Plus
+! In extra because button to move to next carousel items can be slightly messed up?
+amazon.com##.gwm-window-tile:has([href^="/dp/B0GPS3YMYL/"])
+amazon.com##.gwm-window-tile:has([href^="/dp/B0DCCNHWV5/"])
+
+! === America.gov ===
+! Chatbox
+america.gov##[data-slot="chat-input-shell"]
+! Chat messages
+||america.gov/api/chat$xhr,1p
+
+! === Android ===
+! -- https://www.android.com/
+! AI promos in carousel
+www.android.com#?##create-and-share-jaw-dropping-images-straight-from-your-phone-4:upward(1)
+www.android.com#?##remix-any-photo-right-in-your-messages:upward(1)
+! AI Promo sections
+www.android.com###create-your-own-unique-android-bot
+www.android.com###ai-on-android
+
+! === Anthropic ===
+! Header - Try Claude button
+www.anthropic.com##.nav_links_item:has([data-cta-copy="Try Claude"])
+
+! === Ars Technica ===
+! AI category in header
+arstechnica.com###site-header [href="https://arstechnica.com/ai/"]
+
+! === Astronomer ===
+! -- https://www.astronomer.io/docs/learn/overview
+! Sidebar items
+www.astronomer.io##[data-title="Common AI"]
+www.astronomer.io##[data-title="Data engineering with AI"]
+www.astronomer.io##[data-title="GenAI"]
+! Copy markdown button
+www.astronomer.io###page-context-menu
+! Footer AI items
+www.astronomer.io##footer [href="https://www.astronomer.io/solutions/ai-ml"]
+www.astronomer.io##footer [href="https://www.astronomer.io/solutions/mlops"]
+www.astronomer.io##footer .flex-col.gap-4.w-full:has([href="https://www.astronomer.io/solutions/ai-ml"]):style(align-self: stretch)
+
+! -- https://www.astronomer.io/ebooks/practical-guide-to-apache-airflow-3/
+! Header banner promo for "AI Orchestration cert at Orchestrate Everything" 
+! * href can vary based on URL parameters (https://www.astronomer.io/ebooks/practical-guide-to-apache-airflow-3/?utm_term=airflow)
+www.astronomer.io##.promo-banner:has(> [href*="/events/orchestrate-everything/"])
+
+! === Atlassian ===
+! -- https://<yourdomain>.atlassian.net/browse/SUP-1 (Support - Task)
+! Right sidebar - Suggestions
+! * Needs more testing before going in main filters
+||*.atlassian.net/gateway/api/graphql/pq/*?operation=graphqlContextPanelQuery
+
+! -- https://<yourdomain>.atlassian.net/jira/software/projects/KAN/development
+! -- Spaces - Development
+! Spaces - Development - Buttons to connect AI coding tools
+atlassian.net##[data-testid="page-layout.main"] div:has(> div > button [fill="url(#pattern0_9035_42065)"])
+atlassian.net##[data-testid="page-layout.main"] div:has(> div > button [fill="url(#pattern0_10681_12670)"])
+atlassian.net##[data-testid="page-layout.main"] div:has(> div > button [d^="M9.92107 20.9249L13.8523 18.7189L13.918 18.5267L13.8523 18.4205H13.66L13.0023 18.3799L10.7559"])
+atlassian.net##[data-testid="page-layout.main"] button:has([d="m4.28 4.72 2.75 2.75a.75.75 0 0 1 0 1.06l-2.75 2.75-1.06-1.06L5.44 8 3.22 5.78zM12.5 9.5V11H8V9.5z"])
+
+! -- https://<yourdomain>.atlassian.net/wiki/admin/automation
+! Popup modal "Exciting changes have come to automation"
+atlassian.net##.atlaskit-portal:has([role="dialog"][aria-label="New features in Automation"])
+
+! -- https://<yourdomain>.atlassian.net/wiki/admin/automation#/tab/rule-library
+! Automation - Templates - Rovio AI Agents
+atlassian.net#?#[data-testid="rule-categories-grid"] > [class^="rule-library-category-list__CategoryHeader"]:has-text(Rovo AI Agents)
+atlassian.net#?#[data-testid="rule-categories-grid"] > [class^="rule-library-category-list__CategoryHeader"]:has-text(Rovo AI Agents) + [class^="rule-library-card-list__CategoriesListWrapper"]
+
+! === AWS Documentation ===
+! -- https://docs.aws.amazon.com/
+! Kiro AI documentation
+docs.aws.amazon.com##.fLDVpm2fNtOFGVs9hPFgMA\=\=:has(> [alt="Kiro icon"])
+! Footer - "Choosing a generative AI service"
+docs.aws.amazon.com##span:has(> [href="https://docs.aws.amazon.com/decision-guides/latest/decision-guides/genai-guide.html"])
+
+! -- https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html
+! Navbar - AI resources
+docs.aws.amazon.com#?#.GIwN\+fnsOgfy9-QBp9lnOg\=\=:has-text(AI resources)
+! Related & highly rated pages
+! * Seemingly only the article descriptions are AI. Should look into more targeted filter for main list.
+docs.aws.amazon.com##.t3G8h4IshJXWYCDYGqYhiA\=\=
+
+! === Bitly ===
+! -- https://app.bitly.com/integrations/discover
+! AI category chip
+app.bitly.com#?#.integrations-discovery-page__filter-chips > .orb-pill-button:has-text(AI)
+
+! AI integration services
+app.bitly.com##.integration-card:has([alt="Bitly Model Context Protocol (MCP) logo"])
+app.bitly.com##.integration-card:has([alt="ChatGPT logo"])
+app.bitly.com##.integration-card:has([alt="Claude logo"])
+app.bitly.com##.integration-card:has([alt="Microsoft Copilot logo"])
+app.bitly.com##.integration-card:has([alt="Notion logo"])
+app.bitly.com##.integration-card:has([alt="Perplexity logo"])
+
+! === Bitwarden ===
+! -- https://bitwarden.com/help/
+! Footer - For agentic AI security
+bitwarden.com##li.leading-1:has(> [href="/solutions/agentic-ai-security/"])
+
+! === Britannica ===
+! -- https://www.britannica.com/chatbot
+||www.britannica.com/chat-api/$xhr,domain=www.britannica.com
+
+! === Cambridge Dictionary ===
+! -- https://dictionary.cambridge.org/assistant
+||dictionary.cambridge.org/api/assistant/$xhr,domain=dictionary.cambridge.org
+
+! === Cribl Docs ===
+! -- https://docs.cribl.io/stream/destinations-s3/
+! Copy as markdown button
+docs.cribl.io##.markdown-view-toggle__container
+
+! === Crowdin ===
+! -- https://crowdin.com/profile (logged in)
+! Sidebar - AI
+crowdin.com##.side-menu__link[title="AI"]
+
+! === Cloudflare Blog ===
+! AI category in navbar
+blog.cloudflare.com##.nav-item[data-tag="ai"]
+
+! === CodeAI ===
+! -- https://code.org/en-US
+! "Students already use AI" page header
+code.org##[data-test-id="contentful-container"] > .cf-33efcb1481cf5dd8badb9291766ba80a.cf-4b210d7b12374460fe9937cd64336a1f.cf-3dd61578533e7529a63589dcc03fa385:has(> h1)
+! "Code.org has become CodeAI" banner
+code.org##section:has(.fa-bullhorn):has([href="/codeai"][class*="genericButton-module__button-black___"])
+! AI cards in "New curriculum for a new standard"
+code.org##.container > div[data-component-wrapper="true"]:has(+ .contentful-container [data-testid="content-card"] [href="/curriculum/artificial-intelligence-discoveries"]):has(+ .contentful-container [href="/curriculum/artificial-intelligence-discoveries"]):has(+ .contentful-container [href^="https://studio.code.org/s/k5-ai-data"])
+code.org##.container > .contentful-container:has([data-testid="content-card"] [href="/curriculum/artificial-intelligence-discoveries"]):has([href="/curriculum/artificial-intelligence-discoveries"]):has([href^="https://studio.code.org/s/k5-ai-data"])
+
+! -- https://code.org/en-US/curriculum
+code.org##section:has(img[src*="TEACHER_DASHBOARD___MIX___MOVE_WITH_AI"]):has(img[src*="AIOceans-16x9-min_copy.jpg"]):has(img[src*="action-block-music-lab-jam-session.png"])
+
+! -- https://code.org/en-US/parents
+! "Hour of AI activities" button
+code.org##div:has(> [href="/hour-of-ai"][class^="genericButton-module__button___"])
+! "Start with the Hour of AI" section
+code.org#?#h2:has-text(Start with the Hour of AI):upward(section)
+
+! === DBCode ===
+! -- https://dbcode.io/docs/sql/external
+! Sidebar AI article category
+dbcode.io##.dr-areaitem[data-area="AI"]
+
+! === DEV Community ===
+! Popular Tags
+dev.to###default-sidebar-element-ai
+dev.to###default-sidebar-element-llm
+dev.to###default-sidebar-element-agents
+
+! === DeviantArt ===
+! -- https://www.deviantart.com/ (logged out)
+! Listed AI generation feature as reason to make an account
+www.deviantart.com#?#section.Q6QePr:has-text(Create AI images and video)
+
+! === Docker ===
+! Footer - LLM text files
+docs.docker.com##footer [href="/llms.txt"]
+docs.docker.com##footer [href="/llms-full.txt"]
+
+! -- https://docs.docker.com/get-started/docker-overview/
+! AI article category in sidebar
+docs.docker.com#?#.navbar-group-font-title:has-text(AI and agents):upward(1)
+! Copy as Markdown buttons
+docs.docker.com##article > .lg\:block:has([marlin-action="copy-markdown-button"])
+
+! === Dropbox ===
+! -- https://www.dropbox.com/ (logged out)
+! "AI is coming to dropbox" promo
+www.dropbox.com##._mainContainer_yn2kq_11 > .dwg-hero-l3-plank__content-area > .dwg-box > .dwg-box > .dwg-stack > p
+! Promo video showing "Ask Dash"
+www.dropbox.com##._mainContainer_yn2kq_11 > .dwg-hero-l3-plank__media-area.dwg-flex-grid__cell.dwg-box
+! AI Integrations section
+www.dropbox.com###dwg_headline_plank-d494ba2353
+www.dropbox.com###dwg_multi_block_plank-e97fca73ef
+
+! === eBay ===
+! -- https://www.ebay.fr/
+! eBay Live auctions (many have AI thumbnails)
+www.ebay.*###dp-live-events-carousel
+
+! === Enikos ===
+! -- https://www.enikos.gr/technology/eftase-i-evropaiki-diastimiki-apantisi-ston-ilon-mask-kai-legetai-spectrum-deite-vinteo/2639509/
+! Article summary
+! * Not directly stated to be AI. Auto-translation of disclaimer says "The text of each summary is checked by ENIKOS journalists"
+www.enikos.gr##[aria-labelledby="article-synopsis-heading"]
+
+! === eVero ===
+! -- https://www.evero.com/
+! Homepage AI promo section
+www.evero.com##.giving:has([src="https://www.evero.com/wp-content/uploads/2025/10/AI-ASSIST.png"])
+
+! === Firebase ===
+! -- https://console.firebase.google.com/u/0/project/[id]/overview
+! Left sidebar - Product categories - AI services 
+console.firebase.google.com##navbar-category[aria-label="AI services"]
+
+! === Fox Business ===
+! Navbar > Tech > AI
+www.foxbusiness.com##.dropdown-item--ai
+! Footer > Tech > AI
+www.foxbusiness.com##.nav-item--ai
+
+! === freemediaheckyeah ===
+! AI page category
+fmhy.net##.item:has(> [href="/ai"])
+
+! === Futuruism ===
+! AI category in header
+futurism.com##.menu-item:has([href="https://futurism.com/category/artificial-intelligence"])
+
+! === Geeky Gadgets ===
+! AI header category
+www.geeky-gadgets.com##.menu-item:has(> [href="https://www.geeky-gadgets.com/category/artificial-intelligence/"])
+
+! === GitBook ===
+! -- https://gitbook.com/docs
+! Ask button + Markdown copy menu
+argos-ci.com,atomico.gitbook.io,bluebricks.co,boxlang.ortusbooks.com,community.threekit.com,cortex-docs.paloaltonetworks.com,developer.collibra.com,developer.esw.com,developers.felt.com,developers.gamma.app,developers.make.com,developers.raycast.com,doc.batch.com,doc.bunq.com,docs.abtasty.com,docs.commercelayer.io,docs.digibee.com,docs.digit.org,docs.flora.ai,docs.fluentbit.io,docs.gensyn.ai,docs.griaule.com,docs.ionos.com,docs.keycloakify.dev,docs.kognitos.com,docs.koncile.ai,docs.mews.com,docs.mozilla.ai,docs.n8n.io,docs.openg2p.org,docs.panther.com,docs.pentaho.com,docs.pinot.apache.org,docs.portainer.io,docs.rayon.design,docs.reflag.com,docs.scraperapi.com,docs.screendesk.io,docs.sola.security,docs.sonarsource.com,docs.snyk.io,docs.usepylon.com,docs.verifone.com,documentation.gravitee.io,documentation.immuta.com,documentation.opencollective.com,gitbook.com,help.impact.com,help.join.com,help.nightfall.ai,help.quantower.com,help.verkada.com,library.zoom.com,meshnet.nordvpn.com,newdocs.keeper.io,support.audacityteam.org,support-en.braver.net,www.usemotion.com##header > .float-right:has(button:is([aria-label="Ask"], [aria-label="Copy"]))
+
+! -- https://cortex-docs.paloaltonetworks.com/
+! Header on homepage (Ask button missing and there's no header)
+cortex-docs.paloaltonetworks.com##body:has(.page-no-toc) header:has(> .layout-wide\:page-no-toc\:hidden)
+
+! === GitHub ===
+! -- https://github.com/ (Any logged-in GitHub page)
+! Copilot Settings in user profile icon menu
+github.com##.prc-ActionList-ActionListItem-So4vC:has(> [href="/settings/copilot"])
+! Unsure. Entitlements and AI prompts suggestions from homepage chatbox?
+! * Suggestions seemingly still work when this is blocked. Purpose is assumed is based on data from `/github-copilot/chat/entitlement` and `/github-copilot/chat?skip_anchor=true`
+||github.com/github-copilot/chat$xhr,1p
+! Right sidebar - Copilot promo banner
+||github.com/static/images/modules/dashboard/promos/copilot-$image,1p
+
+! -- https://github.com/dashboard
+! Agent sessions (Only for enterprise users?)
+! * Only works after agent items finish loading. Using `:has-text` to filter on section title causes section to flicker.
+github.com##[partial-name="dashboard-lists"] [class^="List__"]:has(.octicon-agent)
+
+! -- https://github.com/topics/python
+! Topic page - Repositories with AI topics
+github.com##.topic article:has(.topic-tag:is([href="/topics/agentic-ai"], [href="/topics/ai-agent"], [href="/topics/ai-agents"], [href="/topics/ai-coding-assistant"], [href="/topics/chatgpt"], [href="/topics/claude-code"], [href="/topics/generative-ai"], [href="/topics/github-copilot"], [href="/topics/gpt-4"], [href="/topics/mcp"], [href="/topics/openclaw"], [href="/topics/stable-diffusion"])):not(:has(.topic-tag:is([href="/topics/anti-ai"], [href="/topics/ai-blocker"], [href="/topics/no-ai"]))):not(:has([datetime^="200"], [datetime^="201"], [datetime^="2020"], [datetime^="2021"]))
+
+! -- https://github.com/search?q=Chatgpt&type=repositories
+! Search results - Repositories with AI topics
+github.com##.search-results-page div[class^="Result__"]:has(a[class^="topicLabel__"]:is([href="/topics/agentic-ai"], [href="/topics/ai-agent"], [href="/topics/ai-agents"], [href="/topics/ai-coding-assistant"], [href="/topics/chatgpt"], [href="/topics/claude-code"], [href="/topics/generative-ai"], [href="/topics/github-copilot"], [href="/topics/gpt-4"], [href="/topics/mcp"], [href="/topics/openclaw"], [href="/topics/stable-diffusion"])):not(:has(a[class^="topicLabel__"]:is([href="/topics/anti-ai"], [href="/topics/ai-blocker"], [href="/topics/no-ai"]))):not(:has([class^="footerItem__"]:last-child div:is([title*=", 200"], [title*=", 201"], [title*=", 2020,"], [title*=", 2021,"])))
+
+! -- https://github.com/home (Landing page)
+! "Accelerate your entire workflow" section
+github.com###automation > .lp-SectionTemplate > .lp-SectionBlock > .lp-SectionBlock-content > :is(.lp-SectionIntro, .lp-SectionHero)
+
+! === GitHub Blog ===
+! Navbar - AI & ML category
+github.blog##li:has(> [href="https://github.blog/ai-and-ml/"])
+
+! === GitHub Dev ===
+! Copilot icon on status bar (Regardless of whether Copilot is enabled or not)
+github.dev###chat\.statusBarEntry
+! Part of user authentication for Copilot. Affects login status shown via Copilot icon in bottom status bar.
+||api.github.com/copilot_internal/$xhr,domain=github.dev
+! Unsure. Returns list of AI chat models.
+! Initially thoought this would break sidebar chat.
+||main.vscode-cdn.net/extensions/chat.json$xhr,domain=github.dev
+! Not sure what this does ¯\_(ツ)_/¯
+! It gets called when codespace page is opened. Copilot Chat is still listed in extensions list.
+||marketplace.visualstudio.com/_apis/public/gallery/vscode/github/copilot-chat/$xhr,domain=github.dev
+
+! === GitHub Docs ===
+! -- https://docs.github.com/en
+! AI Disclaimer below search results
+docs.github.com##.SearchOverlay_footer__45kw_
+! All Docs - GitHub Copilot section
+docs.github.com##div[class^="ProductSelectionCard_cell__"]:has([role="listitem"]:first-child > [href="/en/copilot"])
+
+! -- https://docs.github.com/en/get-started
+! Recommended - Learn to code with GitHub Copilot
+docs.github.com##[data-testid="carousel-items"] > [class^="Primer_Brand__Card-module__Card__outer___"]:has([href="/en/free-pro-team@latest/get-started/learning-to-code"])
+
+! -- https://docs.github.com/en/get-started/using-github/hello-world
+! Copy as Markdown button
+docs.github.com##div[class^="ViewMarkdownButton_belowIntroPlacement__"]
+
+! === GitLab ===
+! -- https://about.gitlab.com/ (About page)
+! Promo card for "GitLab Duo Agent Platform"
+about.gitlab.com##.stacking-cards__card:has([data-ga-name="gitlab-duo"])
+
+! -- https://gitlab.com/malware-filter/urlhaus-filter
+! Sidebar - Deploy - Model Registry
+gitlab.com##[data-track-label="model_registry"]
+
+! -- https://gitlab.com/universalamateur1/reclaim-mcp-server/-/merge_requests/1
+! Reviewer is GitLab Duo (right sidebar)
+gitlab.com##.reviewer-grid:has(> [data-username="GitLabDuo"])
+! Activity - Items involving or comments from GitLab Duo
+gitlab.com##.timeline-entry:has(.note-header-info [data-original="@GitLabDuo"])
+gitlab.com##.timeline-entry:has(.note-header-info [data-username="GitLabDuo"])
+! Participants - GitLab Duo
+gitlab.com##.participants [data-username="GitLabDuo"]
+
+! === Gizmodo ===
+! Navbar AI category
+gizmodo.com##[aria-label="Quick Links"] [href="https://gizmodo.com/tech/artificial-intelligence"]
+! Pullout ☰ menu AI category
+gizmodo.com##[cmp-ltrk="fly-menu"][href="https://gizmodo.com/tech/artificial-intelligence"]
+
+! -- https://gizmodo.com/tech/
+! Navbar AI category
+gizmodo.com##.giz-bg-main [href="https://gizmodo.com/tech/artificial-intelligence"]
+
+! === Gmail ===
+! AI grammar suggestions
+! * Also seemingly disables spellchecking
+||appsgenaiserver-pa.clients6.google.com/v1/genai/$xhr,domain=mail.google.com
+
+! === Google About ===
+! -- https://about.google/products/
+! AI promo sections
+about.google##.glue-jumplinks__link[href="#try-ai-tools"]
+about.google###ai-technology
+about.google###try-ai-tools
+! Gemini in products list
+about.google##.product-filter__wrapper:has(> [href^="https://gemini.google.com/"])
+
+! === Google Admin Console ===
+! -- https://admin.google.com/ (logged in with Google Workspace account)
+! "Generative AI" reports in left sidebar
+admin.google.com###node-N19-47803731
+
+! === Google Ads ===
+! -- https://ads.google.com/aw/
+! Block background requests to AI Advisor
+||ads.google.com/ga/_/AwAdsGuideStream/$xhr,domain=ads.google.com,important
+||ads.google.com/ga/_/AwAdsGuide/$xhr,domain=ads.google.com,important
+! Hide error caused by blocked requests
+! * Don't know if this could hide other errors, hence why these are in extra
+ads.google.com##.general-error[role="alertdialog"]
+
+! === Google Cloud ===
+! -- https://console.cloud.google.com/welcome
+! Create Gemini API Key
+console.cloud.google.com##.mdc-button[href^="/agent-platform/studio/settings/api-keys?project="]
+
+! -- https://console.cloud.google.com/home/dashboard (shutting down in 2027)
+! Sidebar - Agent Platform
+console.cloud.google.com##.cfc-console-nav-section-AGENT_PLATFORM_SECTION
+
+! === Google Design ===
+! AI category for search
+design.google##[data-testid="search-bar"]:has(> [name="ai"])
+
+! === Google Developer Documentation ===
+! -- https://developer.chrome.com/docs/devtools
+! AI section
+developer.chrome.com##.devsite-landing-row:has(#span-idaidebug-with-aispan)
+
+! === Google Docs ===
+! -- https://docs.google.com/spreadsheets/create (Sheets)
+! Break Gemini chatbot
+||appsgenaiserver-pa.clients6.google.com/v1/genai/$xhr,domain=docs.google.com
+
+! -- https://docs.google.com/presentation/ (Slides)
+! "Convert to video" in "File" menubar and right sidebar 
+! * Can be used without AI, but heavily encourages using AI tools
+docs.google.com##.goog-menuitem:has([aria-label^="Convert to video"])
+docs.google.com###content-library-rail-convert-to-video-element
+
+! === Google Drive ===
+! -- https://drive.google.com/drive/my-drive
+! "Type" filter > Gemini files
+drive.google.com##[role="menuitemcheckbox"][name="gem"]
+drive.google.com##[role="menuitemcheckbox"][name="conversation"]
+
+! === Google Labs ===
+! -- https://labs.google.com/search
+! "Meet AI Mode" promo banner.
+! * Only filter if option is turned off so we don't stop users from disabling it.
+labs.google.com##.aM0mz.JObZef:has(.IfuKke.ZkFQ1d[aria-label="Turn on AI Mode"])
+
+! Toggleable experiments that that use AI
+! * Only hide if feature isn't enabled. Use [role="link"] to check if feature is enabled.
+! AI Mode
+labs.google.com##.Qcsw0d:has([href="/search/experiment/22"]):has(.hXXdee.kPTQic:not([role="link"]))
+! Web Guide
+labs.google.com##.Qcsw0d:has([href="/search/experiment/34"]):has(.hXXdee.kPTQic:not([role="link"]))
+! Agentic capabilities in AI Mode
+labs.google.com##.Qcsw0d:has([href="/search/experiment/43"]):has(.hXXdee.kPTQic:not([role="link"]))
+
+! - Non-toggleable experiments that use Ai
+! Tailor your feed
+labs.google.com##.Qcsw0d:has([href="/search/experiment/37"])
+! Whisk
+labs.google.com##.Qcsw0d:has([href="/search/experiment/33"])
+! Flow
+labs.google.com##.Qcsw0d:has([href="/search/experiment/38"])
+! NotebookLM
+labs.google.com##.Qcsw0d:has([href="/search/experiment/23"])
+! Viola the Bird
+labs.google.com##.Qcsw0d:has([href="/search/experiment/13"])
+! Say What You See
+labs.google.com##.Qcsw0d:has([href="/search/experiment/16"])
+
+! -- https://labs.google.com/search/manage
+! Options if disabled or not togglable
+! * AI in Search
+labs.google.com##.SzpS3d:has([href="/search/experiment/1"]):has([aria-checked="false"])
+! * AI Mode
+labs.google.com##.SzpS3d:has([href="/search/experiment/22"]):has([aria-checked="false"])
+! * Agentic capabilities in AI Mode
+labs.google.com##.SzpS3d:has([href="/search/experiment/43"]):has([aria-checked="false"])
+! * Web Guide
+labs.google.com##.SzpS3d:has([href="/search/experiment/34"]):has([aria-checked="false"])
+
+! === Google Search ===
+! -- https://www.google.com/
+! Google labs icon in header
+! * May be needed to disable AI features, so it's in the extra file
+www.google.*###gb > div:has([href^="https://labs.google.com/search?"])
+! * Mobile version
+www.google.*##.gTxCBd:has(> [href^="https://labs.google.com/search?"])
+! Restore non-AI overview boxes on searches with invalid time-based filter
+! Experimental filter
+! Source: https://www.reddit.com/r/uBlockOrigin/comments/1veglr3/filter_to_block_google_ai_overview_from_even/
+!#if ext_ublock
+||www.google.com/search^$uritransform=/(^(?!.*&tbs=).*$)/$1&tbs=1/
+!#endif
+
+! -- https://www.google.com/search?q=test
+! Google Labs icon in header (mobile)
+www.google.*##.pXDBqb:has(> [href^="https://labs.google.com/search?"])
+! Footer - Promo for Google app
+www.google.com##.fbar.ouy7Mc.diAzE:has(> [data-url^="https://iga.google.com/"][data-url$="iga-footer-acq-button-srp"])
+
+
+! === Google Search (about) ===
+! -- https://www.search.google/ways-to-search/lens/
+! Header items
+search.google##.about-search-header-item:has(> [href="/ai-in-search/"])
+search.google##.about-search-header-item:has(> [href="/ways-to-search/ai-overviews/"])
+search.google##.about-search-header-item:has(> [href="/ways-to-search/ai-mode/"])
+! Page tabs
+search.google##.about-search-nav-pills-list-item:has(> [href=" /ways-to-search/ai-overviews/ "])
+search.google##.about-search-nav-pills-list-item:has(> [href=" /ways-to-search/ai-mode/ "])
+
+! === Google Support ===
+! -- https://support.google.com/
+! Support category for Gemini Apps
+support.google.com##.product-selector li:has([data-stats-id="Gemini Apps"])
+
+! === Hello Klarity ===
+! Searching provider by description of symptoms
+! * Does not apply if selecting one of the auto-fill options that appears when typing
+! * Causes error message
+||app.kiwihealth.com/patient-server/public/klarity/llm/search$xhr,domain=www.helloklarity.com
+
+! === Hevo ===
+! -- https://hevodata.com/learn/airflow-sql-server/
+! Article summary (Unsure if this is actually AI)
+hevodata.com##.post-summary
+
+! === HiringCafe ===
+! Default to classic search (trusted only)
+! * Does not work when clicking home icon
+hiringcafe.com#%#//scriptlet('trusted-click-element', '[aria-label="Search mode"] > [data-testid="search-mode-classic"]:not([aria-current="page"])')
+
+! === How-To Geek ===
+! AI category in header
+www.howtogeek.com##.subheader-menu-item:has(> [href="/category/ai-amp-machine-learning/"]):remove()
+
+! === Humble Bundle ===
+! -- https://www.humblebundle.com/bundles
+! Bundles involving AI
+! * Exclude the "The Cybersecurity & AI Defense" bundle
+www.humblebundle.com##.bundle:is([href*="/ai-"], [href*="-ai-"], [href*="claude-code"], [href*="genai-"]):not([href*="cybersecurity"])
+
+! === Infomaniak ===
+! -- https://www.infomaniak.com/en
+! Promo box for Euria
+www.infomaniak.com##.bg-euria-light
+
+! === Insight Software ===
+! -- https://central.insightsoftware.com/ (Main page - logged in)
+! "Ask Max" Virtual Assistant
+! * Required for submitting tickets to a human
+central.insightsoftware.com###forethought-chat
+
+! === Instagram ===
+! Hide posts with AI content label
+! * Needs testing before it can be moved to main filters
+! * Doesn't work in AdGuard. Unsure why.
+!#if ext_ublock
+www.instagram.com##+js(json-edit, $..[?@.node..ai_label_info.gen_ai_detection_method], , propsToMatch, /graphql/query)
+!#endif
+
+! === Kagi ===
+! AI image filter options if "None" has been selected
+kagi.com##.dropdown.filter-item:has(>.dd-list[data-name="ai"] .inner-label[aria-current="true"]:not([href*="&ai="]))
+
+! === Live Science ===
+! Navbar > Technology > Artificial Intelligence
+www.livescience.com##.meganav-item__link[data-before-rewrite-localise="/technology/artificial-intelligence"]
+
+! === Lowes ===
+! Floating Mylow button in bottom right
+! * Needed to contact human customer support. 
+www.lowes.com##.ChatInviteButton
+
+! === Meta for Developers ===
+! -- https://developers.facebook.com/documentation/instagram-platform
+! View as Markdown buttons
+developers.facebook.com##[class="x1xmf6yo"]
+
+! === Manticore Search ===
+! -- https://manticoresearch.com/
+! Floating "Search or ask AI..." button
+! * Search can also be done using search bar in top right
+manticoresearch.com###indexfox-bubble-container
+! Footer items
+manticoresearch.com##.footer-links [href="/ai-solutions/"]
+manticoresearch.com##.footer-links [href="/use-case/ai-database"]
+
+! === Microsoft ===
+!  -- https://www.microsoft.com/en-us (page specific)
+! Carousel that contains an AI promo. (no longer in use?)
+! * data-oc='ocf19c': "The apps you know go further with Copilot"
+! * data-oc='ocaeae': "Meet the computer you can talk to"
+www.microsoft.com##reimagine-carousel:has(reimagine-hero-featured-slider-item:is([data-oc="ocf19c"], [data-oc="ocaeae"]))
+! "For business" section > Promo cards
+! * US English site
+www.microsoft.com##reimagine-layout-column:has(reimagine-button[title="Learn more about Microsoft 365 Copilot"])
+www.microsoft.com##reimagine-layout-column:has(reimagine-button[title="Explore AI solutions"])
+! * Non-US languages (https://www.microsoft.com/zh-hk/)
+www.microsoft.com##.col:has(> [data-bi-assetid^="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Microsoft-365-Copilot-COMMR-0625"])
+www.microsoft.com##.col:has(> [data-bi-assetid^="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Azure-AI-Bloom"])
+! "Get to know AI and Copilot" section
+www.microsoft.com##.featured:has(store-heading-block[data-en-title="Get to know AI and Copilot"])
+
+! -- https://www.microsoft.com/en-us/microsoft-teams/log-in
+! Partner apps - Copilot
+www.microsoft.com##.cross-sell-main .layout__col:has([data-bi-ehn="Copilot"])
+
+! === Microsoft Blog ===
+! AI category in navbar
+blogs.microsoft.com###AI.uhf-nav-link
+
+! === Microsoft Learn ===
+! Promo to get started with MCP Server
+learn.microsoft.com###ms--highlight-section:has(> [style*="/media/home-and-directory/hero_mcp.png"])
+
+! -- https://learn.microsoft.com/en-us/sql/database-engine/install-windows/install-sql-server?view=sql-server-ver17
+! Left Sidebar - AI category
+learn.microsoft.com#?#.table-of-contents > .tree-item:has(> .tree-expander:has-text(/^AI$/))
+
+! -- https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information
+! Sidebar - Windows 11 - Release information for AI components
+learn.microsoft.com##.tree-item[href="https://learn.microsoft.com/en-us/windows/release-health/ai-components-release-information"]
+
+! === Microsoft Office ===
+! -- https://powerpoint.cloud.microsoft/ (With document open)
+! Multiple copilot buttons
+! * Experimental filter: Check if anything breaks
+usc-powerpoint.officeapps.live.com##.fai-CopilotProvider
+
+! === Microsoft Teams ===
+! -- https://teams.microsoft.com/v2/ (logged in)
+! Sparkle icon indicating an app has AI features (Apps tab)
+teams.microsoft.com##svg[aria-label="Includes an agent and uses AI"]
+
+! === MinIO ===
+! -- https://www.min.io/
+min.io#?#.new-section:has-text(Every enterprise AI depends on trusted data and long-term memory.)
+min.io#?#.new-section-title-wrapper:has-text(Built for Enterprise AI Workloads.)
+min.io#?#.new-section:has-text(One Foundation. Every AI Workflow.)
+
+! === Mixam ===
+! Floating chat icon
+! * Is also used for chatting with human support
+mixam.com###front-chat-iframe
+
+! === Newegg ===
+! -- https://www.newegg.com/
+! Search bar - Sparkle icon
+www.newegg.com##.header2021-search-ai-star
+! Search bar - De-sparkle search icon (has a delay)
+www.newegg.com#%#//scriptlet('trusted-set-attr', '.header2021-search-button > .ico-search-ai', 'class', 'ico ico-search')
+! Search bar - trending search - AI hardware
+www.newegg.com##.header-trending.tag-list > [title="ai hardware"]
+
+! === Noble Knight Games ===
+! Tracking script from AI company
+||services.zoovu.com/events/user-tracking-script/$script,domain=www.nobleknight.com
+
+! === Nowy Electronik (Polish) ===
+! AI generated banner image
+nowyelektronik.pl##.banner:has(> [src="https://nowyelektronik.pl/modules/ps_banner/img/3f08098f5666368967c732ecad25b5f5.jpg"])
+
+! === Opera ===
+! -- https://forums.opera.com/
+! Forum categories for AI
+forums.opera.com##.category-54
+forums.opera.com##.category-61
+
+! === PC Guide ===
+! AI category in header
+www.pcguide.com##.menu-item-150141
+
+! === pnpm ===
+! -- https://pnpm.io/motivation
+! "Copy Page" markdown button
+pnpm.io###copy-page-button-container
+
+! === Prezi ===
+! -- https://prezi.com/ (logged out)
+! FAQ
+prezi.com#?#details > summary > h3:has-text(Can I use Prezi with slides I made in ChatGPT?):upward(2)
+prezi.com#?#details > summary > h3:has-text(Can Prezi make an AI presentation from a prompt?):upward(2)
+prezi.com#?#details > summary > h3:has-text(Can I edit the presentation Prezi creates with AI?):upward(2)
+
+! === PriceCharting ===
+! -- https://www.pricecharting.com/photo-appraiser
+! Determine game value from photo
+pricecharting.com##.lot-appraiser-entry-form:has(> [value="photo"])
+
+! === Pureinfotech ===
+! Header - AI Category
+pureinfotech.com###menu-item-153857
+
+! === Pydantic ===
+! -- https://pydantic.dev/docs/
+! Topic cards
+pydantic.dev##.library-card--pydantic-ai
+pydantic.dev##.library-card--logfire
+
+! === Quicken Simplifi ===
+! -- https://support.simplifi.quicken.com/en/articles/5149435-marking-accounts-as-closed-on-the-mobile-app
+! Message notification from Fin (ai chatbot)
+! * Appeared asking if the article I read was useful
+support.simplifi.quicken.com##[data-testid="notification-preview-container"]:has(> [aria-label*="message notification from Fin"])
+
+! === Rackspace ===
+! -- https://docs.rackspace.com/docs/clustering-concepts
+! "Copy Page" as markdown button
+docs.rackspace.com##.rm-AIDropdown
+
+! === Raspberry Pi ===
+! -- https://www.raspberrypi.com/documentation/
+! Documentation for "AI software"
+www.raspberrypi.com##.box[href="/documentation/computers/ai.html"]
+
+! === Raycast ===
+! Navbar - AI
+www.raycast.com##[class$="__navLink"][href="/core-features/ai"]
+! Footer - AI
+www.raycast.com##[class$="__footerLink"][href="/store/category/ai"]
+
+! === ReadMe ===
+! -- https://docs.readme.com/main/docs/about-readme
+! Copy page as markdown button
+docs.readme.com##.rm-AIDropdown
+
+! === Real Python ===
+! -- https://realpython.com/
+! Sidebar > AI topic
+realpython.com##.sidebar-module > [href="/tutorials/ai/"]
+
+! === Red Hat ===
+! -- https://docs.redhat.com/documentation/red_hat_enterprise_linux/5/html/cluster_suite_overview/index
+! Header - AI category
+docs.redhat.com##[data-dropdown-id="main-menu__dropdown--AI"]
+
+! === Reddit ===
+! * AI subreddit names based on laylavish's AI blocklist (https://github.com/laylavish/uBlockOrigin-HUGE-AI-Blocklist/blob/main/list.txt)
+
+! -- https://www.reddit.com/
+! Right sidebar - Recent posts from AI subreddits
+www.reddit.com#?#[slot="posts"] > div.mx-md:has(faceplate-hovercard[data-id="community-hover-card"]:matches-attr(aria-label="/^r\/(3amAI|ADULT_ART_AI|AgentsOfAI|AI_Agents|Ai_and_Digital_arts|AI_ART|AI_Art_Department|AI_Art_Requests|AI_Art_Series|ai_artworld|AI_developers|Ai_Dragons|Ai_HarryPotter|Ai_Husbando_Art|Ai_PeopleOfColor_Art|Ai_Pokemon|Ai_StarWars_Art|AIAliveSentient|aiArt|AiArt_Psych|AIartbattle|AiArtChallenge|aiartcodex|AIArtCreator|aiARTistsUNITE|AIArtistWorkflows|AiArtLounge|AIArtPorn|AiArtShow|AIArtwork|AiArtWow|AIArtZone|aibeingstupid|AiCarArt|AICatgirls|AICharacterDrawing|AiChatGPT|aiCoffeeArt|AiComicBookArt|AiComicBookArt|AIEscher|aifails|AIfreakout|aigamedev|AIGameOfThrones|aiGayArt|AIGenArt|AiGenCarporn|AIGeneratedArt|aigeneratedmemes|AIgeneratednightmares|AIGeneratedPokemon|AIGirlfriend|AiGirlsSexyArt|aigoddesses|AIGrinding|AiHentaiArtwork|Aihotgirl|aiHub|AIisfuckinglit|ailookbook|AImsorryjon|aiMusic|AIpornhub|aipromptprogramming|AIRetrofuturism|aisettings|aispacegirls|aitoolsupdate|AiUncensored|aivideo|AIVideo4all|AiVideoGameArt|AIVisibile|aiwars|AiWholesome|aiyiff|AmazingAI|AnimeAIArt|anyaiart|Art_of_AI|Arthemy|artificial|ArtificialInteligence|ArtIsForEveryone|bard|bigsleep|Celebrity_Ai_Photos|CharacterAI|CharacterAI_No_Filter|Chatbots|ChatGPT|ChatGPTCoding|ChatGPTPro|civitai|claude|ClaudeAI|comfyui|Copilot|craiyon|CursedAI|cursedAIpics|dalle2|dallemini|dawnAi|deepdream|DeepFloydIF|deeplearning|DefendingAI|DefendingAIArt|DimensionTraveler|DiscoDiffusion|dndai|DragonDiffusion|DreamArchitecture|DreamBooth|dreamcasting|DreamstudioAI|DumbAI|DuneAI|DungeonoftheMadMage|EternalAI_org|FanArtAI|FiddlartAi|FurAI|GarfieldAI_art|GeminiAI|GenAI4all|generateforme|generative|generativeAI|GenTube|GithubCopilot|GoogleAI|GoogleAIGoneWild|GoogleGeminiAI|GPT3|hellaflyai|HighEndAI|HQ_AI_Ecchi|ImageGenerators|Indian_AI_Girls|IndianArtAI|indie_games_and_ai|invokeai|JustOneWord|layla_ai|Lensa|LensaFails|leonardoai|lotr_ai_art|LOTRAI|LovingOpenSourceAI|MachineLearning|MBVirtualVixens|MediaSynthesis|microsoft_365_copilot|midjourney|MidJourney2Dalle|midjourney_imagine|MidjourneyArtworks|MidJourneyDiscussions|MidjourneyFails|MidJourneyFantasy|MidjourneyPrompts|momaia|narrative_ai_art|nightcafe|nijijourney|nonutsnightmare|NovelAi|OpenAI|perplexity_ai|Pixai_Official|ProductHunters|PromptArt|promptcraft|PromptDesign|PromptEngineering|PromptSharing|promptsideas|RenaissanceArt_AI|riffusion|sdforall|sdnsfw|SeaArtAI|sexbotlovers|shittyAiArt|SillyTavernAI|singularity|SoraAi|StableDiffusion|StableDiffusionInfo|StableDiffusionUI|starryai|StarWarsAIArt|stupidAI|SukiAI|SunoAI|te_diffusion|TheAIBrain|WaifuDiffusion|weirddalle|WomboArt|Wombodream|wonderAI|WorldbuildingWithAI)$/"))
+
+! -- https://www.reddit.com/search/?q=ai (Search results)
+! Media & Posts from AI subreddits
+! * Main tracking container > Media/Post/Post with preview, > ... > subreddit name
+www.reddit.com#?#search-telemetry-tracker:has(> :is([data-id="search-media-post-unit"], [data-testid="search-post-with-content-preview"], [data-testid="search-post-unit"]) faceplate-hovercard:matches-attr(aria-label="/^r/(3amAI|ADULT_ART_AI|AgentsOfAI|AI_Agents|Ai_and_Digital_arts|AI_ART|AI_Art_Department|AI_Art_Requests|AI_Art_Series|ai_artworld|AI_developers|Ai_Dragons|Ai_HarryPotter|Ai_Husbando_Art|Ai_PeopleOfColor_Art|Ai_Pokemon|Ai_StarWars_Art|AIAliveSentient|aiArt|AiArt_Psych|AIartbattle|AiArtChallenge|aiartcodex|AIArtCreator|aiARTistsUNITE|AIArtistWorkflows|AiArtLounge|AIArtPorn|AiArtShow|AIArtwork|AiArtWow|AIArtZone|aibeingstupid|AiCarArt|AICatgirls|AICharacterDrawing|AiChatGPT|aiCoffeeArt|AiComicBookArt|AiComicBookArt|AIEscher|aifails|AIfreakout|aigamedev|AIGameOfThrones|aiGayArt|AIGenArt|AiGenCarporn|AIGeneratedArt|aigeneratedmemes|AIgeneratednightmares|AIGeneratedPokemon|AIGirlfriend|AiGirlsSexyArt|aigoddesses|AIGrinding|AiHentaiArtwork|Aihotgirl|aiHub|AIisfuckinglit|ailookbook|AImsorryjon|aiMusic|AIpornhub|aipromptprogramming|AIRetrofuturism|aisettings|aispacegirls|aitoolsupdate|AiUncensored|aivideo|AIVideo4all|AiVideoGameArt|AIVisibile|aiwars|AiWholesome|aiyiff|AmazingAI|AnimeAIArt|anyaiart|Art_of_AI|Arthemy|artificial|ArtificialInteligence|ArtIsForEveryone|bard|bigsleep|Celebrity_Ai_Photos|CharacterAI|CharacterAI_No_Filter|Chatbots|ChatGPT|ChatGPTCoding|ChatGPTPro|civitai|claude|ClaudeAI|comfyui|Copilot|craiyon|CursedAI|cursedAIpics|dalle2|dallemini|dawnAi|deepdream|DeepFloydIF|deeplearning|DefendingAI|DefendingAIArt|DimensionTraveler|DiscoDiffusion|dndai|DragonDiffusion|DreamArchitecture|DreamBooth|dreamcasting|DreamstudioAI|DumbAI|DuneAI|DungeonoftheMadMage|EternalAI_org|FanArtAI|FiddlartAi|FurAI|GarfieldAI_art|GeminiAI|GenAI4all|generateforme|generative|generativeAI|GenTube|GithubCopilot|GoogleAI|GoogleAIGoneWild|GoogleGeminiAI|GPT3|hellaflyai|HighEndAI|HQ_AI_Ecchi|ImageGenerators|Indian_AI_Girls|IndianArtAI|indie_games_and_ai|invokeai|JustOneWord|layla_ai|Lensa|LensaFails|leonardoai|lotr_ai_art|LOTRAI|LovingOpenSourceAI|MachineLearning|MBVirtualVixens|MediaSynthesis|microsoft_365_copilot|midjourney|MidJourney2Dalle|midjourney_imagine|MidjourneyArtworks|MidJourneyDiscussions|MidjourneyFails|MidJourneyFantasy|MidjourneyPrompts|momaia|narrative_ai_art|nightcafe|nijijourney|nonutsnightmare|NovelAi|OpenAI|perplexity_ai|Pixai_Official|ProductHunters|PromptArt|promptcraft|PromptDesign|PromptEngineering|PromptSharing|promptsideas|RenaissanceArt_AI|riffusion|sdforall|sdnsfw|SeaArtAI|sexbotlovers|shittyAiArt|SillyTavernAI|singularity|SoraAi|StableDiffusion|StableDiffusionInfo|StableDiffusionUI|starryai|StarWarsAIArt|stupidAI|SukiAI|SunoAI|te_diffusion|TheAIBrain|WaifuDiffusion|weirddalle|WomboArt|Wombodream|wonderAI|WorldbuildingWithAI)$/"))
+! Communities (AI subreddits)
+www.reddit.com#?#search-telemetry-tracker:has(> div[data-testid="search-community"] > search-telemetry-tracker > a:matches-attr(href="/^\/r\/(3amAI|ADULT_ART_AI|AgentsOfAI|AI_Agents|Ai_and_Digital_arts|AI_ART|AI_Art_Department|AI_Art_Requests|AI_Art_Series|ai_artworld|AI_developers|Ai_Dragons|Ai_HarryPotter|Ai_Husbando_Art|Ai_PeopleOfColor_Art|Ai_Pokemon|Ai_StarWars_Art|AIAliveSentient|aiArt|AiArt_Psych|AIartbattle|AiArtChallenge|aiartcodex|AIArtCreator|aiARTistsUNITE|AIArtistWorkflows|AiArtLounge|AIArtPorn|AiArtShow|AIArtwork|AiArtWow|AIArtZone|aibeingstupid|AiCarArt|AICatgirls|AICharacterDrawing|AiChatGPT|aiCoffeeArt|AiComicBookArt|AiComicBookArt|AIEscher|aifails|AIfreakout|aigamedev|AIGameOfThrones|aiGayArt|AIGenArt|AiGenCarporn|AIGeneratedArt|aigeneratedmemes|AIgeneratednightmares|AIGeneratedPokemon|AIGirlfriend|AiGirlsSexyArt|aigoddesses|AIGrinding|AiHentaiArtwork|Aihotgirl|aiHub|AIisfuckinglit|ailookbook|AImsorryjon|aiMusic|AIpornhub|aipromptprogramming|AIRetrofuturism|aisettings|aispacegirls|aitoolsupdate|AiUncensored|aivideo|AIVideo4all|AiVideoGameArt|AIVisibile|aiwars|AiWholesome|aiyiff|AmazingAI|AnimeAIArt|anyaiart|Art_of_AI|Arthemy|artificial|ArtificialInteligence|ArtIsForEveryone|bard|bigsleep|Celebrity_Ai_Photos|CharacterAI|CharacterAI_No_Filter|Chatbots|ChatGPT|ChatGPTCoding|ChatGPTPro|civitai|claude|ClaudeAI|comfyui|Copilot|craiyon|CursedAI|cursedAIpics|dalle2|dallemini|dawnAi|deepdream|DeepFloydIF|deeplearning|DefendingAI|DefendingAIArt|DimensionTraveler|DiscoDiffusion|dndai|DragonDiffusion|DreamArchitecture|DreamBooth|dreamcasting|DreamstudioAI|DumbAI|DuneAI|DungeonoftheMadMage|EternalAI_org|FanArtAI|FiddlartAi|FurAI|GarfieldAI_art|GeminiAI|GenAI4all|generateforme|generative|generativeAI|GenTube|GithubCopilot|GoogleAI|GoogleAIGoneWild|GoogleGeminiAI|GPT3|hellaflyai|HighEndAI|HQ_AI_Ecchi|ImageGenerators|Indian_AI_Girls|IndianArtAI|indie_games_and_ai|invokeai|JustOneWord|layla_ai|Lensa|LensaFails|leonardoai|lotr_ai_art|LOTRAI|LovingOpenSourceAI|MachineLearning|MBVirtualVixens|MediaSynthesis|microsoft_365_copilot|midjourney|MidJourney2Dalle|midjourney_imagine|MidjourneyArtworks|MidJourneyDiscussions|MidjourneyFails|MidJourneyFantasy|MidjourneyPrompts|momaia|narrative_ai_art|nightcafe|nijijourney|nonutsnightmare|NovelAi|OpenAI|perplexity_ai|Pixai_Official|ProductHunters|PromptArt|promptcraft|PromptDesign|PromptEngineering|PromptSharing|promptsideas|RenaissanceArt_AI|riffusion|sdforall|sdnsfw|SeaArtAI|sexbotlovers|shittyAiArt|SillyTavernAI|singularity|SoraAi|StableDiffusion|StableDiffusionInfo|StableDiffusionUI|starryai|StarWarsAIArt|stupidAI|SukiAI|SunoAI|te_diffusion|TheAIBrain|WaifuDiffusion|weirddalle|WomboArt|Wombodream|wonderAI|WorldbuildingWithAI)\/$/"))
+
+! -- https://www.reddit.com/answers/ (Reddit Answers)
+! Chatbox
+www.reddit.com##guides-search-input-base
+! Question suggestions
+www.reddit.com##.flex.flex-col.gap-xs:has(> div[aria-label="recommendations list"])
+
+! === Reddit (old) ===
+! Note: Page elements can change if user has Reddit Enhancement Suite installed. Filter rules should account for this.
+
+! -- https://old.reddit.com/
+! Top navbar > My Subreddits - AI Subreddits
+old.reddit.com#?##header > #sr-header-area > .width-clip > .sr-list > .sr-bar > li:has-text("/^(3amAI|ADULT_ART_AI|AgentsOfAI|AI_Agents|Ai_and_Digital_arts|AI_ART|AI_Art_Department|AI_Art_Requests|AI_Art_Series|ai_artworld|AI_developers|Ai_Dragons|Ai_HarryPotter|Ai_Husbando_Art|Ai_PeopleOfColor_Art|Ai_Pokemon|Ai_StarWars_Art|AIAliveSentient|aiArt|AiArt_Psych|AIartbattle|AiArtChallenge|aiartcodex|AIArtCreator|aiARTistsUNITE|AIArtistWorkflows|AiArtLounge|AIArtPorn|AiArtShow|AIArtwork|AiArtWow|AIArtZone|aibeingstupid|AiCarArt|AICatgirls|AICharacterDrawing|AiChatGPT|aiCoffeeArt|AiComicBookArt|AiComicBookArt|AIEscher|aifails|AIfreakout|aigamedev|AIGameOfThrones|aiGayArt|AIGenArt|AiGenCarporn|AIGeneratedArt|aigeneratedmemes|AIgeneratednightmares|AIGeneratedPokemon|AIGirlfriend|AiGirlsSexyArt|aigoddesses|AIGrinding|AiHentaiArtwork|Aihotgirl|aiHub|AIisfuckinglit|ailookbook|AImsorryjon|aiMusic|AIpornhub|aipromptprogramming|AIRetrofuturism|aisettings|aispacegirls|aitoolsupdate|AiUncensored|aivideo|AIVideo4all|AiVideoGameArt|AIVisibile|aiwars|AiWholesome|aiyiff|AmazingAI|AnimeAIArt|anyaiart|Art_of_AI|Arthemy|artificial|ArtificialInteligence|ArtIsForEveryone|bard|bigsleep|Celebrity_Ai_Photos|CharacterAI|CharacterAI_No_Filter|Chatbots|ChatGPT|ChatGPTCoding|ChatGPTPro|civitai|claude|ClaudeAI|comfyui|Copilot|craiyon|CursedAI|cursedAIpics|dalle2|dallemini|dawnAi|deepdream|DeepFloydIF|deeplearning|DefendingAI|DefendingAIArt|DimensionTraveler|DiscoDiffusion|dndai|DragonDiffusion|DreamArchitecture|DreamBooth|dreamcasting|DreamstudioAI|DumbAI|DuneAI|DungeonoftheMadMage|EternalAI_org|FanArtAI|FiddlartAi|FurAI|GarfieldAI_art|GeminiAI|GenAI4all|generateforme|generative|generativeAI|GenTube|GithubCopilot|GoogleAI|GoogleAIGoneWild|GoogleGeminiAI|GPT3|hellaflyai|HighEndAI|HQ_AI_Ecchi|ImageGenerators|Indian_AI_Girls|IndianArtAI|indie_games_and_ai|invokeai|JustOneWord|layla_ai|Lensa|LensaFails|leonardoai|lotr_ai_art|LOTRAI|LovingOpenSourceAI|MachineLearning|MBVirtualVixens|MediaSynthesis|microsoft_365_copilot|midjourney|MidJourney2Dalle|midjourney_imagine|MidjourneyArtworks|MidJourneyDiscussions|MidjourneyFails|MidJourneyFantasy|MidjourneyPrompts|momaia|narrative_ai_art|nightcafe|nijijourney|nonutsnightmare|NovelAi|OpenAI|perplexity_ai|Pixai_Official|ProductHunters|PromptArt|promptcraft|PromptDesign|PromptEngineering|PromptSharing|promptsideas|RenaissanceArt_AI|riffusion|sdforall|sdnsfw|SeaArtAI|sexbotlovers|shittyAiArt|SillyTavernAI|singularity|SoraAi|StableDiffusion|StableDiffusionInfo|StableDiffusionUI|starryai|StarWarsAIArt|stupidAI|SukiAI|SunoAI|te_diffusion|TheAIBrain|WaifuDiffusion|weirddalle|WomboArt|Wombodream|wonderAI|WorldbuildingWithAI)$/")
+! Posts from AI Subreddit
+old.reddit.com#?#.content[role="main"] > #siteTable > .thing:matches-attr(data-subreddit="/^(3amAI|ADULT_ART_AI|AgentsOfAI|AI_Agents|Ai_and_Digital_arts|AI_ART|AI_Art_Department|AI_Art_Requests|AI_Art_Series|ai_artworld|AI_developers|Ai_Dragons|Ai_HarryPotter|Ai_Husbando_Art|Ai_PeopleOfColor_Art|Ai_Pokemon|Ai_StarWars_Art|AIAliveSentient|aiArt|AiArt_Psych|AIartbattle|AiArtChallenge|aiartcodex|AIArtCreator|aiARTistsUNITE|AIArtistWorkflows|AiArtLounge|AIArtPorn|AiArtShow|AIArtwork|AiArtWow|AIArtZone|aibeingstupid|AiCarArt|AICatgirls|AICharacterDrawing|AiChatGPT|aiCoffeeArt|AiComicBookArt|AiComicBookArt|AIEscher|aifails|AIfreakout|aigamedev|AIGameOfThrones|aiGayArt|AIGenArt|AiGenCarporn|AIGeneratedArt|aigeneratedmemes|AIgeneratednightmares|AIGeneratedPokemon|AIGirlfriend|AiGirlsSexyArt|aigoddesses|AIGrinding|AiHentaiArtwork|Aihotgirl|aiHub|AIisfuckinglit|ailookbook|AImsorryjon|aiMusic|AIpornhub|aipromptprogramming|AIRetrofuturism|aisettings|aispacegirls|aitoolsupdate|AiUncensored|aivideo|AIVideo4all|AiVideoGameArt|AIVisibile|aiwars|AiWholesome|aiyiff|AmazingAI|AnimeAIArt|anyaiart|Art_of_AI|Arthemy|artificial|ArtificialInteligence|ArtIsForEveryone|bard|bigsleep|Celebrity_Ai_Photos|CharacterAI|CharacterAI_No_Filter|Chatbots|ChatGPT|ChatGPTCoding|ChatGPTPro|civitai|claude|ClaudeAI|comfyui|Copilot|craiyon|CursedAI|cursedAIpics|dalle2|dallemini|dawnAi|deepdream|DeepFloydIF|deeplearning|DefendingAI|DefendingAIArt|DimensionTraveler|DiscoDiffusion|dndai|DragonDiffusion|DreamArchitecture|DreamBooth|dreamcasting|DreamstudioAI|DumbAI|DuneAI|DungeonoftheMadMage|EternalAI_org|FanArtAI|FiddlartAi|FurAI|GarfieldAI_art|GeminiAI|GenAI4all|generateforme|generative|generativeAI|GenTube|GithubCopilot|GoogleAI|GoogleAIGoneWild|GoogleGeminiAI|GPT3|hellaflyai|HighEndAI|HQ_AI_Ecchi|ImageGenerators|Indian_AI_Girls|IndianArtAI|indie_games_and_ai|invokeai|JustOneWord|layla_ai|Lensa|LensaFails|leonardoai|lotr_ai_art|LOTRAI|LovingOpenSourceAI|MachineLearning|MBVirtualVixens|MediaSynthesis|microsoft_365_copilot|midjourney|MidJourney2Dalle|midjourney_imagine|MidjourneyArtworks|MidJourneyDiscussions|MidjourneyFails|MidJourneyFantasy|MidjourneyPrompts|momaia|narrative_ai_art|nightcafe|nijijourney|nonutsnightmare|NovelAi|OpenAI|perplexity_ai|Pixai_Official|ProductHunters|PromptArt|promptcraft|PromptDesign|PromptEngineering|PromptSharing|promptsideas|RenaissanceArt_AI|riffusion|sdforall|sdnsfw|SeaArtAI|sexbotlovers|shittyAiArt|SillyTavernAI|singularity|SoraAi|StableDiffusion|StableDiffusionInfo|StableDiffusionUI|starryai|StarWarsAIArt|stupidAI|SukiAI|SunoAI|te_diffusion|TheAIBrain|WaifuDiffusion|weirddalle|WomboArt|Wombodream|wonderAI|WorldbuildingWithAI)$/")
+
+! -- https://old.reddit.com/search?q=ai+art (Search results)
+! AI Subreddits
+old.reddit.com#?#.search-result-listing > .search-result-group > .contents > .search-result:has(> .search-result-meta > .search-subscribe-button:matches-attr(data-sr_name="/^(3amAI|ADULT_ART_AI|AgentsOfAI|AI_Agents|Ai_and_Digital_arts|AI_ART|AI_Art_Department|AI_Art_Requests|AI_Art_Series|ai_artworld|AI_developers|Ai_Dragons|Ai_HarryPotter|Ai_Husbando_Art|Ai_PeopleOfColor_Art|Ai_Pokemon|Ai_StarWars_Art|AIAliveSentient|aiArt|AiArt_Psych|AIartbattle|AiArtChallenge|aiartcodex|AIArtCreator|aiARTistsUNITE|AIArtistWorkflows|AiArtLounge|AIArtPorn|AiArtShow|AIArtwork|AiArtWow|AIArtZone|aibeingstupid|AiCarArt|AICatgirls|AICharacterDrawing|AiChatGPT|aiCoffeeArt|AiComicBookArt|AiComicBookArt|AIEscher|aifails|AIfreakout|aigamedev|AIGameOfThrones|aiGayArt|AIGenArt|AiGenCarporn|AIGeneratedArt|aigeneratedmemes|AIgeneratednightmares|AIGeneratedPokemon|AIGirlfriend|AiGirlsSexyArt|aigoddesses|AIGrinding|AiHentaiArtwork|Aihotgirl|aiHub|AIisfuckinglit|ailookbook|AImsorryjon|aiMusic|AIpornhub|aipromptprogramming|AIRetrofuturism|aisettings|aispacegirls|aitoolsupdate|AiUncensored|aivideo|AIVideo4all|AiVideoGameArt|AIVisibile|aiwars|AiWholesome|aiyiff|AmazingAI|AnimeAIArt|anyaiart|Art_of_AI|Arthemy|artificial|ArtificialInteligence|ArtIsForEveryone|bard|bigsleep|Celebrity_Ai_Photos|CharacterAI|CharacterAI_No_Filter|Chatbots|ChatGPT|ChatGPTCoding|ChatGPTPro|civitai|claude|ClaudeAI|comfyui|Copilot|craiyon|CursedAI|cursedAIpics|dalle2|dallemini|dawnAi|deepdream|DeepFloydIF|deeplearning|DefendingAI|DefendingAIArt|DimensionTraveler|DiscoDiffusion|dndai|DragonDiffusion|DreamArchitecture|DreamBooth|dreamcasting|DreamstudioAI|DumbAI|DuneAI|DungeonoftheMadMage|EternalAI_org|FanArtAI|FiddlartAi|FurAI|GarfieldAI_art|GeminiAI|GenAI4all|generateforme|generative|generativeAI|GenTube|GithubCopilot|GoogleAI|GoogleAIGoneWild|GoogleGeminiAI|GPT3|hellaflyai|HighEndAI|HQ_AI_Ecchi|ImageGenerators|Indian_AI_Girls|IndianArtAI|indie_games_and_ai|invokeai|JustOneWord|layla_ai|Lensa|LensaFails|leonardoai|lotr_ai_art|LOTRAI|LovingOpenSourceAI|MachineLearning|MBVirtualVixens|MediaSynthesis|microsoft_365_copilot|midjourney|MidJourney2Dalle|midjourney_imagine|MidjourneyArtworks|MidJourneyDiscussions|MidjourneyFails|MidJourneyFantasy|MidjourneyPrompts|momaia|narrative_ai_art|nightcafe|nijijourney|nonutsnightmare|NovelAi|OpenAI|perplexity_ai|Pixai_Official|ProductHunters|PromptArt|promptcraft|PromptDesign|PromptEngineering|PromptSharing|promptsideas|RenaissanceArt_AI|riffusion|sdforall|sdnsfw|SeaArtAI|sexbotlovers|shittyAiArt|SillyTavernAI|singularity|SoraAi|StableDiffusion|StableDiffusionInfo|StableDiffusionUI|starryai|StarWarsAIArt|stupidAI|SukiAI|SunoAI|te_diffusion|TheAIBrain|WaifuDiffusion|weirddalle|WomboArt|Wombodream|wonderAI|WorldbuildingWithAI)$/"))
+! Posts from AI Subreddits
+old.reddit.com#?#.search-result-listing > .search-result-group > .contents > .search-result:has(> div > .search-result-meta > span:not([class]) > a.search-subreddit-link:has-text("/^r\/(3amAI|ADULT_ART_AI|AgentsOfAI|AI_Agents|Ai_and_Digital_arts|AI_ART|AI_Art_Department|AI_Art_Requests|AI_Art_Series|ai_artworld|AI_developers|Ai_Dragons|Ai_HarryPotter|Ai_Husbando_Art|Ai_PeopleOfColor_Art|Ai_Pokemon|Ai_StarWars_Art|AIAliveSentient|aiArt|AiArt_Psych|AIartbattle|AiArtChallenge|aiartcodex|AIArtCreator|aiARTistsUNITE|AIArtistWorkflows|AiArtLounge|AIArtPorn|AiArtShow|AIArtwork|AiArtWow|AIArtZone|aibeingstupid|AiCarArt|AICatgirls|AICharacterDrawing|AiChatGPT|aiCoffeeArt|AiComicBookArt|AiComicBookArt|AIEscher|aifails|AIfreakout|aigamedev|AIGameOfThrones|aiGayArt|AIGenArt|AiGenCarporn|AIGeneratedArt|aigeneratedmemes|AIgeneratednightmares|AIGeneratedPokemon|AIGirlfriend|AiGirlsSexyArt|aigoddesses|AIGrinding|AiHentaiArtwork|Aihotgirl|aiHub|AIisfuckinglit|ailookbook|AImsorryjon|aiMusic|AIpornhub|aipromptprogramming|AIRetrofuturism|aisettings|aispacegirls|aitoolsupdate|AiUncensored|aivideo|AIVideo4all|AiVideoGameArt|AIVisibile|aiwars|AiWholesome|aiyiff|AmazingAI|AnimeAIArt|anyaiart|Art_of_AI|Arthemy|artificial|ArtificialInteligence|ArtIsForEveryone|bard|bigsleep|Celebrity_Ai_Photos|CharacterAI|CharacterAI_No_Filter|Chatbots|ChatGPT|ChatGPTCoding|ChatGPTPro|civitai|claude|ClaudeAI|comfyui|Copilot|craiyon|CursedAI|cursedAIpics|dalle2|dallemini|dawnAi|deepdream|DeepFloydIF|deeplearning|DefendingAI|DefendingAIArt|DimensionTraveler|DiscoDiffusion|dndai|DragonDiffusion|DreamArchitecture|DreamBooth|dreamcasting|DreamstudioAI|DumbAI|DuneAI|DungeonoftheMadMage|EternalAI_org|FanArtAI|FiddlartAi|FurAI|GarfieldAI_art|GeminiAI|GenAI4all|generateforme|generative|generativeAI|GenTube|GithubCopilot|GoogleAI|GoogleAIGoneWild|GoogleGeminiAI|GPT3|hellaflyai|HighEndAI|HQ_AI_Ecchi|ImageGenerators|Indian_AI_Girls|IndianArtAI|indie_games_and_ai|invokeai|JustOneWord|layla_ai|Lensa|LensaFails|leonardoai|lotr_ai_art|LOTRAI|LovingOpenSourceAI|MachineLearning|MBVirtualVixens|MediaSynthesis|microsoft_365_copilot|midjourney|MidJourney2Dalle|midjourney_imagine|MidjourneyArtworks|MidJourneyDiscussions|MidjourneyFails|MidJourneyFantasy|MidjourneyPrompts|momaia|narrative_ai_art|nightcafe|nijijourney|nonutsnightmare|NovelAi|OpenAI|perplexity_ai|Pixai_Official|ProductHunters|PromptArt|promptcraft|PromptDesign|PromptEngineering|PromptSharing|promptsideas|RenaissanceArt_AI|riffusion|sdforall|sdnsfw|SeaArtAI|sexbotlovers|shittyAiArt|SillyTavernAI|singularity|SoraAi|StableDiffusion|StableDiffusionInfo|StableDiffusionUI|starryai|StarWarsAIArt|stupidAI|SukiAI|SunoAI|te_diffusion|TheAIBrain|WaifuDiffusion|weirddalle|WomboArt|Wombodream|wonderAI|WorldbuildingWithAI)$/"))
+
+! -- Search subreddits (https://old.reddit.com/subreddits/search?q=aiart)
+! AI Subreddits
+old.reddit.com#?#body.subreddits-page > .content > #siteTable > .thing.subreddit:has(> div.midcol > .subscribe-button:matches-attr(data-sr_name="/^(3amAI|ADULT_ART_AI|AgentsOfAI|AI_Agents|Ai_and_Digital_arts|AI_ART|AI_Art_Department|AI_Art_Requests|AI_Art_Series|ai_artworld|AI_developers|Ai_Dragons|Ai_HarryPotter|Ai_Husbando_Art|Ai_PeopleOfColor_Art|Ai_Pokemon|Ai_StarWars_Art|AIAliveSentient|aiArt|AiArt_Psych|AIartbattle|AiArtChallenge|aiartcodex|AIArtCreator|aiARTistsUNITE|AIArtistWorkflows|AiArtLounge|AIArtPorn|AiArtShow|AIArtwork|AiArtWow|AIArtZone|aibeingstupid|AiCarArt|AICatgirls|AICharacterDrawing|AiChatGPT|aiCoffeeArt|AiComicBookArt|AiComicBookArt|AIEscher|aifails|AIfreakout|aigamedev|AIGameOfThrones|aiGayArt|AIGenArt|AiGenCarporn|AIGeneratedArt|aigeneratedmemes|AIgeneratednightmares|AIGeneratedPokemon|AIGirlfriend|AiGirlsSexyArt|aigoddesses|AIGrinding|AiHentaiArtwork|Aihotgirl|aiHub|AIisfuckinglit|ailookbook|AImsorryjon|aiMusic|AIpornhub|aipromptprogramming|AIRetrofuturism|aisettings|aispacegirls|aitoolsupdate|AiUncensored|aivideo|AIVideo4all|AiVideoGameArt|AIVisibile|aiwars|AiWholesome|aiyiff|AmazingAI|AnimeAIArt|anyaiart|Art_of_AI|Arthemy|artificial|ArtificialInteligence|ArtIsForEveryone|bard|bigsleep|Celebrity_Ai_Photos|CharacterAI|CharacterAI_No_Filter|Chatbots|ChatGPT|ChatGPTCoding|ChatGPTPro|civitai|claude|ClaudeAI|comfyui|Copilot|craiyon|CursedAI|cursedAIpics|dalle2|dallemini|dawnAi|deepdream|DeepFloydIF|deeplearning|DefendingAI|DefendingAIArt|DimensionTraveler|DiscoDiffusion|dndai|DragonDiffusion|DreamArchitecture|DreamBooth|dreamcasting|DreamstudioAI|DumbAI|DuneAI|DungeonoftheMadMage|EternalAI_org|FanArtAI|FiddlartAi|FurAI|GarfieldAI_art|GeminiAI|GenAI4all|generateforme|generative|generativeAI|GenTube|GithubCopilot|GoogleAI|GoogleAIGoneWild|GoogleGeminiAI|GPT3|hellaflyai|HighEndAI|HQ_AI_Ecchi|ImageGenerators|Indian_AI_Girls|IndianArtAI|indie_games_and_ai|invokeai|JustOneWord|layla_ai|Lensa|LensaFails|leonardoai|lotr_ai_art|LOTRAI|LovingOpenSourceAI|MachineLearning|MBVirtualVixens|MediaSynthesis|microsoft_365_copilot|midjourney|MidJourney2Dalle|midjourney_imagine|MidjourneyArtworks|MidJourneyDiscussions|MidjourneyFails|MidJourneyFantasy|MidjourneyPrompts|momaia|narrative_ai_art|nightcafe|nijijourney|nonutsnightmare|NovelAi|OpenAI|perplexity_ai|Pixai_Official|ProductHunters|PromptArt|promptcraft|PromptDesign|PromptEngineering|PromptSharing|promptsideas|RenaissanceArt_AI|riffusion|sdforall|sdnsfw|SeaArtAI|sexbotlovers|shittyAiArt|SillyTavernAI|singularity|SoraAi|StableDiffusion|StableDiffusionInfo|StableDiffusionUI|starryai|StarWarsAIArt|stupidAI|SukiAI|SunoAI|te_diffusion|TheAIBrain|WaifuDiffusion|weirddalle|WomboArt|Wombodream|wonderAI|WorldbuildingWithAI)$/"))
+
+! === Render ===
+! -- https://render.com/docs/your-first-deploy
+! Copy page button
+render.com##.relative.inline-flex.items-stretch.mb-20:has([d="M4,18H2V4A2,2,0,0,1,4,2H18V4H4Z"])
+
+! === Salesforce ===
+! -- https://developer.salesforce.com/docs/platform/lightning-component-reference/guide
+! Copy as markdown
+developer.salesforce.com##doc-content-action-toolbar
+
+! === ScienceDirect ===
+! -- https://www.sciencedirect.com/
+! LeapSpace carousel item.
+! * Checks for exactly 2 slides to avoid filtering if the layout changes in the future
+www.sciencedirect.com###bannerCarouselContent > .carousel-slides:has(:last-child:nth-child(2)) > #tabpanel-0:has(> .leapSpace-banner)
+www.sciencedirect.com###bannerCarouselContent > .carousel-slides:has(:last-child:nth-child(2)) > #tabpanel-0:has(> .leapSpace-banner) + #tabpanel-1 {display: block !important}
+www.sciencedirect.com###bannerCarouselContent .carousel-indicators:has(:last-child:nth-child(2)) > li:nth-child(1):has(>[aria-label="LeapSpace slide"])
+
+! === Shopify ===
+! -- https://www.shopify.com/
+! Header nav > Why Shopify
+www.shopify.com#$#[data-component-name="global-nav-level2"] [href="/sidekick"] {visibility: hidden}
+! "Across AI and on social"
+www.shopify.com#?##ab-section-tab-2:has-text(Across AI and on social.)
+! AI promo sections
+www.shopify.com##[data-component-name="home-agentic-section"]
+www.shopify.com##[data-component-name="home-sidekick-section"]
+www.shopify.com##[data-component-name="home-dev-section"]
+
+! Header nav > Products
+www.shopify.com##.level3-container [href="/sidekick"]
+www.shopify.com##.level3-container [href="/agentic-storefronts"]
+www.shopify.com##.\[grid-area\:belt\] > li:has(> [href="/ucp"])
+
+! -- https://www.shopify.com/website/builder
+! "Create a custom website with AI" section
+www.shopify.com##.hero-second-panel:has(a[data-component-name="ai-store-builder"])
+! FAQ question about AI tools
+www.shopify.com#?#[data-section-name="website-builder-faq-section"] [data-component-name="accordion"]:has-text(Does Shopify offer AI tools or features to assist with website creation and design?)
+
+! -- https://admin.shopify.com/ (logged in)
+! Sidebar - Sales channels - Agentic
+admin.shopify.com##[role="button"]:has([href*="/apps/agentic?appLoadId="])
+
+! -- https://shopify.dev/docs
+! Header navbar - Agents
+shopify.dev##nav li:has(> [href="/docs/agents"])
+! Agents card
+shopify.dev##[data-section-name="content-card"][class^="_HomeCard_"]:has([href="/docs/agents"])
+
+! === Semrush ===
+! -- https://www.semrush.com/blog/google-tag-manager/
+! "Semrush One" promo in sidebar that mentions AI
+www.semrush.com##[data-test="toc-widget-custom"]
+
+! === SmartBear ===
+! -- https://support.smartbear.com/alertsite/docs/monitors/api/endpoint/jsonpath.html
+! Floating chatbot
+support.smartbear.com###embedded-messaging
+
+! === SourceForge ===
+! -- https://sourceforge.net/projects/crystaldiskinfo/
+! Sidebar - Featured app (Gemini Enterprise Agent)
+sourceforge.net##.m-sidebar-widget:has(.main-image:is([alt="Build Agents and Models on One Platform Icon"], [alt="Ship Agents Faster Icon"]))
+
+! === Spirit Halloween ===
+! Floating chatbot
+||connect.letslinc.com/v1/webChat.js$script,domain=www.spirithalloween.com
+
+! === Square ===
+! -- https://squareup.com/us/en
+! AI Sales Rep chat box
+! * Allows booking an appointment, so may be needed to contact a human
+squareup.com###q-messenger-frame[title="Qualified Messenger"]
+
+! === Stack Overflow ===
+! -- https://stackoverflow.com/
+! Header - Stack Internal
+stackoverflow.com##li:has(> .s-navigation--item[href^="https://stackoverflow.co/internal/"])
+! AI Assist requests
+||stackoverflow.com/ai-assist/$xhr,1p
+! Left sidebar - Stack Internal
+askubuntu.com,serverfault.com,stackexchange.com,stackoverflow.com,superuser.com##.nav-links > .ps-relative:has(.stack-internal-left-tile-image--pinned)
+
+! === Stack Overflow Blog ===
+! -- https://stackoverflow.blog/
+! "AI/ML" category on left sidebar
+stackoverflow.blog##.my4:has(> a[href="/ai/"])
+
+! === Stackify ===
+! -- https://stackify.com/solid-design-liskov-substitution-principle/
+! AI tag in sidebar
+stackify.com##.sidebar [href="https://stackify.com/tag/ai/"]
+
+! === Stripe ===
+! -- https://docs.stripe.com/api
+! View as markdown buttons
+docs.stripe.com##.⚙x1uodc[role="toolbar"]
+
+! === Superhuman Docs ===
+! -- https://docs.superhuman.com/account
+! Left sidebar - Superhuman Docs MCP
+docs.superhuman.com##nav > [href="#mcpConnections"]
+! Settings list - Superhuman Docs MCP
+docs.superhuman.com##[data-coda-ui-id="account-mcp-section"]
+docs.superhuman.com##[data-coda-ui-id="account-mcp-section"] + div
+
+! === TechCrunch ===
+! -- https://techcrunch.com/
+! AI news category in navbar
+techcrunch.com##.wp-block-navigation-link:has(> [data-ctatext="AI"])
+
+! === TechRadar ===
+! AI category in navbar
+www.techradar.com##.meganav-item--top-level:has(> [data-before-rewrite-localise="/tag/ai"])
+
+! === The Verge ===
+! -- https://www.theverge.com/
+! "AI" category in header
+www.theverge.com##[aria-label="Top Navigation"] li:has(> [href="https://www.theverge.com/ai-artificial-intelligence"])
+! "AI" category in header menu (☰)
+www.theverge.com##[aria-label="Drawer Navigation"] li:has(> [aria-label="Collapse 'AI' Section"])
+! "Latest from AI" section
+www.theverge.com##.duet--homepage--category-shelf:has(.sh1kne0[href="/ai-artificial-intelligence"])
+
+! === Time ===
+! -- https://time.com/
+! AI category in header
+time.com##li:has(div > [href="#id-ai-0"])
+
+! === Twilio ===
+! -- https://www.twilio.com/docs/sendgrid/api-reference
+! Copy as markdown
+www.twilio.com##.css-11p3jof[data-paste-element="BUTTON_GROUP"]
+
+! === Ubuntu ===
+! Footer items
+ubuntu.com##.row:has([aria-controls="/ai-footer-nav"])
+ubuntu.com##.p-inline-list__item:has(> [href="https://canonical.com/solutions/ai"])
+
+! === Udemy ===
+! -- https://www.udemy.com/
+! Navbar > Explore > New & Featured > Google AI
+! * Hide section if there are no other items
+www.udemy.com###header-browse-nav-google_certificates--2
+www.udemy.com##.ud-unstyled-list:has(> li:only-child > #header-browse-nav-google_certificates--2)
+www.udemy.com##.ud-heading-sm:has(+ .ud-unstyled-list > li:only-child > #header-browse-nav-google_certificates--2)
+
+! Navbar > Explore > Learn AI
+www.udemy.com###header-browse-nav-learn_ai-3
+
+! === Valnet ===
+! Sites found via https://www.valnetinc.com/en/our-brands
+
+! -- https://www.howtogeek.com/repurposed-old-router-saved-20-dollars/
+! AI Sparkle in left sidebar
+androidpolice.com,backyardboss.net,carbuzz.com,cbr.com,collider.com,dualshockers.com,fextralife.com,footballfancast.com,footballleagueworld.co.uk,gamerant.com,givemesport.com,hardcoregamer.com,hotcars.com,howtogeek.com,makeuseof.com,movieweb.com,pocket-lint.com,screenrant.com,simpleflying.com,thegamer.com,therichest.com,thesportster.com,thethings.com,thetravel.com,topspeed.com,xda-developers.com##.i-sensa
+
+! === Visual Studio Code ===
+! Header - Resources - MCP
+code.visualstudio.com###nav-mcp
+
+! -- https://code.visualstudio.com/docs
+! AI related topic boxes
+code.visualstudio.com##.docs-get-started-card[href="/docs/agents/agents-tutorial"]
+code.visualstudio.com##[role="listitem"]:has(> .feature-card[href^="/docs/agents/"])
+code.visualstudio.com##[role="listitem"]:has(> .feature-card[href^="/docs/agent-customization/"])
+code.visualstudio.com##.docs-latest-item[href^="/docs/agents/"]
+! Sidebar topic
+code.visualstudio.com###main-nav [href="#agentic-articles"]
+
+! -- https://code.visualstudio.com/docs/remote/wsl
+! View as markdown
+code.visualstudio.com##.docs-markdown-actions
+
+! === WordCounter ===
+! -- https://wordcounter.net/
+! "Your text might contain writing issues" promo for Grammarly
+wordcounter.net##.grammarly_warning
+! "Grammar and Spell Check" toolbar button that promos Grammarly
+wordcounter.net###spell-btn:has(#grammarlyON[style*="display:none"])
+
+! === Yahoo ===
+! Navbar - AI topic
+tech.yahoo.com##.group\/mega-nav-item:has([aria-controls="submenu-ai"])
+
+! === Yahoo Finance ===
+! -- https://finance.yahoo.com/
+! Navbar - AI category
+finance.yahoo.com##.featured-nav > li:has(> [href="https://finance.yahoo.com/technology/ai/"])
+
+! === YouTube ===
+! -- https://www.youtube.com/
+! Homepage video topic chip for AI
+www.youtube.com##yt-chip-cloud-chip-renderer[chip-style="STYLE_HOME_FILTER"]:has(.ytChipShapeHost:has-text(/^AI$/))
+! Playables
+www.youtube.com##ytd-rich-section-renderer:has([is-mini-game-card-shelf])
+m.youtube.com##ytm-rich-section-renderer:has(mini-game-card-view-model)
+
+! -- https://www.youtube.com/watch?v=j9gZYYOIG-M (Video page)
+! Trusted filter to disable auto-dubbed audio when video is loaded directly from URL.
+! * Causes a visible page reload when any video is loaded from a URL. Auto-dubbed audio will breifly play before refresh. 
+! * Filter by paintboth1234 (https://www.reddit.com/r/uBlockOrigin/comments/1npyxsc/comment/ng4kmje/)
+www.youtube.com##+js(trusted-replace-node-text, script, (function serverContract(), if("object"===typeof window.ytInitialPlayerResponse){window.ytInitialPlayerResponse=JSON.parse(JSON.stringify(window.ytInitialPlayerResponse));}(function serverContract(), sedCount, 1)
+
+! -- https://www.youtube.com/watch?v=l5NntXg1zOg
+! Add "Made with AI" notice if AI disclaimer is in description
+! * Based on https://www.reddit.com/r/uBlockOrigin/comments/1umdeuf/comment/ovgtopr/
+www.youtube.com#?#.ytwHowThisWasMadeSectionViewModelBodyHeader:has-text("Made with AI"):upward(ytd-watch-flexy):style(--new-text-1:"Made with AI")
+www.youtube.com#?#.ytwHowThisWasMadeSectionViewModelBodyHeader:has-text("Made with AI"):upward(ytd-watch-flexy):style(--new-text-2:"Disclosed in video description")
+www.youtube.com###movie_player::before:style(content:var(--new-text-1); position:absolute; top:12px; right:12px; background:#ff0033; color:#fff; padding:6px 12px 15px; border-radius:6px; font-size:40px; font-weight:700; z-index:999; box-shadow:0 2px 10px rgba(0,0,0,0.6); border:2px solid #fff;)
+www.youtube.com###movie_player::after:style(content:var(--new-text-2); z-index:99999; position:absolute; top:68px; right:65px;)
+
+! -- https://www.youtube.com/watch?v=oh5p5f5_-7A
+!#if adguard
+! Make Automatic Chapter filters work when loading video via direct URL.
+! I believe the issue is caused by YT embedding the data in a JS script, but I'm not sure how
+! this fixes that. ¯\_(ツ)_/¯
+! Source: https://github.com/AdguardTeam/AdguardFilters/commit/73b32db65769d4fa918c05517f0a438df1ae095b
+www.youtube.com#%#(()=>{let t=!1;const i={apply:(i,n,a)=>{try{!t&&window.ytInitialData&&(window.ytInitialData=JSON.parse(JSON.stringify(window.ytInitialData)),t=!0)}catch(t){}return Reflect.apply(i,n,a)}};window.Promise.prototype.then=new Proxy(window.Promise.prototype.then,i)})();
+!#endif
+
+! === YouTube Studio ===
+! - "Chat with Creator Support" icon.
+! * Separated into extra filters, as you are able to get support from a real human
+!   by asking to contact a real person.
+studio.youtube.com##ytcp-sam-chat
+
+! -- Video details
+! Automatic chapter suggestions
+studio.youtube.com###suggestion-button:has([aria-label="Chapters available"])
+
+! === Zazzle ===
+! Floating "Ask Zee" button
+! * Needed for contacting human customer support
+www.zazzle.com##.CcaiLaunchButton_root
+
+! === Zendesk Support ===
+! Floating chatbot button
+support.zendesk.com###launcher
+
+! === Zoom ===
+! -- https://us02web.zoom.us/rec/share/[RECORDED-MEETING-ID]
+! Smart chapters in video playback bar
+! (uBlock Origin)
+zoom.us##+js(json-edit, $..result.recordingSmartChapters)
+! (AdGuard)
+zoom.us#%#//scriptlet('json-prune', '$..result.recordingSmartChapters')
+! Highlights on video playback bar
+zoom.us##.vjs-highlights-bar
+! Highlights checkbox
+! * Class has two versions. Possibly based on if smart chapters are present?
+zoom.us##.highlights-control-wrapper
+zoom.us##.highlight-control-bar-outer-container
+! Summary tab
+zoom.us###tab-summary
+! Summary tab content
+zoom.us###pane-summary
+
+! ------------------------
+
+! === The Porn Links (NSFW) ===
+! Blog post about AI porn vs traditional porn
+thepornlinks.com##.RelatedPosts-hp > [href="https://thepornlinks.com/blog/ai-porn-generators-vs-traditional-porn-sites/"]
+
+
+! ===========================================================================
+! Source list: None of Your Bezos Annoyance Rules (uBlock Origin)
+! Provided by: https://raw.githubusercontent.com/taylr/linkedinsanity/master/none-of-your-bezos.txt
+! Fetched from: https://raw.githubusercontent.com/taylr/linkedinsanity/refs/heads/master/none-of-your-bezos.txt
+! Upstream header removed on merge; all credit to the original author.
+! ===========================================================================
+!! Amazon
+!
+amazon.com##div#ah-dashboard
+amazon.com##div#fresh-shoveler
+amazon.com##div#gw-desktop-herotator
+amazon.com##div[class*=digital-dash-gateway]
+amazon.com##div.huc-first-upsell-row
+amazon.com##div#huc-v2-cobrand-stripe
+amazon.com##div.huc-last-upsell-rows
+amazon.com##div[id*=-upsell-]
+amazon.com##div.welcome-msg
+amazon.com##div[class*=student-overlay]
+amazon.com##div.pwOnboardingHintPopoverWrapper
+! socialification annoyances
+amazon.com##div.amazon-follow
+amazon.com##div.pr-fb-intro-tooltip
+amazon.com##div[id*=authorFollow]
+! Recommendations, History, Featured (RHF) is delayed -- block the HTML fetch
+amazon.com##div[class*=featured-asin]
+amazon.com##div[id*=recommend]
+amazon.com##div.rhf
+amazon.com##div.rhf-frame
+amazon.com##div#rhf-error
+amazon.com/gp/recent-history-footer/external/rhf-handler.html
+amazon.com##div#sc-rec-bottom
+amazon.com##div#sc-rec-right
+amazon.com##div#sc-new-upsell
+amazon.com##div#btfContent
+amazon.com##div.bestsellers
+amazon.com##div#sidebarbtf
+amazon.com##div[id*=_cust-recs]
+amazon.com##div#bia-hcb-widget
+amazon.com##div.desktop-row:has-text(/recommendations for/i)
+amazon.com##div.desktop-row:has-text(/recommended for/i)
+amazon.com##div.desktop-row:has-text(/a night in/i)
+amazon.com##div.desktop-row:has-text(/gift ideas/i)
+amazon.com##div.desktop-row:has-text(/with free/i)
+amazon.com##div[id*=featureAwareness]
+amazon.com##div#content div.a-section:has-text(/recommended for /i)
+amazon.com##div#content div.a-section:has-text(/recommendations/i)
+amazon.com##div#fresh-storefront-container div#centerSlots div.a-row:has-text(/recommended/i)
+amazon.com##div#fresh-storefront-container div#centerSlots div.a-row:has-text(/recommendations/i)
+amazon.com##div#fresh-storefront-container div#centerSlots div.a-row:has-text(/trending near/i)
+amazon.com##div#fresh-storefront-container div#centerSlots div.a-row:has-text(/popular near/i)
+amazon.com##div#centerSlots div.acswidget-carousel:has-text(/featured/i)
+amazon.com##div#fresh-storefront-container div#centerSlots div.a-row
+amazon.com##div.rcmBody
+amazon.com##div#centerSlots div.acsUxWidget
+amazon.com##div.fresh-shoveler
+amazon.com##div[id*=billboard]
+amazon.com##div[id*=editorial]
+amazon.com##div[id*=sidekick]
+amazon.com##div[id*=bia_]
+amazon.com##div.dealContainer
+amazon.com##div[id*=deals-]
+amazon.com##div[id*=nav-flyout-prime]
+amazon.com##div.nav-prime-tt
+amazon.com##ul[id*=recs-ysh]
+amazon.com##div[class*=ysh-]
+amazon.com##div.hud-dashboard-card-v2:has-text(/recommended for/i)
+amazon.com##div.deal-of-the-day
+amazon.*##div[cel_widget_id*=p13n-desktop-ysh_YourStoreHome]
+! search clutter
+amazon.com##div#centerBelowExtraHowsMySearch
+amazon.com##div#hows-my-search
+amazon.com##div.nav-flyout-sidePanel
+amazon.com##div#osp-search
+! page ads and self promotion (incl. 3 ways of quick promotion)
+amazon.com##div#nav-upnav
+amazon.com##div#pdagEncapsulated
+amazon.com##div[id*=QuickPromo]
+amazon.com##div[id*=quick-promo]
+amazon.com##div[id*=quickPromo]
+amazon.com##div#detail-ilm_div
+amazon.com##div#universal-detail-ilm
+amazon.com##div#cbcc_banner
+amazon.com##div#giveaway_feature_div
+amazon.com##div.prime-ad-banner-content
+amazon.com##div#promoGrid
+amazon.com##div.featured:has-text(/sponsored/i)
+amazon.com##div.featured:has-text(/amazon giveaway/i)
+amazon.com##div.sc-java-remote-feature:has-text(/recommendation/i)
+amazon.com##div.reviews-content div.review:has-text(/vine voice/i)
+amazon.com##div#centerSlots div.kepler-carousel-title
+amazon.com##div#centerSlots table.kepler-vendorSponsored-table
+amazon.com##div#centerSlots div.a-row hr.a-divider-normal
+! feature/ads clutter, especially in the side bar
+amazon.com##div#SendSample
+amazon.com##div[id*=sponsoredProducts]
+amazon.com##div#sponsoredProducts2_feature_div
+amazon.com##div#ebooksGiveGift_feature_div
+amazon.com##div#rightCol div#redeemCode_feature_div
+amazon.com##div#tellAFriendBylineBox_feature_div
+amazon.com##div[id*=tellAFriendBox]
+amazon.com##div[id*=tell-a-]
+amazon.com##div#wishlistButtonStack
+amazon.com##div#kcpApp_feature_div
+amazon.com##div[id*=giveaway]
+amazon.com##div[id*=auto-sparkle-]
+amazon.com##div[id*=vse-related]
+amazon.com##div#marketing
+amazon.com##div#issuance-banner
+amazon.com##div.iss-ad-box
+amazon.com##div#ccxsmartshelf_secondaryPanelContent
+! feedback data mining clutter
+amazon.com##iframe#iFrameHMD
+amazon.com##div.bucket:has-text(/tell us about/i)
+amazon.com##div#hmdFormDiv
+amazon.com##div.small:has-text(/Feedback/i)
+amazon.com##span[data-component-type*=feedback]
+! nags
+amazon.com##div[class*=-overlay-container]
+amazon.com##a.kcpAppsPopOver
+amazon.com##div#FeatureAwarenessWidget
+! checkout hijacking / complete your cart diversions and ads
+amazon.com##div.fresh-merchandised-p13n-widget-carousel-container
+amazon.com##div#body-features table.kepler-vendorSponsored-table
+amazon.com##div#body-features div.a-row hr.a-size-large
+! shop by look junk
+amazon.com##li.acs-private-brands-container-background
+amazon.com##div[id*=shopbylook]
+amazon.com##div[class*=shopbylook]
+amazon.com##div[class*="p13n-sc"]
+ssl-images-amazon.com/*/transparent-pixel*
+amazon.com##div.purchasedAsin:-abp-has(div[class*="replaced-asin"])
+amazon.com##div.a-section:-abp-has(span[id*=ad-feedback])
+amazon.com##div.s-search-results > div:-abp-has(span[cel_widget_id="SEARCH_RESULTS-SHOPPING_ADVISER"])
+amazon.com##div#sp_detail_thematic
+!! "themed" banner suggestions
+amazon.com##div#percolate-ui-ilm_div
+amazon.com##div.nav-signin-tt
+!! nags and upsell interruption of checking
+amazon.com##div[id*="-p13n-"]
+amazon.com##div[id*="before-you-go"]
+amazon.com##div.kepler-carousel-container:-abp-has(div.kepler-carousel-title span:has-text(/add.*your cart/i))
+amazon.com##div.kepler-carousel-container:-abp-has(div.kepler-carousel-title span:has-text(/coupon/i))
+!! trick you into installing browser extension that snoops on you everwhere
+amazon.com##div[class*=aa-install]
+!! ads on order details
+amazon.com##div[cel_widget_id*="desktop-yo-orderdetails_"]
+!! recommendation widget ??
+amazon.com##div.recsWidgetContainer
+!! upsells, self-promotion and ads on the page
+amazon.com##div.gw-card-layout div.video-player
+amazon.com##div.gw-card-layout div.celwidget:has-text(/learn more/i)
+amazon.com##div.gw-card-layout div.celwidget:has-text(/see more/i)
+amazon.com##div.gw-card-layout div.celwidget:has-text(/explore more/i)
+amazon.com##div.gw-card-layout div.celwidget:has-text(/shop /i)
+amazon.com##div.gw-card-layout div.celwidget:has-text(/now available/i)
+amazon.com##div.gw-card-layout div.celwidget:has-text(/browse now/i)
+amazon.com##div.gw-card-layout div.celwidget:has-text(/start watching/i)
+amazon.com##div.gw-card-layout div.celwidget:has-text(/watch.* now/i)
+# upsell widget
+amazon.com##div[data-cel-widget*=upsell]
+amazon.com##div[cel_widget_id*=upsell]
+# app nags
+amazon.com##span[id*=app-prompt]
+!! ads for other items (cerberus)
+amazon.com##div#cerberus_feature_div
+!! ads disguised as "advisor"
+amazon.com##div:-abp-has(> span[cel_widget_id*="SHOPPING_ADVISER"])
+!! "related" searches
+amazon.com##span[class*=related-searches]
+!! video spam
+amazon.com##div.s-result-item:-abp-has(span.sbv-video-single-product)
+!! email tracking
+amazon.com/gp/r.html
+! amazon session snooping
+||fls-na.amazon.com/1/batch/1/*$image
+||unagi-na.amazon.com
+||amazon.com/*uedata
+||amazon.com/gp/uedata*
+||amazon.com/gp/redirection/*
+!! annoying nav flyout on RHS with cart
+amazon.com##div#nav-flyout-ewc
+amazon.com##div#live-flagship-root
+amazon.com##div#attach-accessories
+!! search result spam
+amazon.com##div.s-result-item:-abp-has(span[class*="RELATED_POSTS"])
+!! feedback / survey / reviews
+amazon.com##div[id*=survey]
+amazon.*##div.customer-feedback-widget
+amazon.*##span.cr-age-recommendation
+amazon.*##span.cr-solicitation
+amazon.*##div.askQuestionExamples
+!! video nags
+amazon.*##div#vseVideoWidget_cardDeck
+!! excessive ads and motion
+amazon.*##span[cel_widget_id*="FEATURE_CARD"]
+amazon.*##div#localMarketRecommendations
+!! excessive footer
+amazon.*##table.navFooterMoreOnAmazon
+!! data collection bait
+amazon.com##div[class*=mom-nudge]
+!! upsell bundle
+amazon.com##div[id*=bundle_feature]
+amazon.*##span[data-action="bia_button"]
+amazon.*##div[cel_widget_id*="buy-again-carousel"]
+!! click tracking redirect
+amazon.*/gp/r.html
+! shut up alexa
+amazon.*##div.s-widget-container:-abp-has(span:has-text(/Alexa rec/i))
+! upsells and vendor sponsored rows in amazon-local-market
+amazon.*##div[class*=alm-carousel]:-abp-has(h2:has-text(/recommended/i))
+amazon.*##div[class*=alm-carousel]:-abp-has(h2:has-text(/popular/i))
+amazon.*##div[class*=alm-carousel]:-abp-has(h2:has-text(/trending/i))
+amazon.*##div[class*=alm-carousel]:-abp-has(h2:has-text(/complete your/i))
+amazon.*##div[class*="-ad-row"]
+! stop showing "replacements" under "buy it again"
+amazon.*##li.a-carousel-card:-abp-has(span[id*=replacement-badge])
+amazon.*##div[id*=gridCell]:-abp-has(span[id*=replacement-badge])
+! "styling" upsell
+amazon.*##div#similarities_feature_div
+! recommendations
+amazon.*##div[cel_widget_id *="p13n-desktop-list"]
+! customer experience feedback engagement bait
+amazon.*##div[id*=CxFeedback]
+! ads in amazon-local-market
+amazon.*##div.acsUxWidget
+! async fetch of ads "coupons"
+amazon.*/fmc/my-ajax-endpoint
+
+
+! ===========================================================================
+! Source list: Good Sports Annoyance Rules (uBlock Origin)
+! Provided by: https://raw.githubusercontent.com/taylr/linkedinsanity/master/good-sports.txt
+! Fetched from: https://raw.githubusercontent.com/taylr/linkedinsanity/refs/heads/master/good-sports.txt
+! Upstream header removed on merge; all credit to the original author.
+! ===========================================================================
+!! yahoo fantasy sports
+!
+yahoo.com##div.Nav-fantasy div.Pbot-lg div.Section:has-text(/Daily Fantasy/i)
+yahoo.com##div.Nav-fantasy div.Pstart-30:has-text(/Other fantasy/i)
+yahoo.com##section#fantasyshop
+yahoo.com##section#celebrity_promo_league
+yahoo.com##section#livedraft-join-mod
+yahoo.com##section#fantasytrophypromo
+yahoo.com##section[id*=promo]
+yahoo.com##section#whatsnew
+yahoo.com##div#ysf-medal-notifications
+yahoo.com##div.ysf-medal
+yahoo.com##section#team-medals
+yahoo.com##img[src*=promo]
+yahoo.com##img[src*=gamead]
+yahoo.com##div.yui3-overlay-mask
+yahoo.com##div.yui3-overlay-modal
+yahoo.com##a.yfa-rapid-beacon
+yahoo.com##div[class*=surveymonkey]
+yahoo.com##section#rollover
+yahoo.com##div.fantasy-life-card
+yahoo.com##div#ffl-banner
+sports.yahoo.com##a#uh-mail
+yahoo.com##div.YDC-Lead
+yahoo.com##div.ys-teams-nav
+# hero banner nag
+yahoo.com##div#yspcontenthero
+yimg.com/cv/api/fantasy/nfl/*left*@*x.$image
+yimg.com/cv/api/fantasy/nfl/*right*@*x.$image
+yimg.com/cv/api/fantasy/nfl/*top*@*x.$image
+! yahoo nav junk
+yahoo.com##li#uh-tb-tumblrfooter-rms-ads-container ng-scope
+yahoo.com##li#uh-tb-news
+yahoo.com##li#uh-tb-sports
+yahoo.com##li#uh-tb-entertainment
+yahoo.com##li#uh-tb-finance
+yahoo.com##li#uh-tb-lifestyle
+yahoo.com##li#uh-tb-answers
+yahoo.com##li#uh-tb-groups
+yahoo.com##li#uh-tb-mobile
+yahoo.com##li#uh-tb-more
+yahoo.com##li[id*=promo]
+yahoo.com##div[id*=FeatureBar]
+yahoo.com##a[title=Tickets]
+yahoo.com##a[title=Shop NFL Gear]
+yahoo.com##div#nr-secondtier-nav-main div[data-dropdown-key=more-items]
+!! yahoo general
+yahoo.com##div.nr-applet-moreNav
+! flyout nav annoyances
+yahoo.com##li.nr-applet-main-nav-item:-abp-has(a[title=NBA])
+yahoo.com##li.nr-applet-main-nav-item:-abp-has(a[title=MLB])
+yahoo.com##li.nr-applet-main-nav-item:-abp-has(a[title=NCAAF])
+yahoo.com##li.nr-applet-main-nav-item:-abp-has(a[title=Soccer])
+yahoo.com##li.nr-applet-main-nav-item:-abp-has(a[title=Golf])
+yahoo.com##li.nr-applet-main-nav-item:-abp-has(a[title=NCAAB])
+yahoo.com##li.nr-applet-main-nav-item:-abp-has(a[title=MMA])
+yahoo.com##li.nr-applet-main-nav-item:-abp-has(a[title="World Cup"])
+yahoo.com##li.nr-applet-main-nav-item:-abp-has(a[title=NHL])
+yahoo.com##li.nr-applet-main-nav-item:-abp-has(a[title=Boxing])
+yahoo.com##li.nr-applet-main-nav-item:-abp-has(a[title=NASCAR])
+yahoo.com##li.nr-applet-main-nav-item:-abp-has(a[title=Tennis])
+yahoo.com##li.nr-applet-main-nav-item:-abp-has(a[title=NCAAW])
+yahoo.com##li.nr-applet-main-nav-item:-abp-has(a[title=Olympics])
+yahoo.com##li.nr-applet-main-nav-item:-abp-has(a[title=Indycar])
+yahoo.com##li.nr-applet-main-nav-item:-abp-has(a[title="Horse Racing"])
+yahoo.com##li.nr-applet-main-nav-item:-abp-has(a[title="Cycling"])
+yahoo.com##li.nr-applet-main-nav-item:-abp-has(a[title="Odds"])
+yahoo.com##li.nr-applet-main-nav-item:-abp-has(a[title="WNBA"])
+yahoo.com##li.nr-applet-main-nav-item:-abp-has(a[title="Videos"])
+yahoo.com##li.nr-applet-main-nav-item:-abp-has(a[title="Podcasts"])
+yahoo.com##li.nr-applet-main-nav-item:-abp-has(a[title="Rivals"])
+yahoo.com##li.nr-applet-main-nav-item:-abp-has(a[title="Shop"])
+yahoo.com##li.nr-applet-main-nav-item:-abp-has(a[title="Help"])
+yahoo.com##li.nr-applet-main-nav-item:-abp-has(a[title="Jobs"])
+! don't give yahoo personal info
+yahoo.com##a.ys-personalize-link
+! yahoo fantasy
+sports.yahoo.com##div[id*="FantasySlatePromo"]
+sports.yahoo.com##div[id*="PromoImage"]
+sports.yahoo.com##div.ys-interstitial-container
+sports.yahoo.com##div[id*=Interstitial]
+sports.yahoo.com##div[id*=Seatgeek]
+fantasysports.yahoo.com##div[class*="pill-promo"]
+fantasysports.yahoo.com##div#cashchallenges
+fantasysports.yahoo.com##section#teamnotes div[data-target*="profiles.sports.yahoo.com"]
+!
+fantasysports.yahoo.com##div#hybrid_entry_point
+fantasysports.yahoo.com##div.Tst-smart-ad
+fantasysports.yahoo.com##div#yspmh
+fantasysports.yahoo.com##div#trade_acquire_player_insights
+fantasysports.yahoo.com##div#trade_away_player_insights
+fantasysports.yahoo.com##header > div div:-abp-has(> div:has-text(/Presented By/i))
+fantasysports.yahoo.com##div#fantasy-matchup-banner
+!! useless search bar
+fantasysports.yahoo.com##div#ybar-search-box-container
+!! daily fantasy ads / images
+s.yimg.com/cv/apiv2/fantasy/daily/*
+fantasysports.yahoo.com##div.Bdr-radius:-abp-has(> div > div:has-text(/Daily Fantasy/i))
+!! sidebar ads
+fantasysports.yahoo.com##section#biggest-blowout-mini > footer
+!! "experts"
+fantasysports.yahoo.com##section#home-fantasy-experts
+!! recap junk
+fantasysports.yahoo.com##section#biggest-blowout-mini a[href*="recap"]
+fantasysports.yahoo.com##section#biggest-blowout-mini a[href*="biggest_blowout"]
+!! tracking
+fantasysports.yahoo.com##div#monalixa-eyebrow
+fantasysports.yahoo.com##a[href*="/track/tgt/clk"]
+!
+!! cbssports
+!
+cbssports.com##div[id*=promo]
+cbssports.com##aside[class*="-seo"]
+cbssports.com##div.LiveBlogStreamContainer
+cbssports.com##div.site-footer-partners
+cbssports.com##section.Newsletter-container
+!
+!! Fantasy Pros
+!
+fantasypros.com##div.slideout-promo
+fantasypros.com##div[class*=promo]
+! fantasypros
+fantasypros.com##section.deposit-offer
+fantasypros.com/css/top_banner.css
+fantasypros.com##div#top-banner
+fantasypros.com##div#customScoringModal.upgrade-modal
+fantasypros.com##div.modal-backdrop.in
+||cdn.fantasypros.com/realtime/media_trust.js
+! overlay nag for switching to redesign
+fantasypros.com##section#ecr-opt-in
+fantasypros.com##div.pcast-wrap
+fantasypros.com##div.pcast-hide-close
+fantasypros.com##section[class*=product-updates]
+fantasypros.com##span[class*="player-prop-bet"]
+fantasypros.com##section[class*=premium-offers]
+fantasypros.com##section[class*=feature-highlight]
+fantasypros.com##strong:has-text(/sponsor|use code/i)
+fantasypros.com##b:has-text(/pristine matchup/i)
+fantasypros.com##i:has-text(/pristine auction/i)
+fantasypros.com##a[href*='pristine']
+!
+!! espn
+!
+! espn / fantasy analytics snooping
+espncdn.com/*/espn-analytics.js
+a.espncdn.com/redesign/0.564.0/js/espn-analytics.js
+!
+!! oddsshark
+!
+oddsshark.com##div#highlighted
+!
+!! actionnetwork
+!
+actionnetwork.com##[class*="affiliates-sidebar"]
+actionnetwork.com##[class*="odds-explainer"]
+actionnetwork.com##[class*="odds-tools"]
+actionnetwork.com##footer
+actionnetwork.com##div[class*=marketing-modal]
+actionnetwork.com##aside.best-odds__right-rail
+!
+!! numberfire
+!
+numberfire.com##div.blackout
+numberfire.com##div.numberFire-login
+numberfire.com##div.numberFire-signup
+numberfire.com##div.signup-interstitial
+! numberfire.com##div#react-scoreboard
+numberfire.com##li.premium
+! numberfire.com##div.draftkit-myteam-modal--icon
+numberfire.com/socket.io
+!
+!! fbschedules
+!
+fbschedules.com##a[href*="prf.hn"]
+
+
+! ===========================================================================
+! Source list: Anti APKMirror Ads and Countdown
+! Provided by: https://github.com/kowith337/PersonalFilterListCollection
+! Fetched from: https://raw.githubusercontent.com/kowith337/PersonalFilterListCollection/master/filterlist/specific/AntiAPKMirrorCountdown.txt
+! Upstream header removed on merge; all credit to the original author.
+! ===========================================================================
+! Author: kowith337
+! Mirror: https://gitlab.com/kowith337/PersonalFilterListCollection/raw/master/filterlist/specific/AntiAPKMirrorCountdown.txt
+
+! Stop making some tears!
+||apkmirror.com/wp-content/themes/APKMirror/images/sadkitten.png$important
+
+! DOM
+apkmirror.com#?#.OUTBRAIN
+apkmirror.com#?#.appRow:if(.gooWidget)
+apkmirror.com#?#.advertisement-text
+apkmirror.com#?#.amazon-ad
+apkmirror.com#?#.downloadCountdown
+apkmirror.com#?#.gooWidget
+apkmirror.com#?#.google-ad-leaderboard
+apkmirror.com#?#.google-ad-square-sidebar
+apkmirror.com#?#.promotedApp
+apkmirror.com#?##sidebar .listWidget:has-text(/Follow APK Mirror/i)
+
+! 3P domains block
+||amazon-adsystem.com$domain=apkmirror.com,important
+||consensu.org$domain=apkmirror.com,important
+||crsspxl.com$domain=apkmirror.com,important
+||google-analytics.com$domain=apkmirror.com,important
+||googlesyndication.com$domain=apkmirror.com,important
+||instant.page$domain=apkmirror.com,important
+||outbrain.com$domain=apkmirror.com,important
+||pagefair.*$domain=apkmirror.com,important
+||pro-market.net$domain=apkmirror.com,important
+||quantserve.com$domain=apkmirror.com,important
+||referrer.disqus.com$domain=apkmirror.com,important
+||scorecardresearch.com$domain=apkmirror.com,important
+
+! Scriptlets
+apkmirror.com#?#+js(aopr, visibleAds)
+apkmirror.com#?#+js(aopw, #downloadCountdownBar)
+apkmirror.com#?#+js(aopw, ranTwice)
+apkmirror.com#?#+js(aopw, timerInterval)
+apkmirror.com#?#+js(set, visibleEl, noopFunc)
+
+
+! ===========================================================================
+! Source list: (untitled upstream list)
+! Fetched from: https://tetrax-10.github.io/imdb-clean-as-fuck/imdb-clean-as-fuck-with-better-styles.txt
+! Upstream header removed on merge; all credit to the original author.
+! ===========================================================================
+www.imdb.com#$#.ipc-poster-card:has(>.ipc-poster-card__actions){padding-bottom:0 !important;}
+imdb.com##.ipc-poster-card__actions
+imdb.com#$#.ipc-poster-card__title{white-space:nowrap !important;text-align:center !important;display:inline-block !important;}
+imdb.com#$#.ipc-poster-card__title>span{vertical-align:-webkit-baseline-middle !important;}
+imdb.com#$#.ipc-poster-card__title.ipc-poster-card__title--clickable:hover{text-decoration:none !important;}
+imdb.com#$#.ipc-rating-star-group{align-self:center !important;}
+imdb.com#$#.ipc-rating-star-group .ipc-rating-star--currentUser,.ipc-rating-star-group .ipc-rating-star--imdb{margin:0 .5rem !important;}
+imdb.com#$#.ipc-poster-card__title:has(+.gtc-title-metadata){padding-top:1rem !important;}
+imdb.com##.gtc-title-metadata
+imdb.com#$#.gli-rating-group:has(~.gtc-title-metadata) .ipc-rate-button.ipc-rate-button--rated .ipc-rating-star{padding:0px .5rem !important;}
+imdb.com##footer.imdb-footer
+imdb.com##.imdb-header__nav-drawer .navlinkcat:has(input[data-category-id=video],#nav-link-categories-awards,#nav-link-categories-celebs,#nav-link-categories-comm)
+imdb.com##.imdb-header__nav-drawer .navlinkcat__listContainerInner>ul>a:has-text(/Movie Spotlight|Movie News|Showtimes & Tickets|on TV & Streaming|TV News/i)
+m.imdb.com##.imdb-header__nav-drawer  a[href*="https://pro.imdb"],.imdb-header__nav-drawer  label[aria-label=language-select]
+imdb.com#$#.ipc-promptable-base__panel .ipc-promptable-base__content>div{padding-bottom:0 !important;}
+imdb.com##.ipc-promptable-base__panel .ipc-promptable-base__content>div>div:is(:has(>.ipc-expandableSection),:has(>.character-summary-episodic-credit))
+imdb.com##.ipc-promptable-base__panel .ipc-promptable-base__content>div>div:has(>div:has-text(/STREAMING/i))
+imdb.com##nav#imdbHeader .navbar__imdbpro,nav#imdbHeader div:has(>label[aria-label="Toggle language selector"])
+m.imdb.com##nav#imdbHeader  a[aria-label="Use app"]
+imdb.com##nav#imdbHeader li.react-autosuggest__suggestion--first:has(>a:not([href^="/name"]):not([href^="/title"]))
+imdb.com##.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center section[data-testid=Episodes]>div[data-testid=episodes-header],.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center section[data-testid=Episodes]>div[data-testid=episodes-header]+div>div:not([data-testid=episodes-browse-episodes])
+imdb.com##.ipc-page-content-container--full>.ipc-page-content-container.ipc-page-content-container--center section[cel_widget_id=DynamicFeature_PopularCelebrities],.ipc-page-content-container--full>.ipc-page-content-container.ipc-page-content-container--center div[data-testid=whatToWatch_title],.ipc-page-content-container--full>.ipc-page-content-container.ipc-page-content-container--center>div.ipc-page-grid:not(.page-grid),.ipc-page-content-container--full>.ipc-page-content-container.ipc-page-content-container--center>div.ipc-page-grid:has(div#featured-today,iframe,section.more-to-watch,div#imdb-originals,#editors-picks,#born-today,#top-news),.ipc-page-content-container--full>.ipc-page-content-container.ipc-page-content-container--center>div:has(#in-theaters,#top-box-office,#coming-soon-movie)
+imdb.com##.ipc-poster-card .gli-meter-title-header
+imdb.com##section[data-testid=chart-layout-sidebar]>div[class],section[data-testid=chart-layout-sidebar]>div[data-testid]
+imdb.com#$#ul.compact-list-view .ipc-metadata-list-summary-item{padding-top:20px !important;padding-bottom:20px !important;}
+imdb.com#$#ul.compact-list-view li.ipc-metadata-list-summary-item>:first-child{margin-right:1rem !important;width:7rem !important;}
+imdb.com###content-2-wide:not([class]) #sidebar>div:not(.list-activity-widget)
+imdb.com###rvi-div>.recently-viewed
+imdb.com##.lister-item-content>p:has(a[href*="/name/"]),.lister-item-content>div.wtw-option-standalone
+imdb.com#$#.ipc-btn--theme-base:not(:disabled).ipc-btn--core-accent1,.ipc-btn--theme-base:not(:disabled).ipc-btn--core-accent1 .ipc-split-button__btn,.ipc-btn--theme-base:not(:disabled).ipc-btn--core-accent1 .ipc-split-button__iconBtn,.ipc-btn--theme-baseAlt:not(:disabled).ipc-btn--core-accent1,.ipc-btn--theme-baseAlt:not(:disabled).ipc-btn--core-accent1 .ipc-split-button__btn,.ipc-btn--theme-baseAlt:not(:disabled).ipc-btn--core-accent1 .ipc-split-button__iconBtn{background:#f5c518 !important;color:#000 !important;border-radius:10px !important;}
+imdb.com#$#.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center .title-cast-item__avatar{min-width:calc(36% - 1.3125rem) !important;}
+imdb.com#$#.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center section[data-testid=title-cast] .ipc-media--avatar-circle,.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center section[data-testid=title-cast] .ipc-avatar,.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center section[data-testid=title-cast] .ipc-avatar .ipc-lockup-overlay,.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center section[data-testid=title-cast] .ipc-avatar .ipc-lockup-overlay__screen{border-radius:.75rem !important;}
+imdb.com#$#.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center section[data-testid=Photos] .ipc-media--base,.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center section[data-testid=Photos] .ipc-image{border-radius:.75rem !important;}
+imdb.com##.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center section[data-testid=videos-section],.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center section[data-testid=DidYouKnow],.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center section[data-testid=Storyline] ul.ipc-metadata-list,.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center section[data-testid=News],.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center section[data-testid=BoxOffice],.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center section[data-testid=contribution],.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center section[cel_widget_id=StaticFeature_FAQ],.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center section:has(>div>div[data-testid=top-picks--title]),.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center section[cel_widget_id=StaticFeature_Awards],.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center section:has(>section[data-testid=main-column-editorial-single])
+imdb.com##.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center .right-rail-more-to-explore
+imdb.com##.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center section[data-testid=title-cast]>ul
+imdb.com##.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center li:has(#ProUpsellLink)
+imdb.com##.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center div:not([class])>div:has(div[data-testid=tm-box-woc-text])
+m.imdb.com##.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center  div:has(>a[data-testid=hero__video-link],>a[data-testid=hero__photo-link])
+imdb.com##.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center ul[data-testid=reviewContent-all-reviews]
+imdb.com##.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center section[data-testid=MoreLikeThis] div:has(>a[aria-label="More information"])
+imdb.com##.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center section[data-testid=Details] .ipc-metadata-list li[data-testid=title-details-companycredits]
+imdb.com#$#.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center .ipc-page-section div:has(>div[data-testid=hero-subnav-bar-left-block]),.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center .ipc-page-section div:has(>div[data-testid=hero-subnav-bar-right-block]:not(:has(>div[data-testid=hero-list-subnav-export-button]))){visibility:hidden !important;height:20px !important;}
+imdb.com##.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center div:has(>div[data-testid=hero-rating-bar__user-rating])>div[data-testid*=hero-rating-bar__]>div
+m.imdb.com##.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center  div[data-testid=hero-rating-bar__aggregate-rating__score]>span:has-text("/")
+imdb.com##.starmeter-logo
+imdb.com##ul.ipc-metadata-list>li:has(>a[href*=pro])
+imdb.com##.ipc-page-content-container--full>.ipc-page-content-container.ipc-page-content-container--center>section>div>div>div:has(>section[data-testid=more-results-section],>section[data-testid=advanced-search-section])
+imdb.com##.results-section-exact-match-btn
+imdb.com##.ipc-page-content-container--full .ipc-page-content-container.ipc-page-content-container--center section:has(>section[data-testid=embeddable-section])
+imdb.com##div[data-testid=list-author-and-metrics]>:not(:first-child)
+imdb.com#$#div[data-testid=list-author-and-metrics]:has(+.list-description.editable-trigger)>:first-child{margin-bottom:1.5rem !important;}
+imdb.com##div[role=tabpanel]>div>div:has-text(/Browse these IMDb collections/i)
+imdb.com##section:has(>div>p:has-text(/Browse these IMDb collections/i))
+
+
+! ===========================================================================
+! Source list: ❌ Adult Annoyances List
+! Provided by: https://github.com/yokoffing/filterlists
+! Fetched from: https://raw.githubusercontent.com/yokoffing/filterlists/refs/heads/main/adult_annoyance_list.txt
+! Upstream header removed on merge; all credit to the original author.
+! ===========================================================================
+||yeswegays.com^$badfilter
+@@/contents/images-banners/*$domain=yeswegays.com
+||bonertraffic.mobi^$3p
+||cc.boyfriendtv.com/bftv/*.jpg$image
+||cc.boyfriendtv.com/bftv/b/img/*.jpg$image
+||cc.boyfriendtv.com/bftv/www/js/RTABlur-js.min.js$script,domain=www.boyfriendtv.com,important
+||cc.boyfriendtv.com/bftv/paysite$image
+||ejaculationnation.com^
+||go.xhamster.com^
+||masturbaseinvegas.com^$3p
+||porntop.com^$3p
+||vxxx.com^$3p
+||chaturbate.com^$3p
+||ggg.xhamster.com^
+||howcantheydidit.xyz^$3p
+||yoxepo.uno^
+||faxifa.xyz^
+||nutaku.com^
+||xhamsterlive.com$subdocument
+||myvidster.com/ads$image
+||cams.xvideos.com^
+
+! Generic cosmetic filters
+##.b-thumb-col
+##.tabs-related.tabs
+##.related.thumb-list
+##.js-related.related.b-thumb-list
+##.js-recommended-wrapper.recomend.b-thumb-list
+##.js-recommended-wrapper.b-related
+##.b-thumb-col
+##.b-related
+##.js-recommended-wrapper
+##.b-secondary-column__aside
+##.b-links-cloud
+###relatedVideos
+###spot_video_underplayer_livecams
+##.video-page__related
+##.livecams
+###list_videos_related_videos
+##.related-content
+! Easylist rule causes video player to be too large
+manporn.xxx#@#.adv-sidebar
+
+! Cosmetic filters
+!drtuber.com##.aside_panel_video, .section_frame_tools.section, .inner_recent.recent_box
+2bgay.com##.ribbonban
+429men.com###list_videos_related_videos
+429men.com##.fp-brand
+4wank.com##.xpot-horizontal, #list_videos_related_videos
+7vids.com##.media-spot
+aebn.com##.dts-clip-boxcover-cta-container
+allboner.com###commentView, .more-videos
+allboner.com###list_videos_related_videos
+aznude.com##.aznlive-banner
+boy18tube.com##.random-td
+boyfriendtv.com###cookie-wrapper
+boyfriendtv.com##.amateurs-block, .tab-videos-commented.adblock
+boyfriendtv.com##.news-line-item
+boyfriendtv.com##.tab-videos-commented.adblock > .paddingfix.videos
+boyfriendtv.com##.tac.adblock
+boyfriendtv.com##.vtab.js-toggle-content-menu.no-popup
+boyfriendtv.com##[href="https://www.cams.boyfriendtv.com"], .top-tags-box, div.js-toggle-content-wrapper:nth-of-type(7), .js-toggle-content.adblock, div.related-content:nth-of-type(1), .related-content-wrapper
+boyfriendtv.com##td
+cockmeter.com##.inner-col.related-inner-col
+deegx.com##.related-sec
+drtuber.com##.aside_panel_video, .inner_recent.recent_box
+en.vidmo.pro###afrb > div
+eporner.com###commentdiv, #relateddiv
+eporner.com###pbwuvp, commentdiv, relateddiv
+fetishshrine.com##.block-categories.thumbs.categories-list, .content-aside, .related-videos.block-videos.thumbs, .user-comments
+fetishshrine.com##.related-aside
+gay4porn.com###list_videos_recommended_videos
+gay4porn.com###list_videos_related_videos
+gay4porn.com##.pignr.I632b9-im-container
+gay4porn.com##.player-right, .performblk
+gayck.com###list_videos_related_videos
+gaydudesfucking.com##.playerban, .side-banner
+gayfuckporn.com##.clearfix.b-videos
+gaygo.tv##.chat-bar, .flirt-block
+gaygo.tv##.thumbs-container.list-view, #relatedBlock, div > .replaceBlock
+gaymenring.com##.b-thumb-col
+gaymenring.com##.js-recommended-wrapper.b-related
+gayporno.fm##.b-thumb-col, .js-recommended-wrapper.b-recommended
+gaysearch.com###commentView, .footer, .more-videos
+gaysearch.com###list_videos_related_videos
+gaysimple.com##.aside
+gaytxxx.com##.undp--karp.undp
+gayvids.tv##[href^="https://landing.mennetwork.com/"]
+gettubetv.com##.table
+gotgayporn.com###list_videos_related_videos
+gotgayporn.com##.more-videos, .footer, #video_comments_video_comments
+gotporn.com##.clearfix.video-items-feed > li.live-video-item.video-item > .gravity-push.video-item-link, .sidebar
+hd21.com##.advertisment_block
+hentaiplay.net###footbar:remove()
+hentaiplay.net###video_overlays
+homo.xxx##.btn-dvd.btn
+hotmovs.com##.video-page__related
+icegay.tv##.b-secondary-column__randoms > .b-head--underline.b-head
+jizzberry.com###list_videos_custom_related_sphinx_tab, .flexible-container.content > .box
+jizzberry.com##.nm1KL0eX
+localxh2.com##.yxd-jsp-a
+manporn.xxx##.block-related.video.thumbset, #list_videos_related_videos_container
+me-gay.com##.random-td
+mengem.com###list_videos_related_videos
+monstercock.info##.reltated-sec, .col.comments-col
+mrgay.com##.video-info > section, article, div.wrapper > section, .video-page__related
+mrgay.tube##.video-page__related, div.wrapper > .seo, seo.wrapper, .comments
+musclegayclips.com##.clearfix.b-videos
+needgayporn.com###list_videos_related_videos
+needgayporn.com##.table, center
+nudostar.com##.nudostar
+nudostar.tv##.nav2_a
+nudostar.tv##.zkido_div
+onlygayvideo.com###list_videos_related_videos
+onlygayvideo.com##.table
+onlygayvideo.com##center
+pandamovies.org,speedporn.net##.adbn-wrap
+pandamovies.org,speedporn.net##.nonadbn-wrap
+pictoa.com###menu-10
+pictoa.com###menu-2
+pictoa.com###tab-footer
+pornhub.com###hd-rightColVideoPage, .cmtPrelaodContainer.js-commentReplacement.video-wrapper, .video-wrapper.hd-videos_wrapper.hd-smallerWidth.sectionWrapper
+pornhub.com##.underplayer-thumbs
+pornmd.com##.suggestions-container
+pornone.com##.container.main > .container.content.video_wrapper > .videos.thumblist
+pornone.com##div.w-full.grid-full-col:nth-of-type(2)
+pornoxo.com##.js-toggle-content-wrapper
+pornxs.com##.squares
+privatehomeclips.com##.video-page__comments, .footer
+promo/banners$domain=www.nuvid.com,image
+pxxbay.com##.custom-html-widget
+reddxxx.com##.outline-th-border2.hover\:outline-th-borderHighlight2.outline-1.m-1.relative.hover\:cursor-pointer.hover\:bg-th-postHover.rounded-lg.outline.bg-th-post
+redtube.com###below_footer_ad_content
+redtube.com###video_related_videos_one, #trending_searches
+scrolller.com###root > div.app--desktop > div.popup
+sexytubetop.xyz##.with-sidebar-right.widget-area, .site-footer, .under-video-block
+sinparty.com##.hideonmobile.sidebar.video-page__sidebar, .video-page__actions-wrap.hideonmobile, .dropdown-block--no-desc.hideonmobile.dropdown-block, .video-page__related, div.hideondesktop > .video-page__actions
+starwank.com##.zblurb
+str8ongay.com##.aside-itempage-col
+thegay.tube##.video-page__content > .right, section, .video-page__comments, .footer, #ablock-notify
+thegay.tube##.video-page__related
+theyarehuge.com##.headline
+theyarehuge.com##.main-cams
+theyarehuge.com##.tah-desktop-spot
+theyarehuge.com##.upd-source
+theyarehuge.com##a[href*="live-sex"]
+theyarehuge.com##a[href*="tiktok-porn"]
+thisvid.com##.column-right, #video_comments_video_comments, #list_videos_related_videos2_items, .container > .more-link, div.thumbs-items:nth-of-type(6)
+tubeon.com##.livecams, #spot_video_underplayer_livecams
+twinkvideos.com##.more-videos, .aside > div, #commentView
+txxx.com##.video-ad-videos, .video-comments.comments, .video-comments.comments, .video-ad-videos, .video-videos-slider, .suggestion
+upornia.com##.video-related
+urgayporn.com###list_videos_related_videos_items, .ribbonban
+urgayporn.com##.card-section-model.card-section, .show-more-btn
+vikiporn.com##.bottom-banners, .categories-list.block-cats, .content-aside
+viptube.com###spot_video_underplayer_livecams, .comments-form.form_field, #spot_video_partner_banner, .partner_text_link
+viptube.com##.main > div.stem_related.stem
+vivatube.com###spot_video_underplayer_livecams
+wankoz.com##.container-aside, .related-videos
+xhamster.com##.qi-iNno-ts-init
+xhamster.com##:last-child[data-role="bottom-popup-ads"]
+xhamster.com##[class*="EYCMC"]
+xhamster.com##[data-item="ai-friend"]
+xhamster.com##[data-item="dating"]
+xhamster.com##[data-item="premium"]
+xhamster.com##[data-nav-item-id="cams"]
+xhamster.com##[data-statistic-name="Flirtify"]
+xhamster.com##a[href*="faphouse"]
+xhamster.com##a[href*="lovescape.com"]
+xhamster.com##a[href*="xhamster.com/cam"]
+xhamster.com##a[href*="xhamster.com/ff/out"]
+xhamster.com##div.OBS-bxJ
+xhamster.com##div.trigger.on-hover
+xhamster.com##div[class*="clipstore"]
+xhamster.com##div[class*="premium"]
+xhamster.com##div[class*="rectangle"]
+xhamster.com##div[data-item="lusty-heroes"]
+xhamster.com##div[data-nav-item-id="priority-vpn"]
+xhamster.com##div[data-role*="promo"]
+xvideos.com###tabComments_bottom_page
+xvideos.com##.premium-results-line
+xvideos.com##.related-content
+xxxshake.com###list_videos_custom_related_sphinx_tab, .flexible-container.content > .box
+yeptube.com###spot_video_underplayer_livecams, div.mt10.container:nth-of-type(6), .tr-download, .tr-sponsor
+yeswegays.com###list_videos_related_videos_ajax > .related-videos.box, .categories-list.categories.box
+yeswegays.com##div.box:nth-of-type(3), .video-comment.comments.box, .wrapper-holder > div.container, .footer, .thumb_spots
+youporn.com##.buttonsList.pornstarRow
+youporngay.com###relatedVideos
+youporngay.com###videoComments, .inlineTooltipCntr
+zzztube.com##.toplist
+
+! Sniffies website
+sniffies.com##.ng-star-inserted > .ng-star-inserted.chatholder-row-item
+sniffies.com##.ng-star-inserted.ng-tns-c191-10.house.sidebar.overset-container
+||site.sniffiesassets.com/upgrade-ads/images/s*.jpg$image
+sniffies.com##.ng-tns-c192-9.overset > .ng-tns-c192-9
+sniffies.com##.ng-tns-c192-10.overset > .ng-tns-c192-10
+sniffies.com##.map-main-content > .ng-star-inserted.ng-tns-c192-12
+||site.sniffiesassets.com/upgrade-ads^
+||media.twiliocdn.com^$3p
+
+! URL Tracking
+! https://mrgay.com/video/10166063/arabian-strokes/?autostart=1
+! $removeparam=autostart,domain=mrgay.com
+
+
+! ===========================================================================
+! Source list: 📖 Clean Reading Experience
+! Provided by: https://github.com/yokoffing/filterlists
+! Fetched from: https://raw.githubusercontent.com/yokoffing/filterlists/refs/heads/main/clean_reading_experience.txt
+! Upstream header removed on merge; all credit to the original author.
+! ===========================================================================
+9to5mac.com##p strong:has-text(/^Related/):upward(p)
+aljazeera.com##.more-on
+businessinsider.com##p > strong:has-text(/^Read More:/):upward(p)
+carscoops.com##p strong:has-text(/^Also/):upward(p)
+carscoops.com##p strong:has-text(/^Read/):upward(p)
+carscoops.com##p strong:has-text(/^Related/):upward(p)
+carscoops.com##p strong:has-text(/^See Also/):upward(p)
+cnn.com##.el__leafmedia--standard.el__leafmedia--factbox.el__leafmedia
+cnn.com##.zn-body__read-all > div.el__embedded--standard.el__embedded > .el__article--embed.el__storyelement--standard
+cnn.com##.l-container > .el__embedded--standard.el__embedded
+coindesk.com##i
+cointelegraph.com##p strong:has-text(/^Related/):upward(p)
+cointelegraph.com##p strong:has-text(/^Read/):upward(p)
+cryptonews.net##p strong:has-text(/^Related/):upward(p)
+crypto-news-flash.com##p strong:has-text(/^Related/):upward(p)
+crypto-news-flash.com##p strong:has-text(/^Also Read/):upward(p)
+entrepreneur.com##p strong:has-text(/^Related/):upward(p)
+fayobserver.com##p strong:has-text(/^More/):upward(p)
+fayobserver.com##p strong:has-text(/^Related/):upward(p)
+finbold.com##p strong:has-text(/^Related/):upward(p)
+ghacks.net##p strong:has-text(/^Now You/):upward(p)
+ghacks.net##p strong:has-text(/^Tip/):upward(p)
+hollywoodreporter.com##.u-margin-b-3\@desktop-xl.u-margin-t-4\@desktop-xl.u-margin-tb-250.\/\/.injected-related-story
+hollywoodreporter.com##p strong:has-text(/^PHOTOS/):upward(p)
+hollywoodreporter.com##p strong:has-text(/^STORY/):upward(p)
+mashable.com##.md\:leading-7.md\:text-xl.leading-loose.text-lg.mt-8.font-sans.max-w-3xl.mx-auto.w-full
+msnbc.com##.styles_hasItems__jrj_I.styles_msnbcDailyRecircBody__M8npG
+nbcnews.com##.dn-print.related
+nbcnews.com##p strong:has-text(/^Download the/):upward(p)
+newyorker.com##.ticker-wrapper.ticker-row.grid-items-0.grid-margins.grid
+people.com##p strong:has-text(/^RELATED/):upward(p)
+people.com##p strong:has-text(/^Want/):upward(p)
+people.com##p strong:has-text(/^Never/):upward(p)
+portswigger.net##[href="*"] > .bold, p.text-center, .bold.text-center
+time.com##p strong:has-text(/^Read more/):upward(p)
+techtimes.com##p strong:has-text(/^Also Read/):upward(p)
+techtimes.com##p strong:has-text(/^Read Also/):upward(p)
+theatlantic.com###injected-recirculation-link-2, #injected-recirculation-link-1, #injected-recirculation-link-0, #injected-recirculation-link-3, #injected-recirculation-link-4, #injected-recirculation-link-5, .ArticleMostPopular_root__PvMRH, .ArticleRelatedContentModule_notchedModule__aMW7_, .ArticleRelatedContentMagazine_root__O1NAf, .NonMeteredNudge_root__mBW5s, .SubOnlyPromo_root__ZC4ri
+theintercept.com##.InstreamPromo--promo.InstreamPromo
+theintercept.com##div.PromoteRelatedPost-promo:nth-of-type(6)
+theintercept.com##div.PromoteRelatedPost-promo:nth-of-type(12)
+theintercept.com##.PromoteRelatedPost-promo
+themuse.com##p strong:has-text(/^Read/):upward(p)
+thestreet.com##p strong:has-text(/^Learn how/):upward(p)
+theverge.com###kYgI66 > .c-read-more
+vox.com##.c-read-more
+vox.com##.c-article-footer
+wired.com##.callout--has-top-border.gYlOfh.GenericCalloutWrapper-zksK
+zdnet.com##p strong:has-text(/^SEE/):upward(p)
+zdnet.com##p strong:has-text(/^Also/):upward(p)
+
+
+! ===========================================================================
+! Source list: 🔒 Privacy Essentials
+! Provided by: https://github.com/yokoffing/filterlists
+! Fetched from: https://raw.githubusercontent.com/yokoffing/filterlists/refs/heads/main/privacy_essentials.txt
+! Upstream header removed on merge; all credit to the original author.
+! ===========================================================================
+.checkfront.com/lib/Control.Geocoder*.js$script
+.checkfront.com/reserve/lib/jquery.cookie*.js$script
+/fingerprintjs2$script
+/fp.js$script
+/loginmanager_sniff.js$script
+! ||dailykarma.io^$3p
+! ||appleid.cdn-apple.com$domain=~apple.com|~icloud.com|~x.com|~twitter.com
+||accessibly.app^$3p
+||assets.dailykarma.io^$3p
+||0dcde44a41.com^
+||1105media.com^$3p
+||2mdn.net^$3p
+||2o7.net^
+||7882f4ee63.com^
+||a2sky.com^$3p
+||ablestar.app^$3p
+||ad.exilio.net^
+||addthis.com^
+||adicio.com^$3p
+||adjust.com^$3p
+||adnxs.com^$3p
+||adsensecustomsearchads.com^
+||adserver.yahoo.com^
+||adsessionserv.com^
+||adskeeper.co.uk^$3p
+||advertising.com^$document
+||agilemeasure.com^$3p
+||alooma.com^$3p
+||amospalla.es^
+||animenewsnetwork.com/logger.performance^$1p
+||animenewsnetwork.com/sponsor/$1p
+||anlcld.com^
+||anyroad.com^$3p
+||aolcdn.com/ads/$3p,script
+||api.github.com/_private/browser/errors^
+||api.stacksocial.com^
+||app-measurement.com^
+||arc.io^
+||arctur.^$3p
+||askmediagroup.com^$3p
+||attn.tv^$3p
+||automizely.com^$3p
+||avada-tag-manager.firebaseapp.com^$3p
+||avada.io^$3p
+||b7b06aa9a2.com
+||backinstock.org^$3p
+||baidu.com^$3p
+||bbb.org^$3p
+||beddoe.com^$3p
+||beehaw.org^$3p
+||bestofmedia.com^$3p
+||beta-testing-shopify-tracker.s3.amazonaws.com^$3p
+||bf-ad.net^
+||bimbolive.com^$3p
+||bizzabo.com^$3p
+||blitzen.com^$3p
+||blogsmithmedia.com^$3p,xhr
+||bloomapp-production.herokuapp.com^$3p
+||boldapps.net^$3p
+||bookthatapp.com^$3p
+||booster3000.si^$3p
+||botframework.com^$3p
+||branch.io^$3p
+||bsky.app^$3p
+||budget.com^$3p
+||buymeacoffee.com^$3p
+||bytecache.ml^
+||calculoid.com^$3p,script
+||capturehighered.net^$3p
+||cbox.ws^$3p
+||cbsinteractive.com^$domain=~etonline.com
+! https://github.com/yokoffing/Betterfox/issues/322
+!||cdn.privacy.paramount.com^$3p
+||cdn.pendo.io^$3p
+||cdn.ravenjs.com^$3p,script
+||channelsight.com^$xhr
+||chatango.com^$3p
+||chatbro.com^$3p
+||chimpstatic.com^$3p
+||christianbook.com^$3p
+||cigevo.uno^$3p
+||cleantalk.org^
+||clipboardjs.com^$3p
+||cloudinary.com^$3p,~image
+||coinmarketcap.com^$3p
+||concert.io^$3p
+||connect.getflowbox.com^$3p
+||conscent.in^$3p
+||consensu.org^$redirect=noopjs
+||contentpass.net^
+||coordinatedcub.com^$3p
+||custobar.com^$3p
+||crazyrocket.io^$3p
+||creditsyard.com^$3p
+||d77cf8b870.com^
+||datadoghq-browser-agent.com^
+||datadoghq.com^$domain=~docs.datadoghq.com
+||deadlinefunnel.com^$3p
+||decacopy.com^
+||delvenetworks.com^$3p,script
+||disqus.com^$3p
+||disquscdn.com^$3p
+||dmca.com^$3p
+||dmgmediaprivacy.co.uk^$3p
+||donorbox.org^$3p
+||dowjoneson.com^$3p
+! ||dropbox-dns.com$domain=~dropbox.com|~dropbox-dns.com
+! ||dropbox.com$domain=~dropbox.com|~dropbox-dns.com|~formswift.com
+||dropbox-dns.com^$3p,domain=~dropbox.com|~dropbox-dns.com|~formswift.com
+||dropbox.com^$3p,domain=~dropbox.com|~dropbox-dns.com|~formswift.com
+! ||dropboxusercontent.com$domain=~dropbox.com|~dropbox-dns.com|~uniquestream.net
+||drtuber.desi^$3p
+||duckduckgo.com^$3p,domain=~duckduckgo.com|~spreadprivacy.com
+||eagleapi.io^
+||emailsnow.info^
+||evidon.com^$3p
+||exosrv.com^$3p
+||fbot.me^$3p
+||feedgrabbr.com^$3p
+||flippback.com^$3p
+||forbes.com^$3p,domain=quora.com
+||freshworks.com^$3p
+||foxnews.com^$3p,domain=~foxnews.com
+||fundraiseup.com^$3p
+||future-fie-assets.co.uk^$3p
+||future-fie.co.uk^
+||future.net.uk^$3p,~script
+||futurecdn.net^$xhr
+||geniuslinkcdn.com^$3p
+||geo.cnbc.com^
+||geo.lovely-app.com^
+||geolocation.nexusmedia.workers.dev^
+||get-native.eu^$3p
+||getmetrical.com^$3p
+||getmulberry.com^$3p
+||getsentry.com^$3p
+||getsitecontrol.com^$3p
+||gleamjs.io^
+||gravatar.com^$domain=~gravatar.com
+||gravity-software.com^$3p
+||groupbycloud.com^$3p
+! ||guim.co.uk^$3p,script
+||hawk-assets.co.uk^
+||hawk-tech.co.uk^
+||hawksearch.com^$3p
+||hextom.com^$3p
+||hollywoodreporter.com/fe_data/$1p,xmlhttprequest
+||hotjar-analytics.com^
+||hubspot.com^$3p
+||hudo.com^$inline-script
+||iheart.com^$3p,domain=~iheart.com
+||incartupsell.com^$3p
+||influglue.com^$3p
+||inspectlet.com^$3p
+||inswebt.com^
+||intercom.com^$3p,domain=~koinly.io
+||ip.sp^
+||ipgeolocation.io^
+||iprom.net^$3p
+||ipromcloud.com^$3p
+||jetbluevacations.com^$3p
+||jetlore.com^$3p
+||js.partnerstack.com^$3p
+||js.testfreaks.com^$3p
+||judge.me^$3p
+! ||jwp*.com^$3p,~script,~media,~image
+||kme.si^$3p,~image
+||knowyourapps.com^$3p
+||kount.com^$3p
+||kount.net^$3p
+||kustomerapp.com^$3p,domain=~kustomer.help
+||leadsdome.com^
+||letspin.io^$3p
+||limelight.com^$3p,script
+||list-manage.com^$3p
+||livechat.ivpn.net^
+||livenetlife.com^$3p
+||liveperson.net^$3p
+||lmaxdigital.io
+||loox.io^$3p
+||lowfruitsolutions.com^$3p
+||loyaltylion.net^$3p
+||lpsnmedia.net^$3p
+||lr-hv-in.com^$3p
+||lr-in.com^$3p
+||lura.live^$3p
+||mailchimp.com^$3p
+||marketingautomation.services^$3p
+||marketo.com^
+||maze.co^$3p
+||media.licdn.com^$domain=~licdn.com|~linkedin.com
+||medium.com^$3p,~script,~image
+||memberful.com^$3p
+||metrics.foursixty.com^
+||mgid.com^$3p
+||mimecast.com^$3p
+||moengage.com^$3p
+||montangop.top^
+||montiapm.com^$3p
+||moonpay.io^$all
+||mountain.com^$3p
+||msgstore.www.notion.so^$all
+||myanimelist.net^*/event/$image
+||nepremicnine.net^$3p
+||newsoveraudio.com^$3p
+||nfcube.com^$3p
+||nir.regmedia.co.uk^$3p
+||nitroapps.co^$3p
+||nmaib9.com^$3p
+||npttech.com^$3p
+||nsimg.net
+||ntv.io^$3p
+||nvidpn.com^$3p
+||oath.com^$3p
+||octaneai.com^$3p
+||ogvaruvlkdsm.com^
+||okendo.io^$3p
+||oko.net^$3p
+||olark.com^$3p
+||omnivirt.com^$3p
+||oneall.com^$3p
+||opta.net^
+||opumo.net^$3p
+||origin.com^$3p,domain=origin.com
+||outbrain.com^$3p
+||p-n.io^$3p
+||paht.tech^
+||paisly.com^$3p
+||paradox.ai^$all
+||paywall-prod.appspot.com^
+||paywall.theathletic.com^
+||piano.io$3p
+||pkmods.com$inline-script
+||pmcatalyst-ae.com^$3p
+||polyfill.io^$3p
+||popupmaker.com^$3p
+||pristopmedia.network^
+||pushance.com^$3p
+||qq.com^$3p
+||quantserve.com^$3p
+||readcomiconline.*/Ads/
+||readcomiconline.*/wp-includes/*/*.html$subdocument,1p
+||rebuyengine.com^$3p
+||recommendation-hybrid.wpdigital.net^$all
+||refer.bose.com^
+||rtyche.com^$3p
+||s.aolcdn.com/ads/$3p,script
+||salesforceliveagent.com^$3p
+||sandsiv.com^$3p
+||scroll.com^$3p
+||sdk.asapp.com^
+||sealsubscriptions.com^$3p
+||search.brave.com/api/feedback^
+||secomapp.com^$3p
+||secondego.com^$3p
+||securemetrics.apple.com^$3p
+||segment.com^
+||servebom.com^$3p
+||services.wikia.com^
+||share.qvcemail.com^
+||shutterstock.com^$3p
+||simplecast.com^$3p
+||sitebot.ai^$3p
+||skiocheck.com^$3p
+||slack.com/api/promo.banner^
+||slack.com/api/ublockworkaround^
+||smartfocus.com^$3p
+||smile.io^$3p
+||smind.com^$3p
+||smsbump.com^$3p
+||snapkit.com^$3p
+||sni.star.24ur.com.c.footprint.net^$media
+||soap2day.to^$3p
+||soapps.net^$3p
+||socialshopwave.com^$3p
+||spot.im^$3p
+||startpage.com/do/$image
+@@||startpage.com/do/captcha$image
+||startpage.com/english/$image
+||startpage.com/tst2/$image
+||storage.ko-fi.com^$3p
+||stkbl.app^$3p
+||streetmetrics.io^$3p
+||strike.fox.com^$3p
+||syndetics.com^$3p
+||taboola.com^$3p
+||tags.news.com.au^
+||talk.hyvor.com^$3p
+||tawk.to^$3p
+||teams.microsoft.com^$3p,domain=~microsoft.com|~office.com|~live.com
+||teletarget.ru^
+||thanhhd.com^$3p
+||themessagecloud.com^$3p
+||thunderhead.com^$3p
+||ti-media.net^$~stylesheet,~image
+||tinymce.com^$3p
+||tinypass.com^
+||titsx.com^$3p
+||tradingview.com^$3p
+||tripadvisor.com^$3p
+||trust-provider.com^
+||trustarc.com^$3p
+||truste.com^$3p
+||trustpilot.com^$3p
+||trustx.org^$3p
+||tsmedia.si^$3p
+||tsyndicate.com^$3p
+||turnto.com^$3p
+||typekit.net^
+||typography.com^$3p,~stylesheet,~xhr
+||ubembed.com^
+||upscore.com^$3p
+||urbanairship.com^$3p
+||viafoura.co^$3p
+||viafoura.net^$3p
+||vk.com^$3p,domain=~vk.me
+||vuukle.com^$3p
+||wibbitz.com^$3p
+||widgets.automizely.com^$3p
+||widgets.guidestar.org^
+||yahoo.com^$3p,~image,domain=~aol.*|~yahoo.com
+||yandex.ru^$3p,domain=~aviasales.ru|~dzen.ru
+||yottaa.com^$3p
+||yottlyscript.com^$3p
+||zeropartyforms.com^$3p
+||slickstream.com^$3p,domain=~slickstream.com
+||sitescdn.net^$3p
+||addsearch.com^$3p
+||geo.cprnearme.com^$3p
+||joinground.com^$3p
+||powr.io^$3p
+9anime.*##+js(nosiif, (t))
+fmovies.*##+js(nosiif, try)
+!!! https://github.com/uBlockOrigin/uAssets/commit/9c48940838eb4bff98f2a1a9b9cba1b92c3c8c9a
+! ||tags.tiqcdn.com^
+||paykickstart.com^$3p
+||pressplay.io^$3p
+||convertkit.com^$3p
+||grow.me^$3p
+||getgobot.com^$3p
+||twitcount.com^$3p
+||launchpotato.com^$3p
+||doctify.com^$3p
+! https://camerareadycosmetics.com/
+||minmaxify.com^$3p
+||pwztag.com^$3p
+||beacon.kendall.ai^$3p
+||orderdeadline.com^$3p
+||soundestlink.com^$3p
+||thimatic-apps.com^$3p
+||revenuehunt.com^$3p
+||omnisnippet1.com$3p
+||freegifts.io^$3p
+
+! GENERAL ALLOWLIST
+! https://github.com/crssi/Firefox/blob/master/uBO-Unbreak.txt
+@@*/lwa/WebPages/LwaClient.aspx$subdocument
+@@*/saml/$subdocument
+@@/clarity-*.js$1p,script
+@@/share-link-$1p,xhr
+@@||a-msedge.net^$domain=bing.com
+@@||advertising.com^$1p
+@@||alexa.com^$1p
+@@||amzn.to^$1p
+!@@||assets-jpcust.jwpsrv.com^$image
+@@||assets-jpcust.jwpsrv.com^
+@@||bing.com/maps^
+@@||bing.com/api/maps^
+@@||r.bing.com/rp^
+@@||th.bing.com^
+@@||cbsi.com/dist/optanon.js$script
+@@||cdn-apple.com^$domain=apple.com|icloud.com
+@@||consent.cookiebot.com^$script,domain=adjust.com
+@@||contextual.media.net^$script
+@@||dropboxstatic.com/*/social_icon$stylesheet,domain=dropbox.com
+@@||e.infogram.com/js/dist/embed.js$script
+@@||e.infogram.com^$subdocument
+@@||mailchimp.com^$3p,~image
+@@||omara.cdn-cnj.si^$script
+! @@||paypal.com^$subdocument,popup
+@@||play.vidyard.com^$subdocument,script
+@@||pov.spectrum.net^
+@@||secure.gravatar.com^$image,stylesheet
+@@||udimg.com^$1p
+@@||udimg.com^$domain=urbandictionary.com
+! https://github.com/yokoffing/filterlists/issues/98
+@@||use.typekit.net^$script,font
+
+! GOOGLE
+||accounts.google.com^$3p,domain=~youtube.com|~twitter.com|~x.com
+||ampcid.google.com^$important
+||contributor.google.com^$3p
+||doubleclickbygoogle.com^$3p
+||firebase.com^$3p
+||firebase.googleapis.com^
+||firebaseinstallations.googleapis.com^
+||google-analytics.com^$3p,important
+||google.com/cse/cse.js^
+! ||google.com^$3p,domain=~abc.xyz|~blackdog.ie|~cbsnews.com|~chromium.org|~developer.android.com|~flippity.net|~graysky.app|~gstatic.com|~gptgo.ai|~nest.com|~oldgoogle.neocities.org|~translate.google.com|~youtube-nocookie.com|~youtube.com|~youtube.googleapis.com
+||google.com/shopping/merchantverse^$3p
+||googleadservices.com^$3p,important
+||googlesyndication.com^$important
+||googletagmanager.com^$important
+||googletagservices.com^$important
+! https://github.com/badmojr/1Hosts/issues/1227
+! ||jnn-pa.googleapis.com^$domain=~drive.google.com|~youtube.com
+||news.google.com^$3p
+! https://github.com/yokoffing/Betterfox/issues/323
+! ||play.google.com/log?$xmlhttprequest,important
+||play.google.com^$3p,domain=~graysky.app
+||scholar.google.com^$3p,domain=~google.com
+! ||youtube.com/error_204?^$xhr
+! ||youtube.com/youtubei/v1/log_event^$xhr
+@@||accounts.google.*/ServiceLogin$subdocument
+@@||apis.google.com^
+! @@||apis.google.com^$script,domain=content.googleapis.com|dropbox.com|pathbuilder2e.com
+@@||appspot.com^$subdocument,domain=cloud.google.com
+@@||blogger.*.google.com^$domain=blogspot.com
+@@||blogger.*.google.com^$subdocument
+@@||blogger.com/comment-iframe.$subdocument
+@@||consent.google.com^$subdocument
+@@||docs.google.com^$subdocument,domain=dropbox.com
+@@||drive.google.com^$image
+@@||google-analytics.com/analytics.js$script,domain=amainhobbies.com
+! @@||google.com/maps/$subdocument
+@@||google.com/recaptcha
+! @@||google.com/recaptcha/$subdocument
+! @@||google.com/recaptcha/api.js$script
+@@||google.com^$script,domain=youtube.com
+@@||google*.^$domain=youtube.com|youtube-nocookie.com
+@@||google.com/uds/*visualization$script,stylesheet
+@@||gstaticadssl.*.google.com^$font
+! @@||maps-api-ssl.google.com^$script,image
+! @@||maps.google.*/maps$script,image
+! @@||maps.googleapis.com/maps$script,image,xhr
+@@||mapsengine.google.com/map/embed$subdocument
+@@||youtube-ui.*.google.com^$subdocument,script
+@@||ytimg.*.google.com^$image
+@@||ytimg.com^$script
+! Fix sites that use built-in Google search
+! https://github.com/yokoffing/filterlists/issues/170
+@@||google.com/cse/static^
+@@||cse.google.com/cse^
+!@@||clients1.google.com^
+
+! FACEBOOK
+! Logins (maybe more)
+||connect.facebook.net^$3p,domain=~atlassolutions.com|~facebook.com|~facebook.de|~facebook.fr|~facebook.net|~fb.com|~fb.me|~fbcdn.net|~fbsbx.com|~friendfeed.com|~instagram.com|~internalfb.com|~messenger.com|~oculus.com|~whatsapp.com|~workplace.com
+||connect.facebook.com^$3p,domain=~atlassolutions.com|~facebook.com|~facebook.de|~facebook.fr|~facebook.net|~fb.com|~fb.me|~fbcdn.net|~fbsbx.com|~friendfeed.com|~instagram.com|~internalfb.com|~messenger.com|~oculus.com|~whatsapp.com|~workplace.com
+! Facebook Plugins (3rd-party embedded plugins)
+||facebook.com/plugins/$3p,domain=~atlassolutions.com|~facebook.com|~facebook.de|~facebook.fr|~facebook.net|~fb.com|~fb.me|~fbcdn.net|~fbsbx.com|~friendfeed.com|~instagram.com|~internalfb.com|~messenger.com|~oculus.com|~whatsapp.com|~workplace.com
+! ||fbcdn.net^$3p
+! @@||fbcdn.net^$3p,domain=facebook.com|instagram.com|messenger.com|workplace.com|oculus.com|oculusvr.com|oculusbrand.com|oculusforbusiness.com|onavo.com
+! @@||fbcdn.net^$image,media
+
+! INSTAGRAM
+||graph.facebook.com^$3p,domain=~atlassolutions.com|~facebook.com|~facebook.de|~facebook.fr|~facebook.net|~fb.com|~fb.me|~fbcdn.net|~fbsbx.com|~friendfeed.com|~instagram.com|~internalfb.com|~messenger.com|~oculus.com|~whatsapp.com|~workplace.com
+||graph.facebook.com/logging_client_events
+||graph.facebook.com/?ids=*&callback=$script,3p
+||graph.facebook.com/*/activities?access_token=&event=
+||graph.facebook.com/*?fields=supports_implicit_sdk_logging
+! ||graph.facebook.com^$domain=~facebook.com|~instagram.com
+! ||graph.instagram.com^$domain=~facebook.com|~instagram.com
+! ||instagram.com^$3p,~subdocument
+! @@||instagram.com/p/$subdocument
+! @@||instagram.com^$script
+! @@||-instagram.*.facebook.com^$subdocument
+
+! TWITTER
+||api.twitter.com^$3p,domain=~x.com|~tweetdeck.com|~twitter.com|~twitter.jp
+||platform.twitter.com^$3p,domain=~x.com|~tweetdeck.com|~twitter.com|~twitter.jp
+||twitter.com^$3p,domain=~x.com
+||syndication.twitter.com^
+||t.co^$3p,domain=~x.com|~twitter.com
+!#if ext_ublock
+platform.twitter.com##+js(cookie-remover, /^/)
+! Attempt to use uBO to remove cookies caused by Twitter
+!#endif
+@@||platform.twitter.com/embed/$subdocument
+@@||platform.twitter.com/widgets/$subdocument
+@@||platform.twitter.com^$stylesheet,image,script
+@@||twimg.com^$image
+@@||twitter.com/i/videos/$subdocument
+@@||twitter.map.fastly.net^$domain=twitter.com
+! Breaks Twitter widget using Fanboy Annoyance
+! https://www.cnet.com/news/social-media/twitter-musk-news-timeline-riptwitter-trends-after-employees-resign/
+@@.twitterContainer
+
+! TIKTOK
+!||tiktok.com^$3p
+||ibytedtos.com^$3p,domain=~tiktok.com
+
+! LINKEDIN
+||licdn.com^$3p,domain=~linkedin.com|~lnkd.in
+||linkedin.com^$3p
+
+! PINTEREST
+||pinterest.com^$3p
+
+! TWITCH
+||twitch.tv^$3p,domain=~twitch.tv
+
+! DISCORD
+@@||cdn.discordapp.com^$image
+||discord.com^$3p,domain=~discohook.org|~scam.gay
+||discordapp.com^$3p,domain=~discohook.org|~discord.com|~discordpackage.com|~mee6.xyz|~scam.gay
+
+! 3rd-party Payment Vendors / "Buy Now, Pay Later":
+||global-e.com^$3p
+||static.rechargecdn.com^$3p
+! ||getcatch.com^$3p
+||js.getcatch.com^$3p
+||pay.google.com^$3p,domain=~amtrak.com
+||payments-amazon.com^$3p
+||affirm.com$3p
+||afterpay.com^$3p
+||shoprunner.com^$3p
+||amazonpay.com^$3p
+||payments.amazon.com^$3p
+||sezzle.com^$3p
+||treat.xyz^$3p
+||klarna.com^$3p
+||klarnacdn.net^$3p
+||klarnaservices.com^$3p
+||preorder-now.herokuapp.com^$3p
+||razorpay.com^$3p,domain=~redtape.com
+@@||checkout.razorpay.com^
+||quadpay.com^$3p
+||shop.app^$3p
+||shopbonsai.ca^$3p
+||shopcircleapp.co^$3p
+||shopifycloud.com^$3p
+||shopifysvc.com^$3p
+! Shopify
+||juniphq.com^$3p
+||postscript.io^$3p
+||shoplift.ai$3p
+/AdditionalGoogleAnalyticsScriptSandbox
+/GooglePayButton
+/FacebookPayButton
+! /ShopPay
+!||stripe.com^$3p,domain=~curesarcoma.org|~koinly.io|~patreon.com|~nextdns.io|~controld.com|~quetext.com
+!||js.stripe.com^,domain=~curesarcoma.org|~koinly.io|~patreon.com|~nextdns.io|~controld.com|~quetext.com
+
+! https://satechi.net/products/dual-dock-stand-docking-station-with-nvme-ssd-enclosure/Z2lkOi8vc2hvcGlmeS9Qcm9kdWN0VmFyaWFudC80MDIwNzQ3NjA2NDM0NA==?queryID=fba5c590bd81e82f25714caf8c3407eb
+||buywithprime.amazon.com^$3p
+||amazon-omni-cdn.com^$3p
+||wisepops.net^$3p
+
+! Blocks Paypal and Express Checkouts using Shopify:
+! ||paypal.com^$3p,domain=~ebay.com|~paypal.com|~ticketmaster.com|~form.jotform.com
+! ||paypalobjects.com^$domain=~ebay.com|~paypal.com|~ticketmaster.com
+
+! Apple Pay
+! ||applepay.cdn-apple.com$domain=~apple.com|~icloud.com
+
+! 3p PAYMENT / LOGIN
+##shopify-payment-terms
+##.additional-checkout-buttons.grid__item
+! 3p sign-in buttons
+##.sign-in-google-btn
+##.google.primary.auth
+##.apple.primary.auth
+##.facebook-auth
+##.google-auth
+##._btn-google.social-button
+##._btn-apple.social-button
+##.afterpay__wrapper
+##.dynamic-checkout__buttons
+##.shopify-payment-button
+###googleContainer
+###apple-signin-button
+##.cl-socialButtons
+! Google sign-in on Indeed
+indeed.com##.icl-Card
+
+! BING
+||bing.com^$3p,domain=~bing.com|~login.live.com|~microsoft.com|~msn.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/126174
+||bing.com/fd/ls/lsp.aspx$badfilter
+@@||bing.com/fd/ls/GLinkPing.aspx?
+! Bing reverse image search broken by EL
+bing.com#@#a[href*="/aclick?ld="]
+bing.com##.ins_exp.vsp
+! https://github.com/uBlockOrigin/uAssets/issues/9093
+bing.com##:matches-path(~/shop) a[href*="/aclick?"]:not(.vsp_ads)
+! https://github.com/easylist/easylist/issues/7240
+!#if env_firefox
+bing.com##+js(nosiif, logQueue, 10000)
+!#endif
+! EP - needed for Bing rewards?
+@@||bing.com/rewardsapp/reportactivity?
+
+! MICROSOFT
+! Sharepoint breakage
+@@||microsoft.com^domain=sharepoint.com
+@@||live.com^domain=sharepoint.com
+@@||office.com^domain=sharepoint.com
+
+! Microsoft Outlook breakage
+@@||pipe.aria.microsoft.com^$domain=outlook.live.com|outlook.office.com
+@@||browser.events.data.microsoft.com^$domain=outlook.live.com|outlook.office.com
+
+! from https://github.com/crssi/Firefox/blob/master/uBO-Cosmetic.txt
+! EasyPrivacy
+/log?entry=$badfilter,domain=outlook.office.com
+/postlog?$badfilter,domain=outlook.office.com
+||bing.com/fd/ls/lsp.aspx$badfilter,domain=outlook.office.com
+||data.microsoft.com/OneCollector/$badfilter,domain=outlook.office.com
+||fp.measure.office.com^$badfilter,domain=outlook.office.com
+||microsoft.com/collector/$badfilter,domain=outlook.office.com
+||visualstudio.com/v*/track$3p,badfilter,domain=outlook.office.com
+||visualstudio.com/v2/track$3p,badfilter,domain=outlook.office.com
+! AdGuard Tracking Protection
+||dc.services.visualstudio.com/*/track$badfilter,domain=outlook.office.com
+||dc.services.visualstudio.com/v2/track$badfilter,domain=outlook.office.com
+||virtualearth.net/webservices/v*/loggingservice/loggingservice.svc/log?entry=$badfilter,domain=outlook.office.com
+
+! NYT
+! ||myaccount.nytimes.com^
+||messaging-notifications.api.nytimes.com^
+
+! HuffPost
+||mapi.huffpost.com^
+
+! WP
+||talk.washingtonpost.com^
+||washingtonpost.com/subscribe/
+||subscribe.washingtonpost.com^
+||washingtonpost.com/pwapiv2/$xhr,1p
+
+! AMAZON
+www.amazon.*###universal-detail-ilm,.a-spacing-none.a-section > .sg-row,.AdHolder,#percolate-ui-ilm_div > .celwidget:remove()
+@@||amazon.*/*uedata$image,1p,badfilter
+
+! To access Mozilla reports
+||telemetry.mozilla.org^$badfilter
+
+! https://github.com/easylist/easylist/issues/16298
+||connatix.com/scripts^
+
+! https://connatix.com/advertisers
+||neverbounce.com^$3p
+
+! Outbrain
+||outbrain.com^$3p,domain=~sphere.com
+
+! Allow YouTube link redirect (Privacy Extended)
+@@||youtube.com/redirect?event=*q=http$document
+
+! https://www.vitalydesign.com/pages/contact-us
+||ip-api.com^$3p
+||marker.io^$3p
+
+
+
+! ===========================================================================
+! Source list: 📏 Imperial Units Remover
+! Provided by: https://github.com/DandelionSprout/adfilt/blob/master/Wiki/General-info.md#-english
+! Fetched from: https://raw.githubusercontent.com/DandelionSprout/adfilt/refs/heads/master/Imperial%20Units%20Remover.txt
+! Upstream header removed on merge; all credit to the original author.
+! ===========================================================================
+
+!#if !env_mv3
+!#if !ext_ubol
+!#if !adguard_ext_android_cb
+! Removing miles from dual-unit distance measurements in Google Maps (uBO and AdGuard only)
+google.*##html[lang$=US] #ruler span:first-of-type
+google.*##html[lang=en] #ruler span:first-of-type
+google.*##html:not([lang$=US], [lang=en]) #ruler span:nth-of-type(2)
+
+! Removes imperial measurements from multi-unit displays
+weather.gov###myfcst-tempf
+weather.gov#?#p[class^=myforecast-current-]:has-text(°F)
+holiday-weather.com#?#.temperature_data_container > :has-text(°F)
+holiday-weather.com#?#.distance_data_container > :has-text(miles)
+lematin.ma##.meteo-bloc span
+sveip.no##.wmsb_f
+gismeteo.de##.ifnoie
+!#endif
+!#endif
+!#endif
+
+
+! ===========================================================================
+! Source list: 🕳 Empty Padding Remover
+! Provided by: https://github.com/DandelionSprout/adfilt/blob/master/Wiki/General-info.md#-english
+! Fetched from: https://raw.githubusercontent.com/DandelionSprout/adfilt/refs/heads/master/EmptyPaddingRemover.txt
+! Upstream header removed on merge; all credit to the original author.
+! ===========================================================================
+
+! ——— Generic ———
+##.skille:not(html, body)
+! changeORG, indiegogoCOM, thejcCOM, icelandreviewCOM, birNO, medier24NO, knrGL, nutiminnIS
+! (https://github.com/DandelionSprout/adfilt/issues/923)
+*,~barter.vg##p:has-text(/^\xA0$/):not(:has-text(/\S/)):not(:has(img))
+! https://zh•cn•nikkei•com/politicsaeconomy/stockforex/39110-2020-01-21-09-55-57•html
+! (Exception: https://www•pixiv•net/bookmark•php)
+*##p:has-text(/^\xA0\xA0$/):not(:has-text(/\S/)):not(:has(span))
+!#if !adguard
+! https://nyheder•tv2•dk/2020-02-02-forfatter-derfor-slipper-sportsstjerner-fra-voldtaegtsanklager-uden-skrammer
+! (https://github•com/AdguardTeam/ExtendedCss/issues/159)
+*,~fandom.com##p:has-text(/^ $/):not(:has-text(/\S/)):not(:has(img, input, iframe))
+!#endif
+! As per https://developer•mozilla•org/en-US/docs/Web/CSS/:-moz-only-whitespace
+! (Exception: https://github.com/AdguardTeam/AdguardFilters/issues/119108; https://github.com/DandelionSprout/adfilt/issues/1052)
+~fandom.com,~sahibinden.com##p:empty:not([class],[id])
+!#if !env_chromium
+##p:-moz-only-whitespace
+!#endif
+! lyricsmaniaCOM, songtextemaniaCOM
+##.spacer-20:not(html, body)
+! alraiCOM
+##.space20:not(html, body)
+! talkmoreNO
+! (Exceptions: Various US local newspaper sites, https://github.com/DandelionSprout/adfilt/issues/63/#issuecomment-1086956813)
+!!!*##.spacer:not(html, body):not(:has-text(/\S/))
+!!!trakt.tv#@#.spacer
+!!!mousechief.com#@#.spacer
+! Suffixing ":empty" to it seems to work well…? (https://www•webnots•com/how-to-enable-smb-server-in-windows-pc/; 13/10/2024)
+##div[class=spacer]:empty
+! icelandreviewCOM
+##.mk-padding-divider:not(html, body)
+! https://www•sat24•com/foreloop•aspx?type=0&continent=europa
+###horizontalspace
+! https://newrepublic•com/article/156829/happened-jordan-peterson
+##.section-break:not(html, body)
+! https://mobilabonnement•dk/mobiltesten
+~simplenote.com##.wp-block-spacer:not(html, body)
+! https://www•thetravelinspector•no/news/dobler-prisen-for-nye-pass-bestill-naa
+##.spacer-block:not(html,body)
+! doktor•frettabladid•is
+~gog.com,~adultprime.com##.footer-spacer:not(html, body)
+! https://thedroidguy•com/htc-u11-troubleshooting (25/10/2020)
+##.elementor-spacer:not(html, body)
+! allersNO
+~schengenvisainfo.com##.vc_empty_space:not(html, body)
+! https://byggebolig•no/luft-luft-varmepumpe/erfaringer-med-mitsubishi-kirigamine-6-6/msg445542 (12/11/2020)
+##.body-spacer:not(html, body)
+! https://academickids•com/encyclopedia/index•php/Cream_the_Rabbit (Though the source page is unsalvageable, the general spirit of the entry remains applicable•)
+##.spacer150px:not(html,body)
+! https://travservice•dk/kriterium-og-mesterskab-for-danmark/ (01/10/2024)
+##.et_pb_divider:not(html,body)
+! https://companieshousecyprus•com/company/C189321/ (14/10/2024)
+##div.dfd-spacer-module:empty
+! https://tvtropes•org/pmwiki/pmwiki.php/VideoGame/WarioWareGold
+###top_container_spacing:empty
+
+! ——— Site-specific ———
+indiegogo.com#?#h3:has-text(/^\xA0$/):not(:has-text(/\S/))
+indiegogo.com#?#h2:has-text(/^\xA0$/):not(:has-text(/\S/))
+kentonline.co.uk##.clearfix + .clearfix
+kentonline.co.uk##.line + .clearfix
+skiinfo.*,onthesnow.*##.clear
+alarabiya.net#?#.main-content > section:not(:has(a))
+theweatheroutlook.com##.row20
+appleinsider.com#?#.cfix:has-text(/^\xA0$/):not(:has-text(/\S/))
+ice.no##.air-block
+tnt-tv.no,tnt-tv.dk##.desktop_element.promo
+tnt-tv.no,tnt-tv.dk##.logos
+tnt-tv.no,tnt-tv.dk##.tabs_placeholder
+dyrevennene.no##.td-footer-wrapper
+replacementdocs.com#?#.forumheader3:not(:has(img)):not(:has-text(/\S/)):not(:has(input))
+transfermarkt.com##.clearer
+sat24.com###headermenu
+freedownloadmanager.org###unite
+deviantart.com##iframe[title=DealerAdIframe]
+drhell.web.fc2.com##br
+!#if !env_mobile
+eeconomy.gr##.bgnav:style(max-height:40px!important)
+!#endif
+! https://www•feltet•dk/nyheder/dansker_enig_i_kritik_svaert_ved_at_se_hvad_de_har_at_goere_her/
+feltet.dk##iframe + div[style*="height: 80vh"]:style(height: unset !important)
+!#if env_mobile
+! https://sims•fandom•com/wiki/Special:RecentChanges?hidebots=1&limit=1000&days=30&enhanced=1&urlversion=2
+fandom.com##table[data-mw-revid]:style(margin-left:0!important)
+!#endif
+! For listings with 2 or more related/size notices
+rule34.xxx###status-notices > br:empty
+!#if !env_mobile
+pixiv.net##div[class*=" "]:empty:has(+ aside + aside)
+sims.fandom.com##table[data-mw-revid]:style(margin:2px!important)
+!#endif
+
+! Disqualified entries due to breakage of regular content (Example given)
+!!! *##p:has(br):not(:has-text(/\S/)):not(:has(span)):not(:has(img)) (Caused newlines to fail to work in Slack)
+
+! Media player gradient removals
+viaplay.*##.backdrop-bottom
+telenor.no##section.banner-hero > .gradient
+hbomax.com#?#.vjs-control-bar:style(background: none !important)
+hbomax.com#?#.video-js ~ div:style(background-image: none !important)
+disneyplus.com##.controls__header::before
+disneyplus.com##.controls__footer::before
+disneyplus.com##.fadeIn::before
+rakuten.tv#?#div[data-testid^=video_controls_]:style(background:none!important)
+channel4.com###playerContrastOverlay
+footstreams.*,embed.st##.jw-controls-backdrop:style(background:none!important)
+! netflixCOM
+##.title-episode-gradient:not(html, body)
+netflix.com##div[class^=watch-video--][class*="-container "]:style(background-image: none !important)
+! tv•nrk•no
+##.ludo-layout__gradient:not(html, body)
+tv.nrk.no##:is(.episode-info-gradient,.tv-layout-fill):style(background:unset!important)
+! svtplaySE
+##div[class*=VideoPlayerNew__ui-container--visible]::after
+! viafreeNO
+##.player-bottom-gradient:not(html, body)
+! arenan•yle•fi
+*#?#.playkit-bottom-bar:style(background: none !important)
+*#?#.playkit-top-bar:style(background: none !important)
+! https://www•bbc•com/reel/video/p084pp2h/the-airport-for-celebrities-you-never-knew-existed
+##.p_gradientLayer:not(html, body)
+! https://www•mewatch•sg/watch/Nella-the-Princess-Knight-S2-E18-Piece-of-Cake-Tale-of-Two-Nellas-276115
+##.player-block__fader:not(html, body)
+! https://positivr•fr/plant-moms-les-conseils-pour-verdir-nos-interieurs-fleurissent-sur-tiktok/
+##.c-controls__background:not(html, body)
+! YouTube on PC
+www.youtube.com,35.190.94.206,206.94.190.35.bc.googleusercontent.com##head:has(meta[property$=":video:url"]) + body div[class*="-gradient-bottom "]
+www.youtube.com,35.190.94.206,206.94.190.35.bc.googleusercontent.com##head:has(meta[property$=":video:url"]) + body div[class$=-gradient-bottom]
+##div[class^=ytp-gradient-]
+! https://github.com/AdguardTeam/AdguardFilters/issues/185410
+www.youtube.com,35.190.94.206,206.94.190.35.bc.googleusercontent.com##.ytp-time-display > span:style(font-weight: 800 !important; text-shadow: black 0 0 3px !important)
+! T-We
+twe.no##div[style*=overlayFadeTo]:style(--overlayFadeTo: none !important)
+! HBODiscovery Max
+play.max.com,hbomax.com##div[class*=Gradient-Beam-]:empty
+play.max.com,hbomax.com##div[class^=ProtectionLayer]
+hbomax.com##div[data-testid=protection_layer]
+! https://www•nrk•no/sport/1.17139838 (23/11/2024)
+www.nrk.no##.nrkno-player-controls__bar::before
+! play•tv2•no (27/08/2025)
+play.tv2.no##div[data-testid=player-controls]::before
+! Twitch on PC
+www.twitch.tv##div[data-a-target=player-controls]:style(background:unset!important)
+www.twitch.tv##.top-bar:style(background:unset!important)
+! DR TV
+dr.dk##.player-overlay:style(background:0!important)
+! ARD Mediathek
+de##.ardplayer-background
+
+
+! ===========================================================================
+! Source list: (untitled upstream list)
+! Provided by: https://github.com/DandelionSprout/adfilt/blob/master/Wiki/General-info.md#-english
+! Fetched from: https://raw.githubusercontent.com/DandelionSprout/adfilt/refs/heads/master/Dandelion%20Sprout's%20Website%20Stretcher.txt
+! Upstream header removed on merge; all credit to the original author.
+! ===========================================================================
+! Licence: https://github.com/DandelionSprout/adfilt/blob/master/LICENSE.md
+! Note that the list is designed for screens that are ≥1440px wide, and it should not be used on phones, pre-2007 monitors, or cheap Windows laptops.
+! Special thanks go out to elypter (https://github.com/elypter), who inadvertently taught me that adblockers can be used to edit elements' CSS styles.
+
+! ————————————————————————————————————————
+
+! Category: Prisjakt
+! Redesign
+prisjakt.*,pricespy.*,prisjagt.dk,hintaopas.fi,ledenicheur.fr##.category-page > div:style(max-width: 98vw !important)
+prisjakt.*,pricespy.*,prisjagt.dk,hintaopas.fi,ledenicheur.fr##.category-page--wrapper:style(max-width: none !important)
+prisjakt.*,pricespy.*,prisjagt.dk,hintaopas.fi,ledenicheur.fr##div[class^=Content-]:style(max-width: calc(100vw - 100px) !important)
+prisjakt.*,pricespy.*,prisjagt.dk,hintaopas.fi,ledenicheur.fr##div[class^=PageContent-]:style(max-width: 97vw !important)
+prisjakt.*,pricespy.*,prisjagt.dk,hintaopas.fi,ledenicheur.fr##.category-list--top-level-item:style(flex: unset !important; margin-right: 15px !important)
+prisjakt.*,pricespy.*,prisjagt.dk,hintaopas.fi,ledenicheur.fr##nav[class^=Navigation-]:style(max-width: 95vw !important)
+prisjakt.*,pricespy.*,prisjagt.dk,hintaopas.fi,ledenicheur.fr##div[class^=sc-] > div[class^=sc-]:style(max-width: none !important)
+prisjakt.*,pricespy.*,prisjagt.dk,hintaopas.fi,ledenicheur.fr##.pj-ui-product-listing--item:style(min-width: 200px !important; flex: unset !important)
+prisjakt.*,pricespy.*,prisjagt.dk,hintaopas.fi,ledenicheur.fr##.app--main > div[class^=sc-]:style(max-width: 97vw !important)
+prisjakt.*,pricespy.*,prisjagt.dk,hintaopas.fi,ledenicheur.fr##div[data-test=SidebarDesktop]:style(min-width: unset !important)
+prisjakt.*,pricespy.*,prisjagt.dk,hintaopas.fi,ledenicheur.fr##div[class^=CategoryPageWrapper-sc-]:style(max-width: 1700px !important)
+
+! —————————————————————————————————————————
+
+! Category: Vidlii
+vidlii.com##.wrapper:style(width:1370px !important)
+vidlii.com###vtbl_actions:style(width: 950px !important; margin-right: 10px !important)
+vidlii.com###vtbl_desc:style(width:410px !important)
+vidlii.com###vtbl_pl:style(width:940px !important; height:700px !important)
+vidlii.com##.pr_hd_wrapper:style(width:1350px !important)
+vidlii.com##.search_bar:style(width:600px !important)
+vidlii.com##.h_l:style(width:1030px !important)
+vidlii.com##.vc_r:style(width:1150px !important)
+vidlii.com##.ln2:style(width:220px !important)
+vidlii.com##input#em:style(width:340px !important)
+
+! —————————————————————————————————————————
+
+! Category: MeWe (Deprecated section)
+! General entries
+mewe.com##.header_inner:style(max-width: none !important; margin: 0 20px !important)
+mewe.com##.header_nav_list:style(width:40vw !important)
+mewe.com##.header_logo_wrapper:style(margin: 0 30px !important)
+mewe.com##.header_notification-btn:style(margin: 0 60px !important)
+mewe.com##.content-all-wrapper:style(max-width: none !important; width: 98vw !important)
+mewe.com##.c-mw-post:style(max-width: calc(80vw - 350px)!important)
+mewe.com##.c-mw-postbox-placeholder:style(max-width: none !important)
+mewe.com##.postbox_header_textarea:style(max-width: none !important)
+mewe.com##.c-feed-simple:style(max-width: none !important)
+mewe.com##.nofollow:style(white-space: normal !important)
+mewe.com##.mewe-app-wrapper:style(max-width: none !important)
+mewe.com##.mewe-app-content > .h-size-600:style(max-width: none !important; flex: unset !important)
+
+! Media viewer
+mewe.com##.media-dialog_post--comment-fixed:style(width:40vw !important)
+mewe.com##.media-dialog_inner:style(max-width: none !important)
+mewe.com##.media-dialog.content-high.c-mw-comment-your:style(width:40vw !important)
+
+! Emoji picker
+mewe.com##.c-mw-emoji-picker:style(width:670px !important; margin-left: -300px !important)
+mewe.com##div[class*="c-app-route myworld ember-view"] + div[class*=c-mw-emoji-picker]:style(left: 35vw !important)
+mewe.com##ul.like-category li:style(width:45px !important)
+mewe.com##ul.category li:style(width:45px !important)
+mewe.com##.search.active:style(padding-top:6px !important; padding-bottom:3px !important)
+
+! Groups
+mewe.com###content-wrapper:style(max-width: none !important)
+mewe.com##.group-feed-routable_feed:style(flex-basis: 100% !important)
+mewe.com##.sidebar-right-group:style(width: auto !important)
+
+! Fullscreen chat
+!!!mewe.com##.chat-message_content:style(max-width: 100% !important)
+mewe.com##.chat-message_main:style(flex: unset !important)
+
+! Search results
+mewe.com##.dialog_inner:style(max-width: 80% !important; padding-right: 45px !important)
+mewe.com##.smart-search_results:style(max-width: none !important; width: 70vw !important)
+mewe.com##.smart-search_menu--visible:style(margin-left: -5vw !important)
+
+! Userpages
+mewe.com##.profile-posts-routable_feed:style(flex-basis: 100% !important)
+
+! ——————————————————————————————————————
+
+! Category: Pixiv
+
+! Bookmarks
+pixiv.net##div:style(max-width: none !important)
+pixiv.net##figcaption > div > div:style(width: 90% !important)
+pixiv.net##header > div:style(width: 80vw !important)
+pixiv.net##header > div li:style(margin-right: 35px !important)
+pixiv.net##.layout-column-2:style(width:85vw !important;float:right)
+pixiv.net##.layout-a:style(width:98vw !important)
+pixiv.net##div[class^=sc-] + div[class*=" "]:not([class^=sc-]) > div[class^=sc-][class*=" "]:only-of-type:style(width: unset !important; padding-left: 4px !important)
+
+! Search pages (November 2019 redesign)
+pixiv.net##section > div > ul:style(grid-template-columns: repeat(auto-fill, 175px) !important)
+pixiv.net###root > div > div > div > div > div[class*=" sc"]:only-child:style(padding-left: 10px !important)
+pixiv.net###root > div > div > div:only-child:style(width: 98vw !important; padding: 4px !important)
+pixiv.net##div[class*=" "]:not([class^=sc-]) > div[class*=" sc-"]:style(margin: 10px !important; padding: 4px !important)
+pixiv.net###root > div > div > div:last-child > div:only-child:style(width: 99vw !important; padding: 0 !important)
+pixiv.net###root > div > div > div > div > div > div > ul:style(padding-left: 8px !important)
+pixiv.net##div[class^=sc-]:nth-of-type(4):last-of-type > div[class^=sc-]:only-of-type:style(width: unset !important; padding: 0 3px !important)
+pixiv.net##div[class^=sc-]:nth-of-type(5):last-of-type > div[class^=sc-]:only-of-type:style(width: unset !important; padding: 0 3px !important)
+pixiv.net##div > section:upward(1):style(width: unset !important; padding-left: 8px !important; padding-right: 0px !important)
+! 12th of September 2023
+pixiv.net##section > div > div > ul:style(display: flex !important; gap: 16px !important)
+pixiv.net##section > div + div:not(:first-of-type) > div:first-of-type:style(width: 99vw !important; padding-left: 2px !important)
+
+! Front page (May 2020 redesign)
+pixiv.net###root > div > div > div > div > div > ul:style(padding-left: 8px !important)
+pixiv.net##section > div:last-of-type > div:only-of-type > ul:style(width: 98vw !important)
+pixiv.net##div:not([class]) > div[class^=sc-] > div[class]:not([class^=sc-]) > div[class^=sc-]:only-of-type:style(width: unset !important; padding: 0 3px !important)
+!!!pixiv.net##div:matches-css(width: 1224px):style(width: 98vw !important)
+pixiv.net##div[class^=gtm-toppage-] > div:not([class]) > div[class]:style(width: unset !important)
+pixiv.net##section[data-ga4-label=tag_works_content] + div li.col-span-2:style(grid-column:unset!important)
+
+! Image collage on image pages
+pixiv.net##div[style^="position: relative;"]:style(width: unset !important)
+pixiv.net##main[class]:style(min-width: 1060px !important; width: 75px !important)
+
+! The search bar on the front page and on search pages
+pixiv.net##[class=ui-search]:style(width: 460px !important)
+pixiv.net##[class=ui-search] > .container:style(width: 400px !important)
+pixiv.net##[class=ui-search] > .container > #suggest-input:style(width: 400px !important)
+
+! The search bar on image pages
+pixiv.net##form[action="/search.php"]:style(margin-left: 0 !important; width: 460px !important)
+pixiv.net##input[placeholder="Search results"]:style(width: 400px !important)
+
+! Image pages
+pixiv.net##.sc-AykKD:style(width: 97vw !important)
+pixiv.net###root > div[class^=sc-] > div[class^=sc-]:only-child:style(margin: 0 !important; padding: 2px !important)
+pixiv.net##.gtm-illust-recommend-zone > div:not([class]) > div[class*=" "]:style(width: 97vw !important)
+pixiv.net##div[data-theme] > div:not([class]) > div[class] > div:only-of-type:style(padding: 0 !important)
+pixiv.net##div[style^="margin-left:"][style*=columns] > div:only-of-type > div:only-of-type:style(padding: 0 !important; margin-left: 5px !important)
+
+! Search bar
+pixiv.net##input[autocapitalize][name=word]:style(width: 400px !important)
+pixiv.net##header form:style(margin-left: -120px !important)
+
+! Artist pages' art logs
+pixiv.net##div[role=presentation] > div > form:style(min-width: 600px !important)
+pixiv.net##div:not([class]) + div:not([class=" "]) > div > section:style(max-width: none !important)
+pixiv.net##div:not([class]) + div:not([class=" "]) > div > section > ul > li:style(margin-right: 4px !important)
+!!!pixiv.net##div > div[class*=" "]:nth-of-type(2) > div[class*=" "]:only-of-type > div[class*=" "]:only-of-type:style(width: 95vw !important; padding-left: 5px !important) (Moves main images too far right in guest mode.)
+pixiv.net##li[size="1"][offset="0"]:style(margin-right: 4px !important)
+! https://www•pixiv•net/en/users/2284714/artworks
+pixiv.net##nav + div > section:style(max-width: 97vw !important)
+pixiv.net##nav + div > section > ul > li:style(margin-right: 0 !important)
+pixiv.net###root > div > div:only-of-type > div:nth-of-type(2) section:style(max-width: 98vw !important)
+pixiv.net###root > div > div:only-of-type > div:nth-of-type(2) section > ul > li:style(margin-right: 4px !important)
+
+! Discovery page
+pixiv.net##.layout-body:style(width:98vw !important)
+pixiv.net###wrapper:style(margin-left: 2px !important; margin-right: 2px !important; width: 98vw !important)
+pixiv.net###js-react-search-mid > div:style(margin-left: 0 !important; margin-right: 0 !important)
+pixiv.net##._premium-lead-popular-d-body:style(max-width: 100vw !important)
+
+! Novel reading pages 
+pixiv.net###gtm-novel-work-scroll-begin-reading:upward(1):style(max-width: 90% !important)
+! Recommended works, 12th of September 2023
+!!!pixiv.net##li[style]:style(grid-column: unset !important) (Until I can figure out all the things they've changed in the 2025 redesign.)
+pixiv.net##li[style^="visibility: hidden"]:style(visibility: visible !important)
+pixiv.net##div[class*=toppage] li:style(grid-column: unset !important)
+pixiv.net##div[class*=toppage] li:has(iframe[name*=branding])
+pixiv.net##div[class*=toppage] li:empty
+pixiv.net##div[class*=toppage] li:style(min-width: 184px !important; padding-bottom: 8px !important)
+
+! Fix the width of the main page's tag bar on top
+www.pixiv.net##div:first-of-type:has(+ div[class*=" sc-"]) > div:has(ul .gtm-toppage-tag-follow-illustration):style(padding-left: 0 !important; max-width: 85vw !important)
+
+! ——————————————————————————————————————————————————————————————————
+
+! Category: Google Play
+! General entries
+play.google.com##.card-list.two-cards:style(margin-left: 220px !important; margin-right:15px)
+play.google.com##.cluster-heading:style(margin-left: 220px !important)
+
+! Article pages
+play.google.com##.UTg3hd:style(margin-left:5px !important;margin-top:5px !important;max-width:none !important)
+play.google.com##.tlG8q:style(margin-left:10px !important;margin-top:10px !important)
+play.google.com##.LXrl4c:style(width: 860px !important)
+play.google.com##.hkhL9e:style(width: 220px !important)
+play.google.com##.hAyfc:style(width: 250px !important)
+play.google.com##.W4P4ne:style(padding-left: 10px !important;padding-right: 10px !important)
+	
+! User reviews
+play.google.com##.UD7Dzf:style(width: 762px !important)
+play.google.com##.W4P4nw:style(margin-left: 10px !important;margin-right: 10px !important)
+! Article preview images
+play.google.com##.XYLQ2b:style(width: 900px !important)
+play.google.com##.Eg31qe:style(width: 780px !important)
+! Google Play Books article pages
+play.google.com##.Njo8s:style(width:900px !important)
+! Google Play Books notes on how to read content
+play.google.com##.wAHRxd:style(width:420px !important;max-width:450px !important)
+! Google Play Books owned books list
+play.google.com##.body-content:style(margin-left:205px !important)
+! Google Play Music article pages
+play.google.com##div.main-content:style(margin-left:7px !important)
+play.google.com##div.meta-info:style(width:200px !important)
+
+! ————————————————————————————————————————————————————————————————————————
+
+! Category: ASUS Router
+asusrouter.*,router.asus.*##.NM_table:style(width:1100px !important)
+asusrouter.*,router.asus.*###_NM_table:style(width:570px)
+asusrouter.*,router.asus.*###wl_ssid.input_25_table:style(width:350px !important)
+asusrouter.*,router.asus.*##.NM_radius_bottom:style(width:440px !important)
+asusrouter.*,router.asus.*##.NM_radius_bottom_container:style(width:440px !important)
+asusrouter.*,router.asus.*###rt_table:style(width:400px !important)
+asusrouter.*,router.asus.*###wl_wpa_psk:style(width:400px !important)
+asusrouter.*,router.asus.*##.loading_bar:style(width:230px !important)
+asusrouter.*,router.asus.*###deviceOption_1.input_option:style(width:180px !important)
+asusrouter.*,router.asus.*##.clientlist_viewlist:style(width:1120px !important)
+asusrouter.*,router.asus.*##.input_32_table:style(width:410px !important)
+asusrouter.*,router.asus.*##.input_18_table:style(width:168px !important)
+! Login screen
+asusrouter.*,router.asus.*##.form_input:style(width:600px !important)
+
+! ————————————————————————————————————————————————————————————————————
+
+! Category: Wikia
+! This category is based on 'Clean Wikia', made by Phoenixsong (https://userstyles.org/users/161415)
+wikia.org,fandom.com###WikiaPage:style(width: 100% !important; max-width: none !important; margin: 0 !important; padding: 0 !important)
+wikia.org,fandom.com###PageHeader:style(padding: 16px 10px 12px)
+wikia.org,fandom.com###WikiaMainContent:style(width: 100% !important; margin: 0 !important)
+wikia.org,fandom.com###WikiaMainContentContainer:style(margin: 0 !important)
+! Flow the sidebars (which were moved to the bottom of the page) into 2 columns to save vertical space.
+! These rules mostly emulate the website’s rules at a small breakpoint when this happens naturally.
+! (Causes unnecessary whitespace on https://winx•fandom•com/wiki/Tecna)
+!!!wikia.org,fandom.com##.WikiaRail:style(display: block !important; column-count: 2 !important; width: auto !important)
+!!!wikia.org,fandom.com##.rail-module:style(break-inside: avoid !important)
+!!!wikia.org,fandom.com##.rail-sticky-module:style(position: static !important)
+! For 2-column Wikias, e.g. https://spyro.fandom.com/wiki/Fairies
+fandom.com##.WikiaSiteWrapper:style(width: 98vw !important)
+fandom.com##.article-with-rail .WikiaRail:style(max-width: 250px !important; column-count: 1 !important)
+! For the new GUI with the toolbar on the left
+fandom.com##.resizable-container:style(max-width: none !important)
+! For smaller-popularity Gamepedias
+! https://angelswithscalywings•fandom•com/wiki/Reza
+fandom.com###bodyContent + div[id^=siderail_]
+fandom.com##body[class*=gamepedia] #bodyContent:style(width: unset !important)
+
+! ————————————————————————————————————————————————————————————————————
+
+! Category: FinnNO
+! Front page
+finn.no##.ad-stream__unit:style(width: 230px !important)
+finn.no##.pageholder:style(max-width: none !important)
+!!!finn.no##.market-grid__item:style(width: 20% !important)
+! Torget category list page
+finn.no##.container.bg-ice.pbs:style(max-width: none !important; padding-top: 0 !important)
+finn.no##.page:style(max-width: none !important)
+! Product lists (Grid)
+finn.no##.ads--list > .ads__unit:style(max-width: none !important)
+finn.no##.ads__unit:style(max-width:310px !important)
+! Product pages
+finn.no##.grid__unit.u-r-size1of3:style(width: 30% !important)
+finn.no##.grid__unit.u-r-size2of3:style(width: 70% !important)
+! Top bar
+finn.no##.top-bar-top-bar__nav-1O8LN:style(max-width: none !important)
+finn.no##.top-bar-top-bar__menu-item-3kxIT:style(padding-right: 40px !important; padding-left: 40px !important)
+
+! Real estate search section
+www.finn.no##+js(rc, ads__unit--premium, .ads__unit, stay)
+
+! Whatever in goodness' name happened to that site in mid-July 2022
+finn.no##main.page-container:style(max-width: none !important)
+finn.no##div.sf-stacking-context-1:style(grid-template-columns: repeat(5,minmax(0,1fr)) !important)
+finn.no##div.sf-stacking-context-1 > div[class="md:col-span-2"]:style(grid-column: span 4 !important)
+
+! ——————————————————————————————————————————————————————————————————————————
+
+! Category: GitHub
+! This category is based on entries from 'GitHub Wide', which is maintained by https://github.com/mdo at https://github.com/mdo/github-wide, and which is licenced under MIT.
+! General entries
+github.com##.container-lg:style(max-width: none !important)
+github.com##.container:style(width: 100% !important; padding-left: 30px !important; padding-right: 30px !important)
+github.com##.container-lg:style(width: 100% !important; padding-left: 30px !important; padding-right: 30px !important)
+github.com##.file-header::after:style(clear: left !important)
+github.com##.container-xl:style(max-width: none !important)
+
+! Repo Next layout
+github.com##.repository-content:style(width: 100% !important)
+github.com##.repository-with-sidebar:style(padding-right: 60px !important)
+github.com##.repository-with-sidebar > .repository-sidebar:style(margin-right: -60px !important)
+github.com##.summary-stats:style(display: table; width: 100%)
+github.com##.authors-and-code:style(display: table; width: 100%)
+github.com##.summary-stats > li:style(width: 25%)
+github.com##.authors-and-code > .section:style(width: 50%)
+
+! Repo Next Code page
+github.com##.with-full-navigation:style(padding-right: 190px !important)
+github.com##.with-full-navigation > .repository-sidebar:style(margin-right: -190px !important)
+
+! Issues/PRs
+github.com##.discussion-sidebar:style(width: 220px !important)
+github.com##.discussion-timeline:style(width: 100% !important)
+github.com##.col-9:style(width: 100% !important)
+github.com###discussion_bucket > .col-12.col-md-9:style(width: calc(100vw - 285px) !important)
+github.com###partial-discussion-sidebar[data-channel^=issue]:style(margin-left: 24px !important)
+github.com##.col-md-3.col-12.flex-shrink-0:style(width: 200px !important)
+!!!github.com###discussion_bucket .col-md-3.col-12.flex-shrink-0:style(margin-left: 5px !important)
+github.com##.flex-shrink-0.col-12.col-md-9:style(width: calc(100% - 250px) !important)
+!!! github.com##.js-discussion:style(width: calc(100vw - 370px) !important)
+!!!github.com###discussion_bucket:style(width: 100% !important)
+! (https://github.com/DandelionSprout/adfilt/issues/803)
+!!!github.com##.Layout:style(--Layout-sidebar-width: 200px !important)
+! https://github.com/AdguardTeam/AdguardFilters/issues/193320
+github.com##.Layout-sidebar:style(max-width:220px!important;padding-left:10px!important)
+! 03/02/2026
+github.com##[class^=prc-PageLayout-Content-]:style(max-width:2500px!important)
+github.com##[id$=conversation-sidebar]:style(max-width:240px!important)
+! 12/05/2026
+github.com##div[class*=Conversations-module__content]:style(max-width:2100px!important)
+
+! PRs only
+github.com##.pull-request-tab-content:style(width: calc(100vw - 275px) !important)
+github.com##.gutter-condensed > .col-3:style(width: 200px !important)
+
+! New issues and Dashboard
+github.com###dashboard:style(position: relative !important)
+github.com##.new-issue-form:style(position: relative !important)
+github.com##html[lang] > body:not(.full-width) .dashboard-sidebar:style(position: absolute !important; top: 0 !important; right: 0 !important)
+github.com##.new-issue-form > .discussion-sidebar:style(position: absolute !important; top: 0 !important; right: 0 !important)
+github.com##button.discussion-sidebar-toggle:style(width: 100% !important)
+github.com##.timeline-new-comment:style(max-width: none !important)
+
+! Dashboard
+github.com##html[lang] > body:not(.full-width) .news:style(float: none !important; margin-right: 360px !important)
+
+! Settings
+github.com##.settings-content:style(float: none !important; width: auto !important; overflow: auto !important)
+github.com##.repo-settings-content:style(float: none !important; width: auto !important; overflow: auto !important)
+github.com##.container > .settings-content, .repo-settings-content:style(margin-left: 260px !important)
+github.com###repo-settings > .menu-container:style(width: 240px !important)
+github.com###js-flash-container > .flash-messages:style(width: 100% !important; padding-left: 30px !important; padding-right: 30px !important)
+
+! Profile avatar tooltip
+github.com##.u-photo .avatar:style(width: 230px !important)
+github.com##.h-card:style(width: 230px; margin-right: 16px)
+
+! Commit feed notes on a repo's front page
+github.com##.commit-desc > .text-small:style(max-width: none !important)
+
+! Commit comments
+github.com###comments > .timeline-comment-wrapper:style(width: calc(100vw - 240px) !important)
+
+! Filename textfields
+github.com##.js-blob-filename:style(width: 400px !important)
+
+! Profile page
+github.com##body.page-profile .flex-shrink-0.col-12.col-md-9:style(margin-left: 40px !important)
+
+! https://github.com/DandelionSprout/adfilt/issues/803
+github.com##.Layout--sidebarPosition-flowRow-end:style(width: 96vw !important; --Layout-sidebar-width: 220px !important; --Layout-gutter: -5px !important)
+
+! Repo layout 13 December 2023
+github.com##div[tabindex] + div > div[class^=Box-sc-][class*=" "]:style(max-width: unset !important)
+github.com##div[data-selector*=repos-split-pane-content i]:style(max-width: unset !important)
+
+! https://github.com/DandelionSprout/adfilt/issues/962
+github.com##div.Layout--sidebarPosition-end:style(grid-template-columns: calc(100vw - 275px) 210px !important)
+!!!github.com##.timeline-comment:style(width: calc(100vw - 335px) !important)
+
+! Early 2025's redesign of issue reports' pages
+github.com##div[class^=IssueMetadata-] ~ div[class^=Box-]:style(max-width:2000px!important)
+
+! Hotfixes 03/02/2026
+github.com##div[class*=prc-PageLayout-Content-]:style(max-width:2200px!important)
+github.com##div[id$=conversation-sidebar]:style(width:240px!important)
+github.com##div[class^=IssueViewer] > div[class^=ContentWrapper]:style(max-width:2400px!important)
+
+! —————————————————————————————————————————————————————————————————————
+
+! Category: Patreon
+! General entries
+patreon.com##.sc-Rmtcm:style(max-width: none !important)
+patreon.com##.gHmKBb:style(white-space: normal !important)
+patreon.com##div.HztiF.sc-cvbbAY:style(max-width: 380px !important)
+patreon.com##div > iframe:style(left: 0 !important)
+
+! List of active pledges
+patreon.com##div > div[data-tag=pledges-your-pledges-pledge-info]:style(width: 190% !important)
+patreon.com##.FhviP:style(max-width: 95vw !important)
+patreon.com##div.gRYtWI:nth-of-type(1):style(max-width: 450px !important)
+patreon.com##div[data-tag^=activePledgeToCreator-] > div[data-tag=right-column]
+
+! —————————————————————————————————————————————————————————————————————
+
+! Category: SoundCloud
+soundcloud.com##.l-container:style(width: 95vw !important)
+!!!soundcloud.com##html[lang] > body:style(background: none !important) (https://github.com/DandelionSprout/adfilt/issues/1185)
+
+! Making it easier to see the thumbnails in the video player bar
+soundcloud.com##.playbackSoundBadge__avatar > div > .sc-artwork:style(width: 46px !important; height: 46px !important)
+soundcloud.com##.playbackSoundBadge__avatar > div:style(width: 46px !important; height: 46px !important)
+soundcloud.com##.playbackSoundBadge__avatar:style(width: 46px !important; height: 46px !important; margin-right: 3px !important)
+
+! —————————————————————————————————————————————————————————————————————
+
+! Category: Nintendo of America
+! Amiibo pages
+! Some mild flicker may occur on some pages
+nintendo.com##.compatible-amiibo > .wrapper:style(max-width: none !important; width: 98vw !important)
+nintendo.com##.figures li:style(width: auto !important)
+nintendo.com##.figures:style(column-count: 7 !important)
+nintendo.com###game-detail-page:style(max-width: none !important; width: 98vw !important)
+nintendo.com###game-set > li:style(width: auto !important)
+nintendo.com###game-set:style(column-count: 8 !important)
+
+! —————————————————————————————————————————————————————————————————————
+
+! Category: Wikipedia and other Vector-skin wikis
+! For a new interface that had initially been introduced to Wikipedia and Wiktionary in some languages, e.g. fr•wikipedia•org
+! The Square Button mode has since improved to a sufficiently functional state that the entries could be dramatically reduced in number.
+wikipedia.org##.mw-page-container:style(padding-left: 5px !important; padding-right: 5px !important)
+
+! —————————————————————————————————————————————————————————————————————
+
+! Category: Bulbapedia
+bulbapedia.bulbagarden.net##.bg-global-menu + #globalWrapper #content:style(margin-left: 10px !important; margin-right: 10px !important; max-width: 95vw !important)
+bulbapedia.bulbagarden.net###left_rail
+bulbapedia.bulbagarden.net###right_rail
+bulbapedia.bulbagarden.net###content:style(max-width: 1800px !important; margin-right: 10px !important)
+
+! —————————————————————————————————————————————————————————————————————
+
+! Category: ModTheSims
+! https://modthesims•info/ts3/
+modthesims.info##div[class=container]:style(width:98%!important)
+modthesims.info###maincontentwrapper:style(width:98%!important)
+! https://modthesims•info/ (20/11/2024)
+modthesims.info##.row:not([style]) > .maincontentwrapper:style(width:unset!important;max-width:2300px!important)
+modthesims.info##.row:not([style]) .span8:style(width:unset!important)
+
+! —————————————————————————————————————————————————————————————————————
+
+! Category: Google Gemini
+gemini.google.com##.conversation-container:style(max-width:2300px!important)
+! Things related to Canvas mode
+gemini.google.com##.input-area-container:style(max-width:1600px!important)
+gemini.google.com##.immersives-mode:style(max-width:2000px!important;margin-right:2px!important)
+
+! —————————————————————————————————————————————————————————————————————
+
+! Category: Reddit
+! https://new•reddit•com/r/SubredditDrama/comments/1x6et6j/heterosexual_sex_is_patriarchal_and_phallocentric/ (16/10/2026)
+reddit.com,~old.reddit.com###subgrid-container:style(width:unset!important)
+reddit.com,~old.reddit.com##.main-container:style(grid-template-columns:minmax(0,5000px) minmax(0,316px)!important)
+reddit.com,~old.reddit.com##blockquote:style(padding:0 0 0 8px!important)
+
+! —————————————————————————————————————————————————————————————————————
+
+! Overcategory: Loosely assorted sites with ≤2 entries
+
+! Category: Telenor Digital Norway
+telenor.no##.container:style(width: 98vw)
+telenor.no##.minesider-container:style(max-width: none; width: 98vw)
+
+! Category: Qwant
+qwant.com##.results-column:style(max-width: none !important; width: 1200px !important)
+
+! Category: GitLab
+! (Given the sheer number of domains that'd be needed to add, self-hosted GitLab instances are not supported by this list.)
+gitlab.com##.container-fluid.container-limited:not(.breadcrumbs):style(max-width: 100% !important)
+gitlab.com##.wiki.md.file-content:style(max-width: none !important)
+
+! Category: PayPal
+! Account frontpage
+paypal.com##.vx_mainContent:style(max-width: 1500px !important)
+
+! Category: Bitwarden Vault
+vault.bitwarden.*##.container.page-content:style(width: 100%)
+
+! Category: Piliapp
+piliapp.com##.container:style(width: 100vw !important)
+piliapp.com##div#content:style(width: 78% !important)
+
+! Category: Travis CI
+travis-ci.org##.wrapper-main:style(max-width: none !important; width: 92% !important)
+travis-ci.org##.main:style(max-width: none !important)
+
+! Category: TwitchMetrics
+twitchmetrics.net##div.container:style(max-width: 95vw !important)
+
+! Category: Font Meme
+fontmeme.com###wrap:style(width: 97vw !important)
+
+! r34X³
+rule34.xxx##input#source:style(width:1000px!important)
+
+! Category: dafontFREE
+dafontfree.net##.wrappage:style(width: 98vw !important)
+
+! Category: Reddit
+! When opening a post in New Reddit in a new tab
+reddit.com,reddittorjg6rue252oqsxryoxengawnmo46qy4kyii5wtqnwfj4ooad.onion##div[aria-hidden] > div[tabindex] > div:nth-of-type(1):style(max-width: 1000px !important)
+
+! Category: Fark
+fark.com###container:style(width: 95vw !important)
+fark.com###newsContainer:style(width: 96% !important)
+
+! Category: Color-hex
+! Makes the text input bar display all of its info placeholder text properly
+color-hex.com###colorvalue:style(width: 230px !important)
+
+! Category: TV Tropes
+tvtropes.org###main-container:style(width: unset !important)
+
+! Category: ChatGPT
+chatgpt.com##div[class*=turn-messages]:style(--thread-content-max-width:unset!important;max-width:2000px)
+chatgpt.com##div.text-base:style(--thread-content-max-width:unset!important;max-width:2000px)
+
+! Category: Winstall
+winstall.app##ul[class^=apps_all__]:style(grid-template-columns: repeat(6, 1fr)!important)
+winstall.app##div.container:style(max-width:2400px!important)
+
+! Category: PerplexityAI
+perplexity.ai##.max-w-threadContentWidth:style(max-width:2000px!important)
+perplexity.ai##.relative.h-full > .relative.grid:style(display:unset!important)
+perplexity.ai##div[class*="group/user-bubble"]:style(padding-top:32px)
+perplexity.ai##.bottom-safeAreaInsetBottom:style(padding-right:0!important;clip-path:unset!important)
+
+! Category: CoPilot. Like... the actual CoPilot. Not the atrocious renaming of Microsoft Office. (18/09/2025)
+copilot.microsoft.com##.max-w-chat:style(max-width:1900px!important)
+
+! Category: duckaiAI
+app.duckai.ai##.max-w-3xl.w-full:style(max-width:2000px!important)
+duck.ai##div[aria-live=polite] + div[class]:not([class*=" "]) > div[class*=" "]:style(margin:0!important;padding:0!important;max-width:3000px!important)
+duck.ai##form[data-chat-footer]:style(margin:0!important;max-width:unset!important)
+
+! Category: Google Web Search
+! The front search bar (17/03/2026)
+www.google.*,ipv6.google.com##div[jsmodel*="       "]:style(max-width:2000px!important)
+
+! metaAI
+! Result(s)
+www.meta.ai##div[class*=" "]:nth-of-type(2) > div[class*=" "]:first-of-type:has(+ div[aria-hidden=true]):style(max-width:1900px!important)
+! Text fields
+www.meta.ai##div[class*=" "]:nth-of-type(2):has(> div > div[data-pagelet*=KadabraPrivateComposer]):style(max-width:1600px!important;align-self:center!important;min-width:1400px!important)
+
+! Proton Lumo
+lumo.proton.me##.lumo-chat-item:style(margin:0!important;--max-w-custom:unset!important;inline-size:unset!important)
+lumo.proton.me##.main-container-content:style(--lg-max-w-custom:unset!important)
+
+! consensusAPP
+consensus.app##.max-w-page:style(max-width:unset!important)
+
