@@ -1,0 +1,319 @@
+! Title: 💞 Pixie's Whitelist
+! Version: 6November2026v1
+! Expires: 14 days
+! Description: The OK websites for me!
+! Homepage: codeberg.org/pixiekat/filterlists
+
+! AI Sites
+@@||a-cdn.anthropic.com^$domain=claude.ai|claude.com
+@@||widget.intercom.io^$domain=claude.ai|claude.com
+
+! Google
+@@||device-provisioning.googleapis.com^$document
+@@||embeddedassistant.googleapis.com^$document
+@@||speechs3proto2-pa.googleapis.com^$document
+@@||s.youtube.com^$document
+
+! Google Apps
+@@||analytics.google.com^$domain=analytics.google.com
+@@||calendar.google.com^$document,all
+@@||docs.google.com^$document,all
+@@||drive.google.com^$document,all
+@@||groups.google.com^$document
+@@||history.google.com^$document
+@@||keep.google.com^$document
+@@||maps.googleapis.com^$document
+@@||maps.gstatic.com^$document
+@@||messages.google.com^$document,all
+@@||myaccount.google.com^$document,all
+@@||myactivity.google.com^$document,all
+@@||photos.google.com^$document,all
+@@||remotedesktop.google.com^$document
+@@||translate.google.com^$document,all
+@@|https://www.google.com/maps^$document
+@@|https://www.google.com/search^$document
+@@||www.googletagmanager.com^$document,all,domain=play.google.com
+
+! YouTube - watch history and account settings
+@@||www.youtube.com/api/stats/atr$xhr,domain=youtube.com
+@@||www.youtube.com/api/stats/playback^$xhr,domain=youtube.com
+@@||www.youtube.com/youtubei/v1/account/get_setting_values^$xhr,domain=youtube.com
+@@||www.youtube.com/youtubei/v1/log_event$xhr,domain=youtube.com
+@@||youtube.com/api/stats/watchtime$xhr,domain=youtube.com
+@@||youtube.com/ptracking^$xhr,script,domain=youtube.com
+@@||youtube.com/youtubei/v1/notification/$xhr,domain=youtube.com
+@@||ytimg.com$document,xhr,domain=youtube.com
+@@|https://www.youtube.com/api/stats/qoe^$xhr
+
+! YouTube's notification panel renders into ytd-popup-container;
+! a cosmetic rule in one of my lists hides it entirely.
+www.youtube.com#@#ytd-popup-container.ytd-app
+
+! Fixes Google search
+@@||ogads-pa.clients6.google.com^$document,domain=google.com
+
+! Fixes cost breakdowns on AWS reports
+@@||ce.us-east-1.amazonaws.com^$document,all,domain=console.aws.amazon.com
+
+! Unfucks SiriusXM player, which relies on Cloudfront css, images, fonts, scripts, and xhr.
+@@||cloudfront.net^$css,image,script,font,xhr,from=www.siriusxm.com
+@@||www.siriusxm.com/player$document
+
+! Radio
+@@||www.wbur.org^$document,all
+@@||www.wgbh.org^$document,all
+
+! Allow anything from my personal site
+@@||integraldata.cc^$document,all
+@@||pixiekat.net^$document,all
+@@||netkitten.net^$document,all
+@@||spacecadetgrrl.me^$document,all
+@@||webkitten.net^$document,all
+
+! Open subtitles
+@@||www.opensubtitles.org/addons/landing/page.php
+
+! Allow analytics from Google for my personal sites
+@@||googletagmanager.com^$script,xhr,image,domain=spacecadetgrrl.me|pixiekat.net|netkitten.net|integraldata.cc|www.democracynow.org|www.autostraddle.com|forthem.com
+@@||google-analytics.com^$script,xhr,image,domain=spacecadetgrrl.me|pixiekat.net|netkitten.net|integraldata.cc|www.democracynow.org|www.autostraddle.com|forthem.com
+@@||analytics.google.com^$script,xhr,image,domain=spacecadetgrrl.me|pixiekat.net|netkitten.net|integraldata.cc|www.democracynow.org|www.autostraddle.com|forthem.com
+@@||js-agent.newrelic.com^$script,xhr,image,domain=www.democracynow.org|www.autostraddle.com|forthem.com
+
+! Unfucks sites relying on Firebase and Analytics
+@@||/analytics.js$script,from=electionnighthub.com
+
+! Allow my favourite blogs and sites
+@@||autostraddle.com^$document
+@@||autostraddle.forthem.com^$document,all
+@@||forthem.com^$document
+@@||gocomics.com^$document
+@@||mst3k.fandom.com^$document
+@@||www.theverge.com^$document
+
+! In real life local places
+@@||aldersgatene.campbrainregistration.com^$document
+
+! Unbreaks Mozilla donor portal
+! (but they're on the shitlist right now for running back to Twitter)
+@@||cdn.fundraiseup.com^$document,xhr,domain=supporter.thunderbird.net|donor.mozilla.org
+@@||static.fundraiseup.com^$document,xhr,domain=supporter.thunderbird.net|donor.mozilla.org
+
+! Unbreaks Autostraddle email links
+@@||ctrk.klclick1.com^$document
+
+! Banking and Important Sites
+@@||bankofamerica.com^$document,all
+
+! Email
+@@||app.tuta.com^$document,all
+@@||mail.tutanota.com^$document,all
+
+! ITV Fixing
+@@||tom.itv.com^$document
+@@||itvpnp.live.ott.irdeto.com^$document
+
+! STV Fixing
+@@||stv.hb.omtrdc.net^$document
+@@||stv.d3.sc.omtrdc.net^$document
+@@||stv.sc.omtrdc.net^$document
+@@||stvandroid.2cnt.net^$document
+@@||conviva.com^$xhr,from=player.stv.tv
+
+! BBC iPlayer
+@@||r.bbci.co.uk^$document
+
+! Fixes bill paying
+@@||accounts-tax.intuit.com^$document
+@@||login.nationalgrid.com^$document
+@@||myaccount.nationalgrid.com^$document
+
+! Deckblue
+@@||deck.blue^$document,all
+@@||firebaseinstallations.googleapis.com^$xhr,from=deck.blue
+@@||firebase.googleapis.com^$xhr,from=deck.blue
+
+! WBRU Fixing
+@@||wbru.com^$document
+@@||mercure.radio.co^$document
+
+! Ok Substacks
+@@||www.erininthemorning.com^$document
+
+! Hasan merch
+@@||ideologie.shop^$document
+
+! Because Evil Uno fucks <3
+@@||mysterywrestling.shop^$document
+
+! Streaming
+@@||bitmovin.com^$document,xhr,all,domain=comettv.com|myaew.com
+@@||cdn.bitmovin.com^$document,script,1p,xhr,all,domain=comettv.com|myaew.com
+@@||kiswe.com^$document,xhr,all,domain=myaew.com
+@@||lcprd1.samsungcloudsolution.net^$document
+@@||memberful.com^$document,xhr,domain=beacon.tv|twit.tv
+@@||pca.st^$document
+@@||player.stv.tv^$document
+@@||pocketcasts.com^$document
+@@||turnip.cdn.turner.com^$document,domain=cnn.com|turner.com
+@@||www.itv.com^$document
+
+! Fixes Camp Aldersgate, which uses Cloudfront for images and media.
+@@||cloudfront.net^$image,media,font,from=www.campaldersgate.com
+
+! Unfucks the Blizzard forums since they fuckin' use Cloudfront.
+@@||cloudfront.net^$image,script,font,css,xhr,from=forums.blizzard.com
+
+! Unbreaks Taylor Swift Store
+@@||cloudfront.net^$script,css,xhr,from=store.taylorswift.com
+@@||typekit.net^$css,from=store.taylorswift.com
+
+! Comet TV serves video from CloudFront; needs media + xhr + image
+@@||cloudfront.net^$xhr,media,image,from=comettv.com
+
+! General Cloudfront unblocking for sites I use
+@@||cloudfront.net^$image,script,font,css,from=acquia.com|slack.com|curseforge.com
+
+! Unblocks the roster images on allelitewrestling.com since they're hosted on Amazon.
+@@||cloudfront.net^$image,from=www.allelitewrestling.com
+
+! Unfucks literally everything about the Dreamhost Panel
+@@||klaviyo.com^$script,from=panel.dreamhost.com
+@@||/billing$script,from=panel.dreamhost.com
+
+! Adobe can eat my ass honestly
+@@||cloudfront.net^$image,css,script,xhr,from=adobe.com
+
+! disqus on mediaite — embed is inside a disqus.com iframe,
+! so the from= list needs both the host page and disqus itself
+@@||disqus.com^$xhr,script,frame,from=mediaite.com|disqus.com
+@@||disquscdn.com^$xhr,script,image,font,css,from=mediaite.com|disqus.com
+
+! News sites that are OK
+@@||www.404media.co^$document
+
+! Allows the AI category on fmhy.net, which is blocked by default in my other lists.
+fmhy.net#@#.item:has(> [href="/ai"])
+
+! Beacon.tv images, script, and memberful embeds
+@@||beacon.$image,css,font,inline-script,script,xhr,domain=beacon.tv
+@@||memberful.com^$3p,from=beacon.tv
+@@||/jwpsrv.js$script,from=beacon.tv
+@@||cloudfront.net^$xhr,from=beacon.tv
+@@||jwpltx.com^$image,from=beacon.tv
+
+! Spam TLDs that are OK
+@@||1337x.to^$document
+@@||ai-sucks-actually.fyi^$document
+@@||alex.party^$document
+@@||beacon.tv^$document
+@@||bookhive.buzz^$document
+@@||ext.to^$document
+@@||freedomtobuy.games^$document
+@@||freight.cargo.site^$document
+@@||hashtags.fyi^$document
+@@||joinfediverse.wiki^$document
+@@||lgbtqia.space^$document
+@@||limetorrents.lol^$document
+@@||literallyjustadog.shop^$document
+@@||miau.pub^$document
+@@||neat.tube^$document
+@@||neocities.org^$document
+@@||palemoon.start.me^$document
+@@||peertube.wtf^$document
+@@||pghrt.diy^$document
+@@||rvncd.cfd^$document
+@@||seg6.space^$document
+@@||standard.site^$document
+@@||stream.new^$document
+@@||stream.place^$document
+@@||www.librepunk.club^$document
+@@||x1337x.cc^$document
+@@||xprime.su^$document
+
+! Sourceforge overrides
+@@||sourceforge.net/projects/qbittorrent/files/latest/download^$document
+@@||sourceforge.net/projects/qbittorrent/files/qbittorrent^$document
+@@||downloads.sourceforge.net^$document
+@@||dl.sourceforge.net^$document
+
+! Fixes some sites blocked elsewhere that I personally view
+@@||www.neowin.net^$document
+
+! Fixes Bsky/Mu.social Age Assurance
+! Remember to check 'Allow custom filters requiring trust' in UBO options
+||ip.bsky.app/config$replace=/(?<="countryCode":").+?(?=")/US/
+||ip.bsky.app/config$replace=/(?<="regionCode":").+?(?=")/WA/
+||ip.bsky.app/config$replace=/(?<="isAgeRestrictedGeo":)true/false/
+||ip.bsky.app/config$replace=/(?<="isAgeBlockedGeo":)true/false/
+||ip.mu.social/geolocation$replace=/(?<="countryCode":").+?(?=")/US/
+||ip.mu.social/geolocation$replace=/(?<="regionCode":").+?(?=")/WA/
+||ip.mu.social/geolocation$replace=/(?<="isAgeRestrictedGeo":)true/false/
+||ip.mu.social/geolocation$replace=/(?<="isAgeBlockedGeo":)true/false/
+
+! Unblocks Bsky video and media content for Bluesky alternative frontends.
+@@||bsky.network^$from=mu.social|deck.blue|blacksky.community|northsky.app
+@@||bsky.app^$media,xhr,from=mu.social|deck.blue|blacksky.community|northsky.app
+@@||cdn.bsky.app^$from=blacksky.community|deck.blue|mu.social|northsky.app
+@@||video.bsky.app^$from=blacksky.community|deck.blue|mu.social|northsky.app
+@@||video.cdn.bsky.app^$from=blacksky.community|deck.blue|mu.social|northsky.app
+
+! Also unblocks the gif picker on Bluesky alternative frontends.
+@@||bsky.app^$3p,from=northsky.app|mu.social|blacksky.community|deck.blue
+
+! Unfucks Google Photos
+@@||ogads-pa.clients6.google.com^$xhr,from=photos.google.com
+@@||peoplestackwebexperiments-pa.clients6.google.com^$xhr,from=photos.google.com
+@@||peoplestack-pa.clients6.google.com^$xhr,from=photos.google.com
+@@||play.google.com/log^$post,xhr,from=photos.google.com
+
+! This fixes the upstream 'AFNIL - Anti Fake News International List' list which
+! ended up catching things like @techdirt.com on Bluesky in the crosshairs and 
+! causing their usernames to be blanked.
+! Upstream issue is dead and will probably never be fixed, so I have to fix it here.
+! @see: https://github.com/AFNIL-AntiFakeNewsInternationalList/AFNIL/issues/4
+#@#a[href*="rt.com"]
+##a[href*="//rt.com"]
+##a[href*=".rt.com/"]
+#@#a[href*="lgbtqnation.com"]
+
+! Trans fucking rights; fuck Joanne Karen Rowling
+@@||jkrowlingcensoredthis.online
+
+! Unblocks stripe.com dashboard, which uses cloudflare.
+@@||cloudfront.net^$script,image,css,domain=dashboard.stripe.com
+@@||r.stripe.com^$xhr,domain=dashboard.stripe.com
+
+! Fixes some errors on Pocketcasts
+@@||www.gravatar.com^$image,from=pocketcasts.com
+@@||arttrk.com^$media,from=pocketcasts.com
+
+! Unfucks various Cloudflare sites.
+@@||cloudfront.net^$media,xhr,from=pocketcasts.com
+@@||cloudfront.net^$script,from=bluemoji.io
+@@||cloudfront.net^$css,script,font,image,media,from=panel.dreamhost.com
+@@||cloudfront.net^$xhr,from=twitch.tv
+
+! Work
+@@||acquia.com^$document,all
+@@||acquia.my.site.com^$document,all
+@@||alltechishuman.org^$document
+@@||bilh-my.sharepoint.com^$document,all
+@@||bilh.org^$document,all
+@@||certbot.eff.org^$document
+@@||cloud.acquia.com^$document
+@@||codeberg.org^$document
+@@||id.acquia.com^$document,all
+@@||login.microsoftonline.com^$document,all
+@@||onedrive.live.com^$document,all
+@@||outlook.cloud.microsoft^$document,all
+@@||outlook.office.com^$document,all
+@@||outlook.office365.com^$document,all
+@@||profile.acquia.com^$document,all
+@@||res.public.onecdn.static.microsoft^$document,all
+@@||sharepoint.com^$document,all
+@@||support-acquia.force.com^$document
+@@||teams.microsoft.com^$document,all
+@@||us02web.zoom.us^$document
+@@||dcinetwork.org^$document,all
+@@||bidmc.org^$document,all
+@@||diabetesdefa.org^$document,all
