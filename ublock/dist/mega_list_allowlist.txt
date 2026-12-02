@@ -1,5 +1,5 @@
 ! Title: Pixiekat's Mega Allow List (Ublock)
-! Version: 2026-11-06T14:58:49Z
+! Version: 2026-12-02T01:04:03Z
 ! Expires: 14 days
 ! Homepage: https://codeberg.org/pixiekat/filterlists
 ! Description: Pixiekat's merged allow list for uBlock Origin (mega-list recipe)
@@ -517,6 +517,7 @@ fmhy.net#@#.item:has(> [href="/ai"])
 @@||mavie.bar^
 @@||metro.bar^
 @@||reit.bar^
+@@||strem.bar^
 @@||voi.bar^
 @@||amphi.beer^
 @@||catboy.best^
@@ -593,6 +594,7 @@ fmhy.net#@#.item:has(> [href="/ai"])
 @@||dict.cc^
 @@||dns36.cc^
 @@||eay.cc^
+@@||ewelink.cc^
 @@||fanbox.cc^
 @@||fiedler.cc^
 @@||fito.cc^
@@ -647,7 +649,6 @@ fmhy.net#@#.item:has(> [href="/ai"])
 @@||ops.city^
 @@||sem.city^
 @@||technical.city^
-@@||am-videos.click^
 @@||buybox.click^
 @@||fibra.click^
 @@||popcat.click^
@@ -690,6 +691,7 @@ fmhy.net#@#.item:has(> [href="/ai"])
 @@||cnyes.cool^
 @@||compromise.cool^
 @@||eagle.cool^
+@@||nowplaying.cool^
 @@||shirtz.cool^
 @@||upbitit.cool^
 @@||ymq.cool^
@@ -704,9 +706,11 @@ fmhy.net#@#.item:has(> [href="/ai"])
 @@||boo.dating^
 @@||breeze.dating^
 @@||gaudi.dating^
+@@||cs.deals^
 @@||gg.deals^
 @@||opf.degree^
 @@||three60.degree^
+@@||logistix.delivery^
 @@||meucarrinho.delivery^
 @@||push.delivery^
 @@||return-my.delivery^
@@ -737,12 +741,18 @@ fmhy.net#@#.item:has(> [href="/ai"])
 @@||auk.eco^
 @@||elli.eco^
 @@||mer.eco^
+@@||nura.eco^
 @@||play.eco^
 @@||bigdig.energy^
+@@||bliq.energy^
+@@||chargee.energy^
 @@||eonnext-kraken.energy^
 @@||homewizard.energy^
+@@||mygrid.energy^
 @@||octopus.energy^
 @@||oegb-kraken.energy^
+@@||planetpod.energy^
+@@||shoptopus.energy^
 @@||biqu.equipment^
 @@||dandelion.events^
 @@||lyyti.events^
@@ -753,6 +763,7 @@ fmhy.net#@#.item:has(> [href="/ai"])
 @@||bahn.expert^
 @@||booking.expert^
 @@||malware.expert^
+@@||gensa.family^
 @@||hns.family^
 @@||ktr.fan^
 @@||os.fan^
@@ -783,6 +794,7 @@ fmhy.net#@#.item:has(> [href="/ai"])
 @@||apollo.fyi^
 @@||better.fyi^
 @@||crypt.fyi^
+@@||expo.fyi^
 @@||genderdysphoria.fyi^
 @@||iusearchlinux.fyi^
 @@||laelaps.fyi^
@@ -863,6 +875,7 @@ fmhy.net#@#.item:has(> [href="/ai"])
 @@||lunar.icu^
 @@||mon.icu^
 @@||filepress.ink^
+@@||homey.ink^
 @@||ishortn.ink^
 @@||mez.ink^
 @@||next.ink^
@@ -970,6 +983,7 @@ fmhy.net#@#.item:has(> [href="/ai"])
 @@||unstoppable.money^
 @@||usual.money^
 @@||vivid.money^
+@@||cloudcdn.monster^
 @@||fedi.monster^
 @@||mortgage.monster^
 @@||rollenspiel.monster^
@@ -988,18 +1002,27 @@ fmhy.net#@#.item:has(> [href="/ai"])
 @@||vlo.name^
 @@||bolt.new^
 @@||doc.new^
+@@||docs.new^
 @@||drawing.new^
+@@||drawings.new^
 @@||form.new^
+@@||forms.new^
 @@||git.new^
 @@||lecture.new^
 @@||postgres.new^
 @@||sheet.new^
+@@||sheets.new^
 @@||site.new^
+@@||sites.new^
 @@||slide.new^
+@@||slides.new^
+@@||vids.new^
 @@||coupa.ng^
 @@||google.com.ng^
+@@||origami.ng^
 @@||cape.ninja^
 @@||clash.ninja^
+@@||dts.ninja^
 @@||flashscore.ninja^
 @@||giveaway.ninja^
 @@||poe.ninja^
@@ -1039,6 +1062,7 @@ fmhy.net#@#.item:has(> [href="/ai"])
 @@||radarpayment.online^
 @@||randemretail.online^
 @@||ravendawn.online^
+@@||realbridge.online^
 @@||shueisha.online^
 @@||vmwesa.online^
 @@||volla.online^
@@ -1065,7 +1089,6 @@ fmhy.net#@#.item:has(> [href="/ai"])
 @@||faceapp.photo^
 @@||glass.photo^
 @@||picsum.photos^
-@@||am-cdn.pics^
 @@||covet.pics^
 @@||pixers.pics^
 @@||sexhd.pics^
@@ -1081,6 +1104,7 @@ fmhy.net#@#.item:has(> [href="/ai"])
 @@||petmed.plus^
 @@||rcti.plus^
 @@||saepay.plus^
+@@||vite.plus^
 @@||cypruspost.post^
 @@||postnl.post^
 @@||casey.prof^
@@ -1164,6 +1188,7 @@ fmhy.net#@#.item:has(> [href="/ai"])
 @@||henssler.shop^
 @@||kalypso.shop^
 @@||layers.shop^
+@@||lwp24.shop^
 @@||majblomman.shop^
 @@||munu.shop^
 @@||music-merchant.shop^
@@ -1178,6 +1203,7 @@ fmhy.net#@#.item:has(> [href="/ai"])
 @@||oxiline.shop^
 @@||papaplatte.shop^
 @@||prohibited.shop^
+@@||raikowski.shop^
 @@||redbrain.shop^
 @@||scayle.shop^
 @@||schneckenpost.shop^
@@ -1200,6 +1226,7 @@ fmhy.net#@#.item:has(> [href="/ai"])
 @@||zonwering.shop^
 @@||camz.show^
 @@||j.show^
+@@||7mb.site^
 @@||additive-apps.site^
 @@||aftermath.site^
 @@||anonimayzer.site^
@@ -1207,6 +1234,7 @@ fmhy.net#@#.item:has(> [href="/ai"])
 @@||canva.site^
 @@||chatgpt.site^
 @@||claude.site^
+@@||deco.site^
 @@||edgeone.site^
 @@||fbsmarthome.site^
 @@||gov-img.site^
@@ -1226,6 +1254,7 @@ fmhy.net#@#.item:has(> [href="/ai"])
 @@||saily.site^
 @@||shopapps.site^
 @@||silvatica.site^
+@@||sinux.site^
 @@||srht.site^
 @@||toast.site^
 @@||tst.site^
@@ -1289,6 +1318,8 @@ fmhy.net#@#.item:has(> [href="/ai"])
 @@||heavysaurus.store^
 @@||hom.store^
 @@||immich.store^
+@@||iqunix.store^
+@@||mchose.store^
 @@||myexpresscarwash.store^
 @@||myshopline.store^
 @@||pbshop.store^
@@ -1300,6 +1331,7 @@ fmhy.net#@#.item:has(> [href="/ai"])
 @@||shopware.store^
 @@||sofascore.store^
 @@||stan.store^
+@@||stromae.store^
 @@||tatemcraeeu.store^
 @@||tatemcrae.store^
 @@||timberjacks.store^
@@ -1308,6 +1340,7 @@ fmhy.net#@#.item:has(> [href="/ai"])
 @@||ai.studio^
 @@||firebase.studio^
 @@||flourish.studio^
+@@||inart.studio^
 @@||starapps.studio^
 @@||tivio.studio^
 @@||woodsea.studio^
@@ -1370,7 +1403,6 @@ fmhy.net#@#.item:has(> [href="/ai"])
 @@||reminder.top^
 @@||saltwood.top^
 @@||shucks.top^
-@@||strims.top^
 @@||suiten.top^
 @@||thedesk.top^
 @@||vsdb.top^
@@ -1506,6 +1538,7 @@ fmhy.net#@#.item:has(> [href="/ai"])
 @@||mnetplus.world^
 @@||mnr.world^
 @@||shitposter.world^
+@@||tokki.world^
 @@||unidays.world^
 @@||userstyles.world^
 @@||welocal.world^

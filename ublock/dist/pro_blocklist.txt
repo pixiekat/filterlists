@@ -1,5 +1,5 @@
 ! Title: Pixiekat's Block List - Pro (Ublock)
-! Version: 2026-11-06T15:03:07Z
+! Version: 2026-12-02T01:03:38Z
 ! Expires: 14 days
 ! Homepage: https://codeberg.org/pixiekat/filterlists
 ! Description: Pixiekat's merged block list for uBlock Origin (pro recipe)
@@ -229,7 +229,7 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||autos^$doc
 ||baby^$doc
 ||band^$doc,domain=~flying-circus.band
-||bar^$doc,domain=~bestell.bar|~bolero.bar|~brexx.bar|~einhorn.bar|~ethics.bar|~fap.bar|~hai.bar|~herz.bar|~mavie.bar|~metro.bar|~reit.bar|~voi.bar
+||bar^$doc,domain=~bestell.bar|~bolero.bar|~brexx.bar|~einhorn.bar|~ethics.bar|~fap.bar|~hai.bar|~herz.bar|~mavie.bar|~metro.bar|~reit.bar|~strem.bar|~voi.bar
 ||beauty^$doc
 ||beer^$doc,domain=~amphi.beer
 ||best^$doc,domain=~catboy.best|~epg.best|~xhamster.best
@@ -254,7 +254,8 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||casa^$doc,domain=~keys.casa|~nabu.casa
 ||cash^$doc,domain=~cake.cash|~doe.cash|~redtiger.cash|~vitunleija.cash
 ||casino^$doc
-||cc^$doc,domain=~10gen.cc|~adguard-vpn.cc|~akami-solutions.cc|~arduino.cc|~clashofmagic.cc|~coolkit.cc|~coopoo.cc|~crcon.cc|~datapump.cc|~dhilosnetworks.cc|~dict.cc|~dns36.cc|~eay.cc|~fanbox.cc|~fiedler.cc|~fito.cc|~forestapp.cc|~frontrow.cc|~godoflove.cc|~imgus.cc|~is.cc|~itead.cc|~kktix.cc|~libstc.cc|~lilygo.cc|~lurl.cc|~mydaddy.cc|~myppt.cc|~nssm.cc|~postimg.cc|~ppt.cc|~pravatar.cc|~pretendo.cc|~ptt.cc|~pttweb.cc|~rapha.cc|~rapidcdn.cc|~reurl.cc|~road.cc|~rutracker.cc|~shottr.cc|~silca.cc|~sneakpeek.cc|~theradio.cc|~toxicland.cc|~ultra.cc|~ultracloud.cc|~vern.cc|~vocus.cc|~wallhaven.cc|~yipee.cc|~yz168.cc|~zcyph.cc
+||cc^$doc,domain=~10gen.cc|~adguard-vpn.cc|~akami-solutions.cc|~arduino.cc|~clashofmagic.cc|~coolkit.cc|~coopoo.cc|~crcon.cc|~datapump.cc|~dhilosnetworks.cc|~dict.cc|~dns36.cc|~eay.cc|~ewelink.cc|~fanbox.cc|~fiedler.cc|~fito.cc|~forestapp.cc|~frontrow.cc|~godoflove.cc|~imgus.cc|~is.cc|~itead.cc|~kktix.cc|~libstc.cc|~lilygo.cc|~lurl.cc|~mydaddy.cc|~myppt.cc|~nssm.cc|~postimg.cc|~ppt.cc|~pravatar.cc|~pretendo.cc|~ptt.cc|~pttweb.cc|~rapha.cc|~rapidcdn.cc|~reurl.cc|~road.cc|~rutracker.cc|~shottr.cc|~silca.cc|~sneakpeek.cc|~theradio.cc|~toxicland.cc|~ultra.cc|~ultracloud.cc|~vern.cc|~vocus.cc|~wallhaven.cc|~yipee.cc|~yz168.cc|~zcyph.cc
+||cc.cd^$doc
 ||center^$doc,domain=~found.center|~mein-kunden.center|~oh.center|~priv.center|~relaxx.center
 ||ceo^$doc
 ||cf^$doc,domain=~google.cf
@@ -266,7 +267,7 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||church^$doc,domain=~host.church|~life.church|~online.church
 ||city^$doc,domain=~bypass.city|~ops.city|~sem.city|~technical.city
 ||claims^$doc
-||click^$doc,domain=~am-videos.click|~buybox.click|~fibra.click|~popcat.click|~popdog.click|~porsche.click|~qr-code.click|~ravelin.click|~wmg.click
+||click^$doc,domain=~buybox.click|~fibra.click|~popcat.click|~popdog.click|~porsche.click|~qr-code.click|~ravelin.click|~wmg.click
 ||clothing^$doc
 ||club^$doc,domain=~1kb.club|~1mb.club|~250kb.club|~512kb.club|~acstuff.club|~assettocorsa.club|~baby-beamup.club|~chinaq.club|~ctrl-c.club|~debian.club|~digipres.club|~hack.club|~hd-olimpo.club|~hopium.club|~j-novel.club|~mbcherohub.club|~nocss.club|~no-js.club|~readme.club|~rwinfo.club|~skin.club|~thelemmy.club|~tilde.club|~tmdb.club|~xhtml.club
 ||cm^$doc,domain=~google.cm|~prop.cm
@@ -274,7 +275,7 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||college^$doc
 ||computer^$doc,domain=~helium.computer|~libre.computer|~neat.computer|~silly.computer
 ||consulting^$doc
-||cool^$doc,domain=~cnyes.cool|~compromise.cool|~eagle.cool|~shirtz.cool|~upbitit.cool|~ymq.cool
+||cool^$doc,domain=~cnyes.cool|~compromise.cool|~eagle.cool|~nowplaying.cool|~shirtz.cool|~upbitit.cool|~ymq.cool
 ||coupons^$doc
 ||courses^$doc
 ||credit^$doc
@@ -284,9 +285,9 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||date^$doc,domain=~endoflife.date
 ||dating^$doc,domain=~boo.dating|~breeze.dating|~gaudi.dating
 ||day^$doc
-||deals^$doc,domain=~gg.deals
+||deals^$doc,domain=~cs.deals|~gg.deals
 ||degree^$doc,domain=~opf.degree|~three60.degree
-||delivery^$doc,domain=~meucarrinho.delivery|~push.delivery|~return-my.delivery|~wedos.delivery|~ze.delivery
+||delivery^$doc,domain=~logistix.delivery|~meucarrinho.delivery|~push.delivery|~return-my.delivery|~wedos.delivery|~ze.delivery
 ||dental^$doc,domain=~clear.dental
 ||desi^$doc,domain=~xhamster45.desi|~xhamster46.desi|~xhamster.desi
 ||directory^$doc,domain=~2fa.directory|~cursor.directory|~fedi.directory|~ooh.directory|~passkeys.directory|~reactnative.directory
@@ -295,9 +296,9 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||dog^$doc,domain=~chainsawman.dog|~heika.dog|~misskey.dog|~telegram.dog
 ||download^$doc,domain=~caido.download|~kali.download|~mkvtoolnix.download|~orangefox.download|~up4ever.download|~upfiles.download
 ||dpdns.org^$doc
-||eco^$doc,domain=~auk.eco|~elli.eco|~mer.eco|~play.eco
+||eco^$doc,domain=~auk.eco|~elli.eco|~mer.eco|~nura.eco|~play.eco
 ||edu.eu^$doc
-||energy^$doc,domain=~bigdig.energy|~eonnext-kraken.energy|~homewizard.energy|~octopus.energy|~oegb-kraken.energy
+||energy^$doc,domain=~bigdig.energy|~bliq.energy|~chargee.energy|~eonnext-kraken.energy|~homewizard.energy|~mygrid.energy|~octopus.energy|~oegb-kraken.energy|~planetpod.energy|~shoptopus.energy
 ||engineer^$doc
 ||enterprises^$doc
 ||equipment^$doc,domain=~biqu.equipment
@@ -307,7 +308,7 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||expert^$doc,domain=~bahn.expert|~booking.expert|~malware.expert
 ||exposed^$doc
 ||faith^$doc
-||family^$doc,domain=~hns.family
+||family^$doc,domain=~gensa.family|~hns.family
 ||fan^$doc,domain=~ktr.fan|~os.fan
 ||fans^$doc
 ||fashion^$doc,domain=~haal.fashion
@@ -325,7 +326,7 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||fun^$doc,domain=~cdn.fun|~chinaq.fun|~disasterpr.fun|~enza.fun|~neal.fun|~patterncraft.fun|~strem.fun
 ||fund^$doc
 ||futbol^$doc
-||fyi^$doc,domain=~apollo.fyi|~better.fyi|~crypt.fyi|~genderdysphoria.fyi|~iusearchlinux.fyi|~laelaps.fyi|~layoffs.fyi|~levels.fyi|~lunar.fyi|~notbyai.fyi|~ost2.fyi|~poyoanon.fyi|~recollect.fyi|~seized.fyi|~vercel.fyi|~wpt.fyi
+||fyi^$doc,domain=~apollo.fyi|~better.fyi|~crypt.fyi|~expo.fyi|~genderdysphoria.fyi|~iusearchlinux.fyi|~laelaps.fyi|~layoffs.fyi|~levels.fyi|~lunar.fyi|~notbyai.fyi|~ost2.fyi|~poyoanon.fyi|~recollect.fyi|~seized.fyi|~vercel.fyi|~wpt.fyi
 ||ga^$doc,domain=~google.ga|~mmo.ga
 ||games^$doc,domain=~crazypanda.games|~embark.games|~eneba.games|~erkul.games|~gxcorner.games|~mycafe.games|~skystone.games
 ||garden^$doc,domain=~file.garden|~radio.garden
@@ -355,7 +356,7 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||how^$doc,domain=~mond.how|~notrace.how
 ||icu^$doc,domain=~fastdl.icu|~intervals.icu|~lunar.icu|~mon.icu
 ||immo^$doc
-||ink^$doc,domain=~filepress.ink|~ishortn.ink|~mez.ink|~next.ink|~rdl.ink|~shrinkme.ink|~simple.ink|~spaceforce.ink|~sumerian.ink|~work.ink
+||ink^$doc,domain=~filepress.ink|~homey.ink|~ishortn.ink|~mez.ink|~next.ink|~rdl.ink|~shrinkme.ink|~simple.ink|~spaceforce.ink|~sumerian.ink|~work.ink
 ||insure^$doc
 ||international^$doc,domain=~returns.international
 ||irish^$doc
@@ -391,19 +392,19 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||moe^$doc,domain=~anh.moe|~aniya.moe|~catbox.moe|~cdn.moe|~cubari.moe|~ddlc.moe|~dmn.moe|~ewe.moe|~honse.moe|~mathi.moe|~nyarchlinux.moe|~sakurajima.moe|~save.moe|~snug.moe|~trace.moe|~tzatzikiweeb.moe|~uma.moe
 ||mom^$doc
 ||money^$doc,domain=~copilot.money|~flowyour.money|~super.money|~unstoppable.money|~usual.money|~vivid.money
-||monster^$doc,domain=~fedi.monster|~mortgage.monster|~rollenspiel.monster|~tts.monster|~yts.monster
+||monster^$doc,domain=~cloudcdn.monster|~fedi.monster|~mortgage.monster|~rollenspiel.monster|~tts.monster|~yts.monster
 ||motorcycles^$doc
 ||mov^$doc,domain=~david.mov|~peerflix.mov|~pstream.mov
 ||name^$doc,domain=~chaosfunk.name|~chris.boyle.name|~crt.name|~davidwalsh.name|~hostaan.name|~keenetic.name|~stefvanbuuren.name|~vlo.name
 ||navy^$doc
-||new^$doc,domain=~bolt.new|~doc.new|~drawing.new|~form.new|~git.new|~lecture.new|~postgres.new|~sheet.new|~site.new|~slide.new
-||ng^$doc,domain=~coupa.ng|~google.com.ng
-||ninja^$doc,domain=~cape.ninja|~clash.ninja|~flashscore.ninja|~giveaway.ninja|~poe.ninja|~protomedia.ninja|~tgtg.ninja
+||new^$doc,domain=~bolt.new|~doc.new|~docs.new|~drawing.new|~drawings.new|~form.new|~forms.new|~git.new|~lecture.new|~postgres.new|~sheet.new|~sheets.new|~site.new|~sites.new|~slide.new|~slides.new|~vids.new
+||ng^$doc,domain=~coupa.ng|~google.com.ng|~origami.ng
+||ninja^$doc,domain=~cape.ninja|~clash.ninja|~dts.ninja|~flashscore.ninja|~giveaway.ninja|~poe.ninja|~protomedia.ninja|~tgtg.ninja
 ||observer^$doc,domain=~project2025.observer
 ||okinawa^$doc
 ||ong^$doc
 ||onl^$doc,domain=~gc.onl
-||online^$doc,domain=~2kweb.online|~adguard-vpn.online|~argon2.online|~bebraver.online|~blink.online|~bodyreset.online|~cf-equality.online|~dancewave.online|~discuss.online|~dnslookup.online|~dnsspeedtest.online|~eufh.online|~fireshinegames.online|~flexilead.online|~forceofwind.online|~geoigarape.online|~grapheneos.online|~incdn.online|~infomax.online|~instructions.online|~manuals.online|~mastodon.online|~mijnslimhuis.online|~mrprice.online|~norepiy.online|~open.online|~order.online|~owncast.online|~photostore24.online|~radarpayment.online|~randemretail.online|~ravendawn.online|~shueisha.online|~vmwesa.online|~volla.online|~zander.online
+||online^$doc,domain=~2kweb.online|~adguard-vpn.online|~argon2.online|~bebraver.online|~blink.online|~bodyreset.online|~cf-equality.online|~dancewave.online|~discuss.online|~dnslookup.online|~dnsspeedtest.online|~eufh.online|~fireshinegames.online|~flexilead.online|~forceofwind.online|~geoigarape.online|~grapheneos.online|~incdn.online|~infomax.online|~instructions.online|~manuals.online|~mastodon.online|~mijnslimhuis.online|~mrprice.online|~norepiy.online|~open.online|~order.online|~owncast.online|~photostore24.online|~radarpayment.online|~randemretail.online|~ravendawn.online|~realbridge.online|~shueisha.online|~vmwesa.online|~volla.online|~zander.online
 ||ooo^$doc,domain=~term.ooo|~toast.ooo
 ||partners^$doc,domain=~1password.partners|~nvidia.partners|~stripe.partners|~xh.partners
 ||parts^$doc,domain=~r.parts
@@ -413,12 +414,12 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||phd^$doc,domain=~rafael.phd
 ||photo^$doc,domain=~faceapp.photo|~glass.photo
 ||photos^$doc,domain=~picsum.photos
-||pics^$doc,domain=~am-cdn.pics|~covet.pics|~pixers.pics|~sexhd.pics|~slow.pics|~twic.pics
+||pics^$doc,domain=~covet.pics|~pixers.pics|~sexhd.pics|~slow.pics|~twic.pics
 ||pictures^$doc,domain=~cleanup.pictures|~comick.pictures|~pornhoarder.pictures
 ||pink^$doc
 ||pizza^$doc,domain=~tux.pizza
 ||place^$doc,domain=~gamedev.place
-||plus^$doc,domain=~mstdn.plus|~pahe.plus|~petmed.plus|~rcti.plus|~saepay.plus
+||plus^$doc,domain=~mstdn.plus|~pahe.plus|~petmed.plus|~rcti.plus|~saepay.plus|~vite.plus
 ||poker^$doc
 ||post^$doc,domain=~cypruspost.post|~postnl.post
 ||prof^$doc,domain=~casey.prof
@@ -450,18 +451,18 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||science^$doc,domain=~amazon.science|~canonn.science|~hal.science|~wander.science
 ||sew^$doc
 ||sexy^$doc,domain=~privacy.sexy|~terminal.sexy
-||shop^$doc,domain=~11ts.shop|~30grad.shop|~4id.shop|~aloedent.shop|~appchance.shop|~axisms.shop|~brothersinarms.shop|~buergerspital.shop|~chessvibes.shop|~cineorder.shop|~der-marmeladenladen.shop|~derweinladen.shop|~domainname.shop|~domene.shop|~durst.shop|~elbsand.shop|~epicdesk.shop|~eventix.shop|~freshtorge.shop|~frontiers.shop|~funk-dichtungstechnik.shop|~geekchic.shop|~gourmet-kochmanufaktur.shop|~grnk.shop|~grog.shop|~gurkistan.shop|~henssler.shop|~kalypso.shop|~layers.shop|~majblomman.shop|~munu.shop|~music-merchant.shop|~myshopline.shop|~narpy.shop|~nautilusforge.shop|~neue.shop|~neurosama.shop|~nocut.shop|~nordland.shop|~owl-dampfer.shop|~oxiline.shop|~papaplatte.shop|~prohibited.shop|~redbrain.shop|~scayle.shop|~schneckenpost.shop|~schweden.shop|~scorpions.shop|~sentry.shop|~seyffer.shop|~sparepartservice.shop|~swedish-supplements.shop|~terminal.shop|~thechurch.shop|~urlbluemedia.shop|~vector3d.shop|~waldhaus.shop|~weinbibliothek.shop|~weinwunder.shop|~wielrenner.shop|~winefactory.shop|~xn--dnemark-5wa.shop|~zonwering.shop
+||shop^$doc,domain=~11ts.shop|~30grad.shop|~4id.shop|~aloedent.shop|~appchance.shop|~axisms.shop|~brothersinarms.shop|~buergerspital.shop|~chessvibes.shop|~cineorder.shop|~der-marmeladenladen.shop|~derweinladen.shop|~domainname.shop|~domene.shop|~durst.shop|~elbsand.shop|~epicdesk.shop|~eventix.shop|~freshtorge.shop|~frontiers.shop|~funk-dichtungstechnik.shop|~geekchic.shop|~gourmet-kochmanufaktur.shop|~grnk.shop|~grog.shop|~gurkistan.shop|~henssler.shop|~kalypso.shop|~layers.shop|~lwp24.shop|~majblomman.shop|~munu.shop|~music-merchant.shop|~myshopline.shop|~narpy.shop|~nautilusforge.shop|~neue.shop|~neurosama.shop|~nocut.shop|~nordland.shop|~owl-dampfer.shop|~oxiline.shop|~papaplatte.shop|~prohibited.shop|~raikowski.shop|~redbrain.shop|~scayle.shop|~schneckenpost.shop|~schweden.shop|~scorpions.shop|~sentry.shop|~seyffer.shop|~sparepartservice.shop|~swedish-supplements.shop|~terminal.shop|~thechurch.shop|~urlbluemedia.shop|~vector3d.shop|~waldhaus.shop|~weinbibliothek.shop|~weinwunder.shop|~wielrenner.shop|~winefactory.shop|~xn--dnemark-5wa.shop|~zonwering.shop
 ||shopping^$doc
 ||show^$doc,domain=~camz.show|~j.show
-||site^$doc,domain=~additive-apps.site|~aftermath.site|~anonimayzer.site|~bio.site|~canva.site|~chatgpt.site|~claude.site|~edgeone.site|~fbsmarthome.site|~gov-img.site|~heimdall.site|~heyflow.site|~i5i.site|~kaylees.site|~langshuai.site|~leafbrowser.site|~miteru.site|~notion.site|~omar-thing.site|~onrocket.site|~platformsh.site|~privacy-test-pages.site|~reddit-doesnt-like-this.site|~saily.site|~shopapps.site|~silvatica.site|~srht.site|~toast.site|~tst.site|~wishonly.site|~wolow.site|~wpdns.site
+||site^$doc,domain=~7mb.site|~additive-apps.site|~aftermath.site|~anonimayzer.site|~bio.site|~canva.site|~chatgpt.site|~claude.site|~deco.site|~edgeone.site|~fbsmarthome.site|~gov-img.site|~heimdall.site|~heyflow.site|~i5i.site|~kaylees.site|~langshuai.site|~leafbrowser.site|~miteru.site|~notion.site|~omar-thing.site|~onrocket.site|~platformsh.site|~privacy-test-pages.site|~reddit-doesnt-like-this.site|~saily.site|~shopapps.site|~silvatica.site|~sinux.site|~srht.site|~toast.site|~tst.site|~wishonly.site|~wolow.site|~wpdns.site
 ||skin^$doc
 ||solar^$doc,domain=~forecast.solar|~optimizer.solar
 ||soy^$doc
 ||space^$doc,domain=~ariadne.space|~azccriminal.space|~blinko.space|~cslogs.space|~dragonscave.space|~drgns.space|~embed-player.space|~filesafe.space|~hf.space|~httpjames.space|~hullseals.space|~hyper.space|~infosec.space|~ippen.space|~jetbrains.space|~keyboard-test.space|~latent.space|~link.space|~mapstodon.space|~melmac.space|~mempool.space|~metahub.space|~momonster.space|~nitter.space|~nuvioapp.space|~ocr.space|~oldbytes.space|~pod.space|~qwik.space|~roguecorp.space|~scurra.space|~searx.space|~slashtw.space|~takeb1nzyto.space|~tapframe.space|~telegram.space|~truepeople.space|~uexcorp.space
 ||sport^$doc,domain=~dyn.sport
 ||srl^$doc
-||store^$doc,domain=~adidashardware.store|~benz.store|~beyondagency.store|~bigtimerush.store|~bigtimerushuk.store|~cleanmasters.store|~cnckitchen.store|~ergomech.store|~ettoresoftware.store|~fbits.store|~g-h.store|~glitchproductions.store|~hacksmith.store|~heavysaurus.store|~hom.store|~immich.store|~myexpresscarwash.store|~myshopline.store|~pbshop.store|~peugeot.store|~pyrocynical.store|~roble.store|~rokomari.store|~shoplazza.store|~shopware.store|~sofascore.store|~stan.store|~tatemcraeeu.store|~tatemcrae.store|~timberjacks.store|~xqc.store
-||studio^$doc,domain=~affinity.studio|~ai.studio|~firebase.studio|~flourish.studio|~starapps.studio|~tivio.studio|~woodsea.studio|~zenn.studio
+||store^$doc,domain=~adidashardware.store|~benz.store|~beyondagency.store|~bigtimerush.store|~bigtimerushuk.store|~cleanmasters.store|~cnckitchen.store|~ergomech.store|~ettoresoftware.store|~fbits.store|~g-h.store|~glitchproductions.store|~hacksmith.store|~heavysaurus.store|~hom.store|~immich.store|~iqunix.store|~mchose.store|~myexpresscarwash.store|~myshopline.store|~pbshop.store|~peugeot.store|~pyrocynical.store|~roble.store|~rokomari.store|~shoplazza.store|~shopware.store|~sofascore.store|~stan.store|~stromae.store|~tatemcraeeu.store|~tatemcrae.store|~timberjacks.store|~xqc.store
+||studio^$doc,domain=~affinity.studio|~ai.studio|~firebase.studio|~flourish.studio|~inart.studio|~starapps.studio|~tivio.studio|~woodsea.studio|~zenn.studio
 ||style^$doc,domain=~nebula.style|~primer.style|~shiki.style
 ||su^$doc,domain=~encode.su|~jpg4.su|~jpg5.su|~jpg6.su|~promportal.su|~saint2.su
 ||support^$doc,domain=~ada.support|~jitsi.support|~windrose.support
@@ -478,7 +479,7 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||tk^$doc,domain=~air.tk|~bstweaker.tk|~budterence.tk|~c-r-t.tk|~google.tk|~goshujin.tk|~kabi.tk|~sironi.tk|~tokelau-info.tk|~zete.tk
 ||today^$doc,domain=~addtocart.today|~applefans.today|~archive.today|~currencyrate.today|~eventz.today|~futurology.today|~lemmy.today|~oceanhero.today|~oldweb.today|~som.today|~type.today
 ||tokyo^$doc
-||top^$doc,domain=~ambr.top|~caitlin.top|~chillx.top|~cldev.top|~corriente.top|~cpolar.top|~dinsden.top|~edgeless.top|~magefan.top|~mastodon.top|~mianbeian.top|~moonlightweb.top|~nfmirrorcdn.top|~noru.top|~passt.top|~pegelinux.top|~polar.top|~qwertycxz.top|~reminder.top|~saltwood.top|~shucks.top|~strims.top|~suiten.top|~thedesk.top|~vsdb.top
+||top^$doc,domain=~ambr.top|~caitlin.top|~chillx.top|~cldev.top|~corriente.top|~cpolar.top|~dinsden.top|~edgeless.top|~magefan.top|~mastodon.top|~mianbeian.top|~moonlightweb.top|~nfmirrorcdn.top|~noru.top|~passt.top|~pegelinux.top|~polar.top|~qwertycxz.top|~reminder.top|~saltwood.top|~shucks.top|~suiten.top|~thedesk.top|~vsdb.top
 ||town^$doc,domain=~gather.town|~lofi.town|~tilde.town
 ||trade^$doc,domain=~composer.trade|~dx.trade|~kite.trade
 ||trading^$doc
@@ -504,7 +505,7 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||win^$doc,domain=~activated.win|~communities.win|~debloat.win|~gametoolkit.win|~ios-countdown.win|~patriots.win|~realdeals.win|~vaultcord.win
 ||wine^$doc,domain=~nostr.wine
 ||work^$doc,domain=~doesmycode.work|~elphago.work|~frame.work|~funtuan.work|~koding.work|~mirror.work|~schueller.work|~spiegel.work|~starlightnet.work
-||world^$doc,domain=~betterme.world|~bevisioneers.world|~bk.world|~boo.world|~calckey.world|~camhub.world|~edgecdn.world|~heated.world|~ift.world|~juice.world|~lemmings.world|~lemmy.world|~mastodon.world|~maxwellcat.world|~meming.world|~mnetplus.world|~mnr.world|~shitposter.world|~unidays.world|~userstyles.world|~welocal.world|~wetdry.world|~wiz.world
+||world^$doc,domain=~betterme.world|~bevisioneers.world|~bk.world|~boo.world|~calckey.world|~camhub.world|~edgecdn.world|~heated.world|~ift.world|~juice.world|~lemmings.world|~lemmy.world|~mastodon.world|~maxwellcat.world|~meming.world|~mnetplus.world|~mnr.world|~shitposter.world|~tokki.world|~unidays.world|~userstyles.world|~welocal.world|~wetdry.world|~wiz.world
 ||wtf^$doc,domain=~akko.wtf|~bgp.wtf|~cyber.wtf|~e-mail.wtf|~fx.wtf|~ip.wtf|~jascha.wtf|~jsdate.wtf|~lemmy.wtf|~myip.wtf|~tigress.wtf|~wxx.wtf|~xo.wtf
 ||xin^$doc
 ||xx.kg^$doc
@@ -703,12 +704,11 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||aizipai.cn^
 ||alindflepkaty14.pages.dev^
 ||aliyaoberbrunnergreg21.myshopify.com^
+||all-tube.pl^
 ||allcars.cn^
 ||allergyfl.com^
-||allnewsready.com^
 ||allstarshirt.com^
 ||allupdatenow.com^
-||alohazing.com^
 ||altruetech.com^
 ||altwi-zgs.com^
 ||amorpulse.com^
@@ -769,10 +769,7 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||bite-life.com^
 ||bitiiy.com^
 ||bitsoft360.com^
-||bitsoft360.io^
-||bitsoft360.net^
 ||blackabdo.company.site^
-||blackoutarchertender.com^
 ||blsindiavisa.kr^
 ||bmpro.tech^
 ||bncentertainment.com^
@@ -790,6 +787,7 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||buzzazone.com^
 ||bwpkizpfms.funnelish.com^
 ||by-emmamuller.de^
+||byeuys.shop^
 ||c0nt4ct-me.pages.dev^
 ||campingsurfshop.com^
 ||candlesbymadison.com^
@@ -800,7 +798,6 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||cda-zalukaj.prv.pl^
 ||chat-o-live.com^
 ||cheat-on.com^
-||check-update-today.me^
 ||chesssorrydescend.com^
 ||chiclife.co.uk^
 ||chikepod.com^
@@ -813,9 +810,7 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||ckkebt.shop^
 ||clemoa.com^
 ||cluckergifts.ecwid.com^
-||cma88.vip^
 ||cmoboy.com^
-||cnhnotificou.co^
 ||cognatesyringe.com^
 ||coinaps.com^
 ||coinreq.com^
@@ -853,16 +848,16 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||dein-rundfunkbeitrag.de^
 ||desiupload.in^
 ||devifoodgrains.com^
+||deytee.com^
 ||dezpez.com^
-||discounthoneywell.com^
 ||distrochooser.snehit.dev^
 ||dkfodboldstore.com^
 ||dleggere.com^
 ||doh-gov.ph^
+||dolomiteoutlet.com^
 ||dolystore.com^
 ||dopestore.pl^
 ||drakternorge.com^
-||drama-queen.cc^
 ||draxu.com^
 ||dreamgreenshoe.com^
 ||dreamstee.com^
@@ -870,9 +865,8 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||dresseloves.com^
 ||dressesloves.com^
 ||dresseslovesootd.com^
-||duitpanas.top^
+||dumanus.com^
 ||e-indianvisa.com^
-||e-touristvisa.com^
 ||e-touristvisaindia.com^
 ||e-visa.ie^
 ||e-visaindia.com^
@@ -882,11 +876,10 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||ecomicrolab.com^
 ||ecs-online.ffm.to^
 ||edwardjhutley107375938786edwardjrhutley70205433153583usps.com^
-||elaka.lk^
 ||emberio.com^
-||en-trezor.io^
 ||enchantestore.myshopify.com^
 ||envisiongear.com^
+||equiwarmpro.co^
 ||eset.co.il^
 ||esl-gaming.com^
 ||estiloserena.com.br^
@@ -907,6 +900,7 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||facebook-google-vptyyny63pwfipshmm.vercel.app^
 ||facebook-google-ygggvmvciad74v9lhi.vercel.app^
 ||facebook-support-team-980.pages.med.br^
+||familybakery.xyz^
 ||familybestgifts.com^
 ||familygiftlove.myshopify.com^
 ||familygiftville.com^
@@ -935,6 +929,7 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||filmersi.pl^
 ||filmhit.pl^
 ||filmhunt.pl^
+||filmiserial.pl^
 ||filmo.agency^
 ||filmobaza.pl^
 ||filmy-online.eu^
@@ -953,7 +948,6 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||food-network.fwh.is^
 ||freebitcoin.pages.dev^
 ||freedom-5g.com^
-||freedom.invoiceid-bill.com^
 ||friday89.com^
 ||friday99.com^
 ||frostgoddess.com^
@@ -961,11 +955,10 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||fumekart.com^
 ||fundanemt.org^
 ||furnishmyhome.ca^
-||furoshop.com^
-||furykms.com^
 ||fveco.com^
 ||gamedrive.org^
 ||gamingbuffs.com^
+||gamingtoolz.club^
 ||gcqcanada.com^
 ||gdzieobejrzec.com^
 ||gearanime.com^
@@ -982,7 +975,6 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||getwavemax.com^
 ||giftyweb.com^
 ||gig-os.com^
-||gimboy.com^
 ||gimp.zendesk.com^
 ||gjseep.com^
 ||gladiadormalas.com.br^
@@ -991,7 +983,6 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||goglle.com^
 ||goindiavisa.com^
 ||gossvibe.com^
-||govmedcareers.com^
 ||greatoffersnow.com^
 ||gsport.com^
 ||gtlinfrastructurelimited.com^
@@ -1034,7 +1025,6 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||india-visas.org^
 ||india.travisa.com^
 ||indiae-visa.com^
-||indiaeta.com^
 ||indiaevisas.org^
 ||indiaevisaservice.com^
 ||indiaimmigration.org^
@@ -1069,7 +1059,6 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||itseasy.com^
 ||ivisa.com^
 ||j-natural.com^
-||jagkart.com^
 ||jasper-lilac-van.glitch.me^
 ||jellystores.com^
 ||jne-express.my.id^
@@ -1104,7 +1093,6 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||kuyhaa.cc^
 ||lasercutjewelry.net^
 ||lds.xyz^
-||ledgerslive.org^
 ||lemstore.com^
 ||lericettedifrancy74.com^
 ||letteringift.com^
@@ -1123,6 +1111,8 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||look-like-star.myshopify.com^
 ||lozly.com^
 ||lp.voucheras.com^
+||lucatee.com^
+||lucchesestore.online^
 ||lucidtiger.com^
 ||luckyhomie.com^
 ||lucysstyle.com^
@@ -1132,6 +1122,7 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||mail-cytanet.pages.dev^
 ||mail.zalukaj.cc^
 ||malgorzataschlegel.click^
+||manageyourorder.com^
 ||mango-desert-09ebb4010.4.azurestaticapps.net^
 ||maxdebrid.com^
 ||mayor4london.com^
@@ -1139,7 +1130,6 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||meaningift.com^
 ||mega-heritage.com^
 ||mega-kino.pl^
-||meshcore.co.uk^
 ||microngroup.pro^
 ||microsoft-notifcation.com^
 ||microsoft.teams-live.com^
@@ -1265,7 +1255,6 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||official.olymptrade-id-dk.com^
 ||official.olymptrade-my.com^
 ||officialkmspico.com^
-||officialyeti.com^
 ||oflike.com^
 ||okdebrid.com^
 ||oldcube.com^
@@ -1307,6 +1296,7 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||pipopi.com^
 ||piratedrive.com^
 ||pjs.outlet.com^
+||player-qr.com^
 ||polish-money-matters.blogspot.com^
 ||popeurope.com^
 ||porkbunrr.web.app^
@@ -1319,7 +1309,6 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||prpages.com^
 ||pslcpdfhjmxpldvfrhttxxdqzgr2.godaddysites.com^
 ||pumb.easypayment.me^
-||punchonsol.top^
 ||q3i5q2r6.stackpathcdn.com^
 ||qq51f.short.gy^
 ||quitasueno.com^
@@ -1345,7 +1334,6 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||rustdesk.pl^
 ||rustdesk.secure-box.de^
 ||sakuradate.com^
-||salimusic.com^
 ||saveeeee.myshopify.com^
 ||seagulltee.com^
 ||seans24.com.pl^
@@ -1362,7 +1350,6 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||shoeaddic.com^
 ||shopraidlight.com^
 ||shopsyracuseonline.com^
-||shopyourturn.com^
 ||showapparels.com^
 ||showplax.com^
 ||shy-boat-90ce.jiko728928922.workers.dev^
@@ -1401,7 +1388,6 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||stallioncredit.com^
 ||startuplatte.com^
 ||steamgateways.com^
-||steampowered.cn.com^
 ||steamunlock.com^
 ||stellara.de^
 ||stingcool-com.myshopify.com^
@@ -1409,7 +1395,6 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||store-aleteia.org^
 ||store-uni-app.com^
 ||store25848025.company.site^
-||storeax.com^
 ||storecollegeonline.com^
 ||storesp.com^
 ||streamboo.com^
@@ -1436,18 +1421,19 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||teezill.com^
 ||telegramweb.vercel.app^
 ||telemarktalk.com^
+||terinaverkler.click^
 ||terverystaio.info^
 ||teslatime.net^
 ||theeaglebrand.company.site^
 ||theneurobalancetherapy.org^
 ||theonepercentcommunity.com^
+||theshiny.store^
 ||theshirtyouneed.com^
 ||thevitic.com^
 ||thevitic.onshopbase.com^
 ||thewindowsactivator.com^
 ||thuthuatxiaomi.com^
 ||tikgeeker.com^
-||tiles.meshcore.co.uk^
 ||tinkleo.com^
 ||tiranaaquapark-eg.com^
 ||tlstoreonline.com^
@@ -1467,8 +1453,8 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||trivo.uk^
 ||trkucibqy.com^
 ||tronilnk.com^
+||trumpsupport.help^
 ||turtleclient.xyz^
-||twiiiter.com^
 ||twinsbio.com^
 ||twitchlogger.robalmeister.workers.dev^
 ||twitterr.com^
@@ -1502,6 +1488,7 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||uniswaptoken.xyz^
 ||uniswaptrading.xyz^
 ||universityofqatarrectorate.godaddysites.com^
+||updatesnow.click^
 ||upfilm.pl^
 ||uplevelreward.com^
 ||uprising.kip.pro^
@@ -1536,7 +1523,6 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||visumbuitenland.nl^
 ||vizjer-pl.pl^
 ||vizjer.com.pl^
-||vizjer.eu^
 ||vod-tv.pl^
 ||vod.film^
 ||vodfix.pl^
@@ -1545,11 +1531,11 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||w0-eg-d12-de-yd-nka-ne-rklkyazwo0.vercel.app^
 ||wadahlapak.top^
 ||wallpaperflare.com^
-||waronsol.top^
 ||watchmark.shop^
 ||wavetshirt.com^
 ||wazofurniture.com^
 ||weathly.com^
+||webvod.pl^
 ||whbinder.com^
 ||wikeb.com^
 ||wintexfashions.com^
@@ -1571,6 +1557,7 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||yahhhoo.com^
 ||yasir252.com^
 ||yeswevibe.com^
+||yeyvibe.com^
 ||ygtube.xyz^
 ||yhdshop.com^
 ||youdebrid.com^
@@ -1592,6 +1579,7 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||zalukaj.film^
 ||zalukaj.info.pl^
 ||zalukaj.io^
+||zalukaj.my^
 ||zalukaj.site^
 ||zalukaj.us^
 ||zat.io^
@@ -1599,6 +1587,7 @@ docs.google.com##div.modal-dialog.docs-dialog:-abp-has(span[style="display: none
 ||zerknij-tv.pl^
 ||zerorolex.com^
 ||zhongda.info^
+||zlibrary.to^
 ||zobaczfilm.com^
 ||zolrqw.palatlaldate.com^
 ! Optimized Expressions, thx DandelionSprout
@@ -2596,6 +2585,7 @@ neinzudrogen.ch
 destinychurch.org.nz
 dianetics.ch
 robscholtemuseum.nl
+dissident.one
 
 # Far-right/alt-right fringe "newssites" (Finland)
 rapsodia.fi
@@ -2614,6 +2604,7 @@ covidtruths.co.uk
 gumshoenews.com
 yourdemocracy.net
 bodyyoga.com.au
+noticer.news
 
 # Far-right/alt-right fringe "newssites" (United Kingdom)
 standpointmag.co.uk
@@ -2698,6 +2689,8 @@ vssvisjonnorge.wordpress.com
 bibel-skolen.com
 bibel-skolen.org
 saksyndig.com
+frihetskamp.no
+ki48.no
 
 # Far-right/alt-right fringe "newssites" (Denmark)
 denkorteavis.dk
@@ -2749,6 +2742,9 @@ nyheteridag.se
 detgodasamhallet.com
 bartoll.se
 frivilligpastorer.se
+vaardkasen.se
+riks.se
+swebbtv.se
 
 # Far-right/alt-right fringe "newssites" (Canada)
 canadafreepress.com
@@ -4059,6 +4055,11 @@ lionelmedia.com
 fandompulse.com
 angel.com
 americaoutloud.news
+theamericantribune.com
+usafirstreporting.com
+conservativereview.com
+patriotpulse.net
+albertmohler.com
 
 # Domains looked up by various Apple TV apps that are owned by sites that are listed further up in this list
 api.foxnews.com
@@ -4377,6 +4378,8 @@ alphacoders.com##.item:has(.thumb-tag-masonry:is([href="https://alphacoders.com/
 ||www.amazon.*/rufus/$xhr,domain=www.amazon.*
 ! AI questions in autocomplete search suggestions
 www.amazon.*##+js(json-prune-xhr-response, suggestions.[-].widgetId, , propsToMatch, /suggestions)
+! * Backup CSS filter
+www.amazon.*##[id^="sac-suggestion-row-"]:has(.s-suggestion-rufus-autocomplete-bh-desktop-icon-container)
 ! Search placeholder messages (No longer used?)
 www.amazon.com##+js(json-edit, $.suggestions[?@.text=="Ask Alexa a question"])
 www.amazon.com##+js(json-edit, $.suggestions[?@.text=="Compare products with Alexa"])
@@ -4419,6 +4422,11 @@ www.amazon.*###nile-inline-mobile-hoc-below-top-highlights_feature_div
 ! Customer reviews - Summarize 1 star/5 star reviews pills
 www.amazon.*##.cr-reviews-ai-pills-t1
 
+! -- https://www.amazon.com/COTRUERE-Winter-Gloves-Adults-Stretchy/dp/B0CBBJ1GSY/
+! Top Highlights
+www.amazon.*##[data-voyager-desktop-ns-expander-toggle="{\"columnName\":\"topHighlight\"}"]
+www.amazon.*##.afs-insights-with-divider
+
 ! -- https://www.amazon.com/clp/B01BFE0KNQ
 ! "Customers say" summary
 www.amazon.*##.cs-summary-section
@@ -4449,21 +4457,17 @@ health.amazon.com##.flex-container.margin-bottom-small > .flex-justify-content-f
 health.amazon.com##[data-hcr-token-id="{{health.ai.widget.upsell.banner}}"]
 
 ! === American Banker ===
-! -- https://www.americanbanker.com/
-! Header - Restore non-ai search button
-! * Created by AchernarB (https://www.reddit.com/r/uBlockOrigin/comments/1te8z0m/comment/om1ap7p/)
-americanbanker.com##body[data-toggle-header="search-overlay"] .Page-header-search-overlay {display: flex !important}
-americanbanker.com##.Page-header-search {display: flex !important}
-americanbanker.com##.miso-page-header-search
+! Re-activate simplified search
+www.americanbanker.com##.arizent-header-search-toggle {display: inline-flex !important}
+www.americanbanker.com##.ar-miso-header-search {display: none !important}
+www.americanbanker.com###arizent-header-search-panel.is-open {display: block !important}
 
 ! -- https://www.americanbanker.com/search?q=test
-! Remove sparkle from icon in search bar
-www.americanbanker.com#%#//scriptlet('trusted-set-attr', 'use[href="#miso-arizent-icon-ai-search"]', 'href', '#icon-magnify')
 ! AI Answer
 www.americanbanker.com##.miso-hybrid-search-combo__disclaimer
 www.americanbanker.com##.miso-hybrid-search-combo__grid-answer
 ||api-edge.askmiso.com/v1/ask/questions/$xhr,domain=www.americanbanker.com
-! Promo for AI Answer
+! Promo for AI Answers Pro
 www.americanbanker.com##.miso-hybrid-search-combo__answers-promo
 
 ! === Answer Overflow ===
@@ -4471,7 +4475,7 @@ www.americanbanker.com##.miso-hybrid-search-combo__answers-promo
 ! Floating "Ask a question" prompt
 www.answeroverflow.com##form:has([placeholder="Ask a question..."])
 ! Resources - MCP Server
-answeroverflow.com#?#.text-left.w-full.pt-4.border-t:has-text(MCP Server)
+www.answeroverflow.com#?#.text-left.w-full.pt-4.border-t:has-text(MCP Server)
 
 ! === Archive of Our Own ===
 ! -- https://archiveofourown.org/tags/Created%20Using%20Generative%20AI/works
@@ -4569,6 +4573,10 @@ www.automateexcel.com##nav:has([href="/formula-generator-ai-bot/"]):has([href="/
 ! Floating chat button
 www.autonocion.com###an-box-btn
 
+! === Auto Trader NZ ===
+! Floating AI chat button
+||embed.vaile.ai/chat-widget-magic.iife.js$script,domain=autotrader.co.nz
+
 ! === AutoZone ===
 ! -- https://www.autozone.com/p/duralast-platinum-battery-h7-agm/319458
 ! Review summary
@@ -4580,6 +4588,14 @@ www.autozone.com###custom-reviews-container [data-testid="st-view"]:has(> [data-
 docs.aws.amazon.com##button[aria-label="Search with Docs AI"]
 ! Remove purple glow from search bar
 docs.aws.amazon.com##div:has(> [data-testid="agentic-search-trigger"]) {background: #bbb !important}
+! Remove sparkle from search icon
+!#if !env_safari
+docs.aws.amazon.com##[data-testid="agentic-search-trigger"] [d^="m11 11.005 4 4M11.9 8a5.002 5.002"] {d: path("m11 11 4 4M7 12A5 5 0 1 0 7 2a5 5 0 0 0 0 10Z") !important}
+docs.aws.amazon.com##[data-testid="agentic-search-trigger"] .awsui-icon-sparkle {d: path("") !important}
+!#else
+docs.aws.amazon.com#%#//scriptlet('trusted-set-attr', '[data-testid="agentic-search-trigger"] path.stroke-linejoin-round', 'd', 'm11 11 4 4M7 12A5 5 0 1 0 7 2a5 5 0 0 0 0 10Z')
+docs.aws.amazon.com#%#//scriptlet('trusted-set-attr', '[data-testid="agentic-search-trigger"] path.awsui-icon-sparkle', 'd', '')
+!#endif
 
 ! -- https://docs.aws.amazon.com/search/doc-search.html?searchQuery=test
 ! "Docs AI" tab on search results page
@@ -4598,6 +4614,11 @@ www.diy.com##[data-testid="hello-bq"]
 ! -- https://help.backbone.com/hc/en-us/articles/18306138828311-Which-cases-are-compatible-with-the-Backbone-One-2nd-Gen
 ! Floating "Ask a question" button
 ||decagon.ai/demo/backbone$subdocument,domain=help.backbone.com
+
+! === Back Market ===
+! -- https://www.backmarket.com/en-us
+! Floating "Ask me" chatbot button
+www.backmarket.com##[data-test="shopping-assistant-fab"]
 
 ! === Baidu ===
 ! -- https://www.baidu.com/
@@ -4671,6 +4692,8 @@ www.bing.com###codex
 www.bing.com##.gbfo_c_bsic_variant:has(> [href^="https://www.bing.com/images/create"])
 ! Header - ... → Microsoft 365 → M365 Copilot
 www.bing.com###m365copilot_overflow
+! Search bar - Plus button + for AI tools
+www.bing.com###hpsbtools-drawer {pointer-events: none !important}
 ! "M365" button to the right of search bar
 www.bing.com##.cdxCopilotIconBg
 ! "Image creator" and "Video creator" buttons below search bar
@@ -4681,6 +4704,11 @@ www.bing.com###sa_ai_block
 www.bing.com##+js(json-edit-xhr-response, $.s[?@.t=="AI"], propsToMatch, /AS/Suggestions)
 
 ! -- https://www.bing.com/search?q=test (generic search page)
+! Search bar - Plus button for AI tools
+www.bing.com##[data-iid="SBAITOOLS"] {pointer-events: none !important; border: none !important}
+www.bing.com###sb_option_icon > path {fill: #00000099 !important}
+! * Icon replacement doesn't work on Safari
+www.bing.com###sb_option_icon > path {d: path("M7.57895 0.710526C11.3723 0.710526 14.4474 3.78563 14.4474 7.57895C14.4474 9.21969 13.872 10.726 12.9122 11.9073L17.555 16.5502C17.8325 16.8277 17.8325 17.2775 17.555 17.555C17.3028 17.8073 16.9081 17.8302 16.6299 17.6238L16.5502 17.555L11.9073 12.9122C10.726 13.872 9.21969 14.4474 7.57895 14.4474C3.78563 14.4474 0.710526 11.3723 0.710526 7.57895C0.710526 3.78563 3.78563 0.710526 7.57895 0.710526ZM7.57895 2.13158C4.57045 2.13158 2.13158 4.57045 2.13158 7.57895C2.13158 10.5874 4.57045 13.0263 7.57895 13.0263C10.5874 13.0263 13.0263 10.5874 13.0263 7.57895C13.0263 4.57045 10.5874 2.13158 7.57895 2.13158Z") !important}
 ! Navbar tabs for "Search" and "Copilot"
 www.bing.com###b-scopeListItem-copilotsearch
 www.bing.com###b-scopeListItem-conv
@@ -4712,9 +4740,11 @@ www.bing.com##.b_ans.b_top:has(> .cht_container)
 ! AI summary
 www.bing.com##.b_ans:has(> #b_wpt_container_ml)
 
-! -- https://www.bing.com/search?q=Gemini
-! "Meet your AI assistant" promo card at top of search results
+! -- https://www.bing.com/search?q=google%20gemini
+! "Meet your AI assistant" promo card at top of search results (no longer used?)
 www.bing.com###ccpg-container:has(#b_cp_upsell_box_parent)
+! "Your Copilot is here" promo
+www.bing.com###uaanswer:has(> #b_cp_upsell_parent)
 
 ! -- https://www.bing.com/images
 ! "Create" chip below search bar
@@ -4737,6 +4767,14 @@ www.bing.com##.conversation_starters
 www.bing.com##.editorial-promo-card:has(> [aria-label^="Advance your AI skills"])
 ! Copilot price insignhts (bottom)
 www.bing.com#?##ShoppingLandingPage_ShoppingEducation:has-text(Try it on Copilot)
+
+! -- https://www.bing.com/videos/riverview/relatedvideo?q=bob+ross+episode+1&&mid=4EA7E588CD4C7E1FDC044EA7E588CD4C7E1FDC04&churl=https%3a%2f%2fwww.youtube.com%2fchannel%2fUCxcnsr1R5Ge_fbTu5ajt8DQ&FORM=VRDGAR (Video)
+! AI insights
+www.bing.com##.aibtn
+! "Key moments in this video"
+www.bing.com##.aichpolc
+! Summary
+www.bing.com##.acaiic
 
 ! -- https://rewards.bing.com/
 ! Earn > Microsoft Unlocked
@@ -4881,7 +4919,7 @@ builtin.com,builtinaustin.com,builtinbelfast.uk,builtinbengaluru.in,builtinbosto
 ! === Bunnings Warehouse ===
 ! -- https://www.bunnings.com.au/
 ! Ask Buddy button
-www.bunnings.com.au##button:has(.bg-ai-sparkle-gradient)
+www.bunnings.co.nz,www.bunnings.com.au##button:has(.bg-ai-sparkle-gradient)
 
 ! === Business Insider ===
 ! -- https://www.businessinsider.com/
@@ -4924,58 +4962,54 @@ www.canva.com##[role="list"] > li:has(> [href="https://www.canva.com/ai-logo-gen
 www.canva.com##[role="list"] > li:has(> [href="https://www.canva.com/business-name-generator/"])
 
 ! -- https://www.canva.com/ (logged in)
-! Floating AI chat button
-www.canva.com##button[aria-label="Help Assistant"]
-! Quick select - Canva code
-www.canva.com##.zAWjSA.GLyNIw:has([href^="/design/editor/shell?create&type=TAG5rX9VMoM&category=tAG5rahqeWE"])
+! Floating AI help button
+www.canva.com##button[aria-label="Get help"]
 ! Sidebar - Canva AI
-www.canva.com##div:has(> #assistant)
-! Sidebar - More > Dream Lab
-www.canva.com##._B7XGQ [href="/dream-lab"]
+www.canva.com##.xdz27ya:has(#assistant)
+www.canva.com##.xdz27ya:has(+ .xdz27ya #assistant) {padding-bottom: 32px !important}
+! Sidebar > Dream Lab
+! * Also covers "More" overflow menu
+www.canva.com##nav .x1ghz6dp.x1717udv.xng3xce.xc342km.xe8uvvx.x9dqhi0.x9f619.x1a2a7pz.xdz27ya:has(#dream-lab)
+www.canva.com##[role="navigation"] > div:has(> [href="/dream-lab"])
+www.canva.com##[role="navigation"] > div:has(> [href="/dream-lab"]) + hr
 
-! -  Create menu
-! Create > For You > Quick Actions >
-! * Image to Layers
+! - "Create" page
+! Create > For you > Quick actions
+! * Magic Layers, Canva Code, & Magic Write
 www.canva.com##.zAWjSA.GLyNIw:has([src="https://content-management-files.canva.com/assets/en/8da12929-77b6-4790-9824-38061f1b67e7"])
-! * Canva Code
-www.canva.com##.zAWjSA.GLyNIw:has([href="/ai/code?forceOpen"])
-! * Magic Write
+www.canva.com##.zAWjSA.GLyNIw:has([href^="/ai/code"])
 www.canva.com##.zAWjSA.GLyNIw:has([href^="/design/editor/shell?create&type=TAFJi5FXMSs&category=tAFK2fpTBVQ"])
-! Create > Photo Editor
-! * Magic Eraser
-www.canva.com##.zAWjSA.GLyNIw:has([src="https://static.canva.com/web/images/4798106e6919ec3efa713e286bc110d8.jpg"])
-! * Background Generator
+! Create > Photo Editor > Quick actions
+! * Grab Text, Background Generator
+www.canva.com##.zAWjSA.GLyNIw:has([src="https://static.canva.com/web/images/9a4d533e514bcd5c64c659414e5bf38f.jpg"])
 www.canva.com##.zAWjSA.GLyNIw:has([src="https://static.canva.com/web/images/58eb8e48f401eb5dfa2cb723df801370.jpg"])
-! Create > Code
-www.canva.com#?#.x1ghz6dp.x1717udv.xng3xce.xc342km.xe8uvvx.x9dqhi0.x9f619.x1a2a7pz.a6ZJUw:has-text(Code)
 
 ! -- https://www.canva.com/design?create&type=TAGyBJVQJvY (Canva Docs)
-! Navbar - Magic Switch
-www.canva.com#?#.x1ghz6dp.x1717udv.xng3xce.xc342km.xe8uvvx.x9dqhi0.x9f619.x1a2a7pz:has(> .xjp7ctv [role="menuitem"]):has-text(Magic Switch)
-! Sidebar - Canva AI
-www.canva.com##.HqCA9g:has([aria-label="Canva AI"])
-! Sidebar - Templates - Generate button
-www.canva.com##.x9f619.xeuugli.xnvo3vl.x1lca0qi.x10zg81t.xw36f2b.xn95wi4.x1mz2wy7.xxtcm4k.x1qyk479.x5lhr3w:has([aria-label="Generation options"])
-! Sidebar - Apps - AI generation tab
-www.canva.com##div:has(> [id$="_-tab-ai-generation"])
-! TODO: AI section in app list
+! Header - Magic Switch (Translate & Transform)
+www.canva.com##[role="list"] button:has([d^="M23.404 4.16c-2.034-.406-2.911-1.386-3.318-3.369a.25.25"])
+www.canva.com##[role="list"] button:has([d^="M10 9.9c-.2-.4-.5-.8-.9-1.2-.9-.8-2.3-1.5-5.1-1.5a.8.8"])
 ! Toolbar - Ask Canva
 www.canva.com##.nbY0vg > div:has([aria-label="Ask Canva"])
 www.canva.com##.nbY0vg > div:has([aria-label="Ask Canva"]) + .bm8JbQ
-! Replace "Start typing" text on blank document
+! Sidebar - Canva AI
+www.canva.com##.HqCA9g:has([aria-label="Canva AI"])
+! Sidebar - Apps - AI Generation category
+www.canva.com##div:has(> [id$="_-tab-ai-generation"])
+! Sidebar - Apps - Collections - "Your go-to apps, in Canva AI"
+www.canva.com##[role="tabpanel"] .x1ghz6dp.x1717udv.xng3xce.xc342km.xe8uvvx.x9dqhi0.x9f619.x1a2a7pz.xdz27ya:has-text(Your go-to apps, in Canva AI)
+! TODO: AI section in app list
+! Replace "Start typing or ask Canva" text on blank document
+! * TODO: Filter has a delay
 www.canva.com#?#.qiAA2Q:has-text("Start typing or ask Canva to generate"):upward(1):style(--new-text: "Start typing";)
 www.canva.com#?#.qiAA2Q:has-text("Start typing or ask Canva to generate"):style(font-size: 0px !important;)
 www.canva.com##.qiAA2Q::before:style(content: var(--new-text); font-size: 42.6667px;)
-! Plus icon for quick actions menu
-www.canva.com##.lQmhtA:has([aria-label="Quick actions"])
-! TODO: Typing / on blank line opens quick actions
+! Quick Actions > Magic Write
+! * TODO: Still selectable via keyboard arrows
+www.canva.com##[role="listbox"] [role="option"]:has([d^="M11.444 5.489c-2.033-.407-2.91-1.387-3.317-3.37a.25.25"])
 
 ! -- https://www.canva.com/design?create&type=TAGcbLa0hys (Website Builder)
 ! Sidebar > Text > Magic Write
 www.canva.com#?#button:has-text(Magic Write)
-
-! -- https://www.canva.com/templates
-! TODO: AI video effects section
 
 ! === CBC News ===
 ! -- https://www.cbc.ca/news/politics/canada-united-states-trade-negotiations-tariffs-9.7309218
@@ -5014,6 +5048,10 @@ clarencemedicalrhyl.wales###druidWebchatRoot_v2
 platform.claude.com###aiSearchResults__Item-__ask_ai__
 ! Search bar - Toggle AI mode
 platform.claude.com##.ikp-ai-search-input-group > [data-part="view_toggle"]
+
+! -- https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/handle-streaming-refusals
+! Markdown dropdown menu - Chat in Claude.ai
+platform.claude.com##[role="menu"][data-side="bottom"] [role="menuitem"]:has([data-cds="Spark"])
 
 ! === CodeAI ===
 ! -- https://code.org/en-US
@@ -5060,21 +5098,14 @@ collabnix.com###docker-ai-book-banner
 
 ! === Collins Dictionary ===
 ! -- https://www.collinsdictionary.com/
-! "AI Assistant" button next to search bar
-www.collinsdictionary.com##.assistantIcon
-! Header assistant button (mobile)
-www.collinsdictionary.com##.assistantMobile:remove()
-! "Ask Collins Dictionary" in bottom-right corner
-www.collinsdictionary.com###assistant-link
+! Bottom sticky assistant bar
+www.collinsdictionary.com##.assistant-pwa-bar
+! Header - AI Assistant sparkle icon
+www.collinsdictionary.com##[aria-label="AI assistant"]
 
 ! -- https://www.collinsdictionary.com/dictionary/english/word
 ! Sticky "Ask me a question" bar
-||www.collinsdictionary.com/external/assistant/idm-assistant.js$script,domain=www.collinsdictionary.com
-www.collinsdictionary.com##.assistant-sticky-bar
-
-! -- https://www.collinsdictionary.com/us/dictionary/english/word
-! Sticky "Ask me a question" chatbox
-www.collinsdictionary.com###ai-widget
+www.collinsdictionary.com##.ai-widget
 
 ! === Computer World ===
 ! Header promo for AI powered hybrid search
@@ -5216,6 +5247,10 @@ www.dell.com##.dds__container-fluid > #divHomeMicromomentsContainer
 ! * Does not block network request
 www.delta.com##.site-search__answer
 
+! -- https://www.delta.com/sitesearch?searchTerm=Test
+! "AI search works best when you ask a question"
+www.delta.com##.site-search__search__message
+
 ! === Demócrata ===
 ! Header button
 www.democrata.es##.c-header__fren
@@ -5309,6 +5344,16 @@ www.deviantart.com##section.ail3hi:has([href="https://www.deviantart.com/dreamup
 ! Explain button
 www.diffchecker.com##button.bg-surface-purple:has([clip-path="url(#sparkle_svg__a)"])
 
+! === Dinosaur Pictures ===
+! -- https://dinosaurpictures.org/Niobrarasaurus-pictures
+! Enable setting to hide AI-generated images (https://dinosaurpictures.org/how-we-use-ai)
+dinosaurpictures.org##+js(set-local-storage-item, hideAiImages, 1)
+! * Backup CSS for untrusted AdGuard filters
+dinosaurpictures.org###images > .ai-content
+! * Switch "other" dinosaurs to non-ai Version
+dinosaurpictures.org##.featured-dino-row.ai-content {display: none !important}
+dinosaurpictures.org##.featured-dino-row.ai-alt {display: flex !important}
+
 ! === DiskGenius ===
 ! Floating AI Assistant
 ||api.livechatinc.com^$script,domain=www.diskgenius.com
@@ -5336,6 +5381,15 @@ hub.docker.com##.MuiAccordion-root:has([id="Generative AI-content"])
 ! Machine Learning & AI section category
 hub.docker.com#?#.MuiTypography-h4:has-text(Machine Learning & AI):upward(.MuiStack-root.css-1hqz9cp)
 
+! === Docusign ===
+! -- https://apps.docusign.com/sign/app?t_dss=%7B%7D&site=au.docusign.net&ti=XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+! * A document security code is needed to access the page
+! "Summarise this agreement" floating box that pops up once/day
+apps.docusign.com##[data-qa="tools-callout-panel"]:has([data-widget-id="@shared/ai-assisted-callout"])
+! Summarise button in sidebar
+apps.docusign.com###toolbar-ai-button-label
+apps.docusign.com##button[data-qa="toolbar-ai-button"]
+
 ! === Drinkmate ===
 ! -- https://idrinkproducts.com/
 ! Floating chatbot icon in bottom right
@@ -5362,43 +5416,60 @@ www.dropbox.com##.oa-pulsar-effect-WAFFLE_DASH
 www.dropbox.com##.oa-pulsar-effect-WAFFLE_RECLAIM
 
 ! === DuckDuckGo ===
+! -- https://duckduckgo.com/settings#aifeatures
 ! Set "Duck.ai" to "Off"
 duckduckgo.com##+js(set-cookie, bg, -1)
+!#if adguard
+! * See https://github.com/AdguardTeam/Scriptlets/issues/590
+duckduckgo.com#%#//scriptlet('trusted-set-cookie', 'bg', '-1')
+!#endif
 ! Set "Search Assist" to "Never"
 duckduckgo.com##+js(set-cookie, be, 0)
 ! Set "Hide AI-Generated Images" to "On"
 duckduckgo.com##+js(set-cookie, bj, 1)
+! Set "Explore More" to "Never"
+duckduckgo.com##+js(set-cookie, bl, 0)
 
 ! -- https://duckduckgo.com/ (Homepage)
+! * Backup if disabling Duck.ai with `set-cookie` failed
 ! Search box - AI mode toggle
-duckduckgo.com##.ai-searchbox_modeSelectorWrapper__yKK7S
-! Header > "Duck.ai"
-duckduckgo.com##.header_aiChatButton__e_9yJ
+duckduckgo.com##[data-testid="ai-toggle"][data-mode="search"]
+! * TODO: Reclaim space for search field, return old search button, etc.
+!   May be possible either by removing classes or using CSS overrides.
+! IE: duckduckgo.com#%#//scriptlet('remove-class', 'inline-ai-search-box-module-scss-module__eJ3y5G__queryWrap|inline-ai-search-box-module-scss-module__eJ3y5G__queryInput')
+! Search autocomplete - "Ask Duck.ai"
+! * TODO: This element mentions that pressing Alt+Enter searches with Duck.ai,
+!   so users may get redirected if they press the key combo.
+duckduckgo.com##[class^="inline-ai-search-box-module-scss-module__"][class$="__footerAskWrap"] {visibility: hidden}
+! * Mobile
+duckduckgo.com##[class^="stacked-ai-search-box-module-scss-module__"][class$="__suggestionsFooter"]
+! Transient AI promo below search bar
+duckduckgo.com##[data-testid="duckai-drawer-promotion"]
+! Header - "Duck.ai"
+duckduckgo.com##[data-testid="aichat-button"]
 ! ≡ menu > "More from DuckDuckGo" > "Duck.ai"
-duckduckgo.com##[class^="sideMenu_sectionLink__"][href^="https://duck.ai/"]
-! Search autocomplete > "Ask Duck.ai"
-! * This element mentions that pressing Alt+Enter searches with Duck.ai. I am unsure if this behavior can be
-!   blocked, so users may get redirected if they unknowingly press the key combo.
-duckduckgo.com##.search-input_duckAiSubmitWrapper__yHJMl
+duckduckgo.com##[data-testid="sidemenu-link-aichat"]
+! Discover more from DuckDuckGo - Duck.ai
+duckduckgo.com##.product-showcase-chip-module-scss-module__Wr_QMG__root:has([d^="M12.264 5.89c.061.245.41.245.472 0l.136-.544a2.026 2.026"])
 
 ! -- https://duckduckgo.com/?q=what+is+a+snow+emergency (Search results)
-! Navbar > "Duck.ai" button
-duckduckgo.com##a.Pd_jmhkZzftl0UtTaw0u[href*="&ia=chat"]
-! Navbar > "Search Assist" button
-duckduckgo.com##a.d3n3IVqx1558EtMlZV_g[href*="&assist="]
+! Navbar - "Ask Duck.ai" button
+duckduckgo.com###react-duckbar li:has([href*="?ia=chat"], [href*="&ia=chat"])
+! Navbar - "Search Assist" button
+duckduckgo.com###react-duckbar li:has([data-assist-icon-trigger])
 ! Top of page > "Search Assist" summary
 duckduckgo.com##[data-react-module-id="wikinlp"]
 ||duckduckgo.com/qna.js$xhr,1p
-! Right sidebar > "More from DuckDuckGo" > "Duck.ai"
-duckduckgo.com##.nav-menu__item:has(> a[href="https://duck.ai"])
+! Right sidebar - "More from DuckDuckGo" > "Duck.ai"
+duckduckgo.com##.nav-menu__item:has(> [href="https://duck.ai"])
 ! Right sidebar > "Search Assist" summary
 ! * Sometimes the search assist can appear on the side instead of on top.
 !   For example, (https://duckduckgo.com/?q=what+is+a+test&ia=web)
 duckduckgo.com##[data-layout="wikinlp"]
 
-! -- https://noai.duckduckgo.com/
-! ≡ menu > Duck AI
-noai.duckduckgo.com##[class^="side-menu-module-scss-module__"][href="https://duck.ai"]
+! -- https://duckduckgo.com/?q=test
+! Sidebar - Explore More
+duckduckgo.com##[data-layout="explore_more"]
 
 ! === Dummies ===
 ! Header - Dummies AI button
@@ -5443,8 +5514,11 @@ export.ebay.com##.chatbot
 www.ecosia.org##+js(set-cookie-reload, ECNOAI, true)
 
 ! -- https://www.ecosia.org/ (Homepage)
+! * Backup filters if setting cookie fails
 ! "AI Chat" in search bar
 www.ecosia.org##.omnibox-search-form__ai-chat
+! Plus button for AI tools
+www.ecosia.org##.omnibox-ai-tools__toggle
 
 ! -- https://www.ecosia.org/search?q=test (Search results)
 ! "AI Chat" & separator in navbar
@@ -5599,6 +5673,17 @@ facebook.com##.m.nb[data-type="container"]:has([role="button"][aria-label="Meta 
 ! Quick Answers - appears below contents box
 fandom.com##section.trfc161
 
+! === Feedly ===
+! -- https://feedly.com/i/my/me
+! Sidebar - Create AI Feed
+feedly.com##.LeftnavWebAlertsButton__wrapper
+! Sidebar > Feeds > Plus icon (+) > Create AI Feed
+feedly.com##[data-floating-ui-focusable] [role="menuitem"][tabindex="0"]:has([d^="M10.005 3.133a.5.5 0 0 1 .492.41l"])
+
+! -- https://feedly.com/i/collection/content/user/[user-id]/category/global.all (Feeds > All)
+! "Synthesize articles" sparkle icon
+feedly.com##div:has(> button[aria-label="Toggle Ask AI panel"])
+
 ! === Fight the New Drug ===
 ! Floating AI button
 fightthenewdrug.org###askFTND_button
@@ -5636,12 +5721,22 @@ firstpost.com###ia-search
 ! Review summary
 www.foodnetwork.com##.reviewsSummary
 
+! === Font Awesome ===
+! -- https://fontawesome.com/search?q=%EE%80%A8
+! Let your agent find icons for you
+fontawesome.com##.ais-StateResults .column-6:has(> [href="/ai"])
+
 ! === Forbes ===
 ! -- https://www.forbes.com/sites/jonmarkman/2026/09/03/googles-gemini-38-flash-brings-frontier-level-work-to-its-cheap-tier/
 ! Article voiceover
 www.forbes.com##.jwGQ_
 ! Article summary
 www.forbes.com##.genAiSummary
+
+! -- https://www.forbes.com/search/?q=test
+! Search AI overview
+www.forbes.com##+js(set-local-storage-item, aiToggleSwitch, off)
+www.forbes.com##section[class^="Shared_aiOverviewSection__"]
 
 ! === FreeConvert ===
 ! -- https://www.freeconvert.com/image-converter
@@ -5819,8 +5914,10 @@ github.com##[data-testid="copilot-free-user-checklist"]
 github.com##li:has(> [data-tab-item="agents"]):style(max-width: 0px !important; margin-left: calc(0px - var(--stack-gap-condensed,.5rem)) !important; visibility: hidden !important;)
 github.com##[data-component="ActionList.Item"]:has(> [data-tab-item="agents"])
 ! "Ask Copilot about this repository" when repository has no README file (ex: https://github.com/easylist/easylistchina)
-! Might be limited to enterprise users with Copilot
-github.com##[class^="OverviewRepoFiles-module_"]:has([data-component="Blankslate"] .octicon-copilot)
+! * Enterprise account
+github.com##[class^="OverviewRepoFiles-module_"][class$="_Box_1"]:has([data-component="Blankslate"] .octicon-copilot)
+! * Non-enterprise account
+github.com##[class^="Box_1__"]:has([data-component="Blankslate"] .octicon-copilot)
 
 ! -- https://github.com/Stevoisiak/Stevos-AI-Blocklist/blob/main/GenAI-Blocklist.txt (File view)
 ! File header - "Ask Copilot about this file" button
@@ -5836,6 +5933,11 @@ github.com##[data-component="ActionList.Group"]:has(> [aria-label="Copilot"])
 github.com##[data-component="ActionList.Group"]:has(> [aria-label="Copilot"]) + [data-component="ActionList.Divider"]
 github.com##[data-testid="copilot-menu-items"]:remove()
 
+! -- https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/new (New issue page)
+! "Write with Copilot" below issue description
+! * Doesn't always appear. May be limited to issues from repository owner?
+github.com##[data-testid="markdown-editor-footer"]:has(> [class^="footerWrapper__"] > [class^="footerButtonWrapper__"] .octicon-arrow-up-right)
+
 ! -- https://github.com/Stevoisiak/Stevos-AI-Blocklist/compare/main...reddit-rewrite (Pull request creation)
 ! "Generate pull request title with Copilot" button
 github.com##[data-component="IconButton"]:has(> .octicon-copilot)
@@ -5847,13 +5949,6 @@ github.com##.prc-ButtonGroup-ButtonGroup-vFUrY:has([data-testid="copilot-ask-men
 ! -- https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/100
 ! Right sidebar - Open in GitHub Copilot app
 github.com##body:not(:has([app-name="copilot-agents"])) [data-component="ActionList.Item"]:has(img[src^="https://github.githubassets.com/assets/github-copilot-app-"])
-
-! -- https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/new (New issue page)
-! "Write with Copilot" below issue description (No longer used?)
-! * Doesn't always appear. May be limited to issues from repository owner?
-! * The end of class name changed from "__RL1TZUq" to "__eCAAR". Is it dynamic?
-github.com##.Footer-module__footerButtonWrapper__RL1TZUq
-github.com##.Footer-module__footerButtonWrapper__eCAAR
 
 ! -- https://github.com/Stevoisiak/Stevos-AI-Blocklist/pull/13 (Pull request)
 ! "Copilot" promo when adding reviewers via gear icon
@@ -5899,7 +5994,7 @@ github.com##[data-testid="nav-item-ai_resources"]
 
 ! -- https://github.com/ (logged out)
 ! Download GitHub Copilot app button
-github.com##[class^="Primer_Brand__Button-module__Button___"][href="/features/ai/github-app"]
+github.com##[class^="Intro__content__"] [class^="Primer_Brand__Button-module__Button___"][href="/features/copilot"]
 
 ! -- https://github.com/home (landing page)
 ! Try Copilot button (No longer used?)
@@ -6207,7 +6302,11 @@ console.cloud.google.com##.pcc-zero-state-products > .ng-star-inserted:has(searc
 
 ! === Google Developer Documentation ===
 ! Remove AI sparkle from search icon
-developer.chrome.com,developers.google.com,docs.cloud.google.com,knowledge.workspace.google.com,web.dev#%#//scriptlet('trusted-set-attr', '.devsite-search-ai-image [d^="M19.6 21L13.3 14.7C12.8 15.1 12.225 15.4167 11.575 15.65C10.925"]', 'd', 'M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z')
+!#if !env_safari
+developer.chrome.com,developers.google.com,docs.cloud.google.com,knowledge.workspace.google.com,web.dev##.devsite-search-ai-image path {d: path("M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z") !important}
+!#else
+developer.chrome.com,developers.google.com,docs.cloud.google.com,knowledge.workspace.google.com,web.dev#%#//scriptlet('trusted-set-attr', '.devsite-search-ai-image path', 'd', 'M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z')
+!#endif
 
 ! -- https://developer.chrome.com/docs/devtools
 ! Navbar categories
@@ -6387,6 +6486,10 @@ drive.google.com##[role="separator"] + [role="separator"]
 ! "Summarize this file"/"Ask Gemini" button when hovering over file type icon
 drive.google.com##.oaTPh
 
+! -- https://drive.google.com/drive/search?q=test
+! "Get a quick overview for <search>"
+drive.google.com##[data-target="aioButton"]
+
 ! -- https://drive.google.com/drive/search?q=what%20is%20my%20biggest%20file%3F
 ! AI Overview
 ||appsgenaiserver-pa.clients6.google.com/v1/genai/$xhr,domain=drive.google.com
@@ -6427,12 +6530,15 @@ www.google.com##.kfgtbc:has([class="lHmueb"])
 
 ! === Google Maps ===
 ! -- https://www.google.com/maps/
-! Modal window for Ask Maps. May only appear once per user.
+! Transient modal for Ask Maps
 www.google.com##[role="dialog"][aria-label="Ask anything about anywhere"]
-! "Ask Maps" button at top by location categories
+! "Ask Maps" button at top by location categories carousel
 www.google.com##.KNfEk.Rqu0ae.aUjao:has(.F5iire)
+www.google.com##.YxsSjf.F5lvuc.QWdptd:has(.F5iire)
+! "Ask Maps" section below search autocomplete suggestions
+www.google.com##.m6QErb.iS1Ot.XiKgde.caxkfb:has([jsaction^="pane.promocard.askmapstravelcta"])
 ! "Ask Maps" button in expandable sidebar
-www.google.com##.AJqepd:has([jsaction="settings.askGemini"])
+www.google.com##li:has(> [jsaction="settings.askGemini"])
 ! "Ask Maps" button in fixed sidebar
 www.google.com##[jsaction="navigationrail.askMaps"]
 
@@ -6460,14 +6566,12 @@ one.google.com##.aTVMOe.RLyrIe.KGSMie
 !   * Mixture of AI and non-ai infoboxes: https://www.google.com/search?q=Super+Mario+64+release+date
 
 ! -- https://www.google.com/ (Homepage)
-! Search bar - Plus icon for "add files and tools"
-! * TODO: Doesn't work on https://www.google.co.jp/index.html
-! * TODO: Replace icon with magnifying glass
-www.google.*##.y1yadf:has(.UbbAWe) {pointer-events: none !important}
-www.google.*##.y1yadf .UbbAWe path {color: #9aa0a6 !important}
-www.google.*##.y1yadf .UbbAWe > .wPSZBe {height: 20px !important; width: 20px !important}
-! Search bar - "AI Mode" button
-www.google.*##.plR5qb
+! Header - Top left "AI mode history" button
+! * Homepage
+www.google.*##.HoXidc
+! * Search page
+www.google.*##.ECfIkf
+
 ! Remove AI hyperlinks from Google Doodle Logos
 !#if ext_ublock
 ! * Desktop
@@ -6482,27 +6586,65 @@ www.google.*#%#//scriptlet('remove-attr', 'href', 'a[href*="&udm=50"]:has(#hplog
 www.google.*#%#//scriptlet('remove-attr', 'href', '#hplogoo a[href*="&udm=50"]')
 www.google.*#%#//scriptlet('remove-attr', 'href', '#mlogo[href*="&udm=50"]')
 !#endif
-! AI buttons below search bar
-! * "Create images", "Ask about files", and "Brainstorm"
-! * These buttons replace the standard "Google Search" button.
-www.google.com##[role="button"][data-azi][jsname="pLYtdd"]
-www.google.com##[role="button"][data-azi][jsname="KrqAEf"]
-www.google.com##[role="button"][data-azi][jsname="aG66rb"]
-! Promo text below search bar mentioning AI
-www.google.*#?#promo-middle-slot:has-text("/\bAI\b/")
-www.google.*#?#promo-middle-slot:has-text(Gemini)
-! AI mode promo boxes
-www.google.*##[jscontroller="DyTeib"]
-! Footer - Promo text for AI tools
-www.google.*##[role="contentinfo"] [href^="https://ai.google/"][href$="&utm_campaign=bottom-footer"]
-! Search bar - AI button (magnifying glass icon, mobile only)
+
+! Search bar - Revert AI tools plus icon (+) to magnifying glass
+! * Desktop
+www.google.*##[action="/search"] .XCTQH:has(.G4cWGb.z1asCe) {pointer-events: none !important}
+www.google.*##[action="/search"] .XCTQH .G4cWGb.z1asCe {height: 20px !important; line-height: 20px !important; width: 20px !important} 
+www.google.*##[action="/search"] .XCTQH .G4cWGb.z1asCe path {color: #9aa0a6 !important}
+!#if !env_safari
+www.google.*##[action="/search"] .XCTQH .G4cWGb.z1asCe path {d: path("M784-120L532-372q-30,24-69,38t-83,14q-109,0-184.5-75.5T120-580t75.5-184.5T380-840t184.5,75.5T640-580q0,44-14,83t-38,69L840-176l-56,56ZM380-400q75,0 127.5-52.5T560-580T507.5-707.5T380-760T252.5-707.5T200-580t52.5,127.5T380-400Z") !important}
+!#endif
+! * Mobile
+www.google.*##[action="/search"] .eCAVse[type="button"][aria-haspopup="dialog"] {pointer-events: none !important}
+www.google.*##[action="/search"] .eCAVse[type="button"][aria-haspopup="dialog"] path {color: #bfbfbf !important}
+!#if !env_safari
+www.google.*##[action="/search"] .eCAVse[type="button"][aria-haspopup="dialog"] path {d: path("M784-120L532-372q-30,24-69,38t-83,14q-109,0-184.5-75.5T120-580t75.5-184.5T380-840t184.5,75.5T640-580q0,44-14,83t-38,69L840-176l-56,56ZM380-400q75,0 127.5-52.5T560-580T507.5-707.5T380-760T252.5-707.5T200-580t52.5,127.5T380-400Z") !important}
+!#endif
+
+! Search bar - Sparkling magnifying glass AI icon
+! * Desktop, appears after typing in search bar
+www.google.*##.pUM3Jb
+! * Mobile
 www.google.*##.xOchs
-! Autocomplete suggestions
+www.google.*##button.EX3c2d.Cq58Jd:has([d^="M740-560q-6,0-8-6q-16-61-60"])
+
+! Search bar - "AI Mode" button
+! * Use :not() because AI button may transform into regular search button after typing search query
+! * .PHjFye indicates icon has finished transforming from AI button
+www.google.*##.plR5qb:not(.VzUPFe.Sw4CSc.PHjFye)
+! * Cancel gradient animation when button appears
+www.google.*##.plR5qb.VzUPFe.Sw4CSc .bvUkz {animation: none !important}
+
+! Search bar - Autocomplete suggestions
 ! * JSONPath v2 compatible
 www.google.*##+js(json-edit, $..[?@.zp.udm=="50"])
 www.google.*##+js(json-edit, $..[?@[?@.zf==86]])
 ! * Backup cosmetic filter for mobile
 www.google.*##.CKtgbd[role="listbox"] > .sbct:has(.cuyMBe:has-text(AI Mode))
+
+! AI buttons below search bar
+! * "Create images", "Ask about files", and "Brainstorm"
+! * These buttons replace the standard "Google Search" button.
+www.google.*##[role="button"][data-azi][jsname="pLYtdd"]
+www.google.*##[role="button"][data-azi][jsname="KrqAEf"]
+www.google.*##[role="button"][data-azi][jsname="aG66rb"]
+
+! Promo text below search bar mentioning AI
+www.google.*#?#promo-middle-slot:has-text("/\bAI\b/")
+www.google.*#?#promo-middle-slot:has-text(Gemini)
+
+! AI mode promo boxes
+www.google.*##[jscontroller="DyTeib"]
+
+! Footer - Promo text for AI tools
+www.google.*##[role="contentinfo"] [href^="https://ai.google/"][href$="&utm_campaign=bottom-footer"]
+
+! -- https://www.google.com/?sa=X (mobile)
+!#if ext_ublock
+! Placeholder "Ask Google" text in focused search bar
+www.google.*##textarea[enterkeyhint="search"][placeholder="Ask Google"]:remove-attr(placeholder)
+!#endif
 
 ! -- https://www.google.com/search?q=Why+are+we+here
 ! "AI Mode" tab in navbar
@@ -6516,8 +6658,9 @@ www.google.*##[data-attnms]
 ! * Blank space for AI Overview at top of search results
 www.google.*##.Kevs9.SLPe5b:has([data-attnms])
 www.google.*##.YNk70c.EjQTId:has(+ div [data-attnms]) #oFNiHe:empty
+www.google.*##[role="main"] > .SLPe5b.M8OgIe:has([data-attnms]):has(#oFNiHe:empty)
 ! * Blank space when in middle of search results (Ex: https://www.google.com/search?q=stevo%27s+genai+blocklist)
-www.google.*##.ULSxyf:has(> .MjjYud > .Wm5I1e.SePcAf[data-tma="80"] [data-attnms])
+www.google.*##.ULSxyf:has(> .MjjYud > .SePcAf[data-tma="80"] [data-attnms])
 ! * Fix conflict with laylavish's AI blocklist
 !   See https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/52
 www.google.com#@#.YzCcne:remove()
@@ -6584,6 +6727,14 @@ www.google.*##[jsname="NoEzVd"]:has([jsname="lHCI7d"])
 ! * .k1U36b.OMMx3d is for "Generative AI is experimental" disclaimer
 ! * Filter has a delay before it applies
 www.google.*##[data-crust-trigger] > div:has(.k1U36b.OMMx3d)
+
+! -- https://www.google.com/search?q=Thanksgiving+2026
+! Floating "Join the parade" button to turn selfie into balloon
+www.google.*##.tkcvsb.pQltpb[data-delight-buttons]
+
+! -- https://www.google.com/search?q=boston (mobile)
+! "Ask anything in AI Mode" suggestions
+www.google.*##.rlT1Ue.IGspb.PZPZlf[data-attrid="VisualDigestGeneratedResult"]
 
 ! === Google Shopping ===
 ! -- https://www.google.com/search?q=shirt&udm=28
@@ -6658,6 +6809,11 @@ workspace.google.com##.ORSkHc:has([data-appset-type="49"])
 ! AI search summary
 workspace.google.com##.summary
 
+! === Grand Forks Herald ===
+! -- https://www.grandforksherald.com/search?q=test
+! Ask Herald chatbot
+||assets.dappier.com/widget/dappier-loader.min.js$script,domain=www.grandforksherald.com
+
 ! === Graphed ===
 ! -- https://www.graphed.com/blog/can-you-delete-data-from-google-analytics
 ! Mid-article AI Agent promos
@@ -6696,6 +6852,10 @@ www.greenpan.us##.bar_menu .item:has(+ [data-parent="ai-shopping-assistant"]) a 
 ||cdn.spiffy.ai/production/universal-build/envive-injection^$script,domain=www.greenpan.us
 ! Review summary
 www.greenpan.us##[data-bv-show="review-summaries"]
+
+! === Gridinsoft ===
+! Floating AI chat icon
+gridinsoft.com##.ai-chat-widget
 
 ! === Hardware Busters ===
 ! -- https://hwbusters.com/news/comma-ai-egpu-dock-runs-open-source-firmware-249-bare-799-with-an-rx-9060/
@@ -6748,6 +6908,25 @@ www.homedepot.com###product-section-magic-apron-qa-bot
 www.homedepot.com###beyond_bought_together
 ! Review summary
 www.homedepot.com###magic-apron-review-summary
+
+! === Home Depot (Canada) ===
+! -- https://www.homedepot.ca/en/home.html
+! Header - Ask button
+www.homedepot.ca##.global-header-magic-apron-ask
+
+! -- https://www.homedepot.ca/search?q=%20
+! Transient notice for Ask button
+www.homedepot.ca##magic-apron-blurb-widget
+! Search filters - Ask
+www.homedepot.ca##.ask-button-touch
+! Floating magic apron button
+www.homedepot.ca##hdca-magic-apron-assist-micro
+
+! -- https://www.homedepot.ca/product/milwaukee-tool-18v-m18-lithium-ion-extended-capacity-xc-6-0-ah-redlithium-high-output-battery/1001129753
+! Ask AI about out product
+www.homedepot.ca###magicApronBot
+! Review summary
+www.homedepot.ca##[data-bv-show="review-summaries"]
 
 ! === Hourglass Cosmetics ===
 ! -- https://www.hourglasscosmetics.com/products/veil-hydrating-skin-tint
@@ -6815,6 +6994,12 @@ imgflip.com##.mm-toggle-ai
 ! FAQ section about AI
 imgflip.com#?##gen-qa > .gen-q:has-text(Do you have a wacky AI that can write memes for me?)
 imgflip.com#?##gen-qa > p:has-text(Funny you ask. Why yes, we do. Here you go:)
+
+! === India Today ===
+! -- https://www.indiatoday.in/sports/cricket/story/india-blind-cricket-team-pakistan-asia-cup-controversy-explained-3043257-2026-11-20
+! AIssist logo & Summarise This
+www.indiatoday.in##.ai_assist_logo
+www.indiatoday.in###summaryButton
 
 ! === Indian Startup News ===
 ! -- https://indianstartupnews.com/news/deepika-padukone-backed-healthy-snacks-brand-epigamia-appoints-ritesh-gauba-as-its-new-ceo-11800984
@@ -6935,6 +7120,15 @@ www.ishopchangi.com###chat-wrapper
 ! -- https://www.istom.fr/
 ! Chatbot modal
 ||webchat.studizz.fr/webchat.js$script,domain=www.istom.fr
+
+! === J.Crew ===
+! Navbar - Style Advisor
+www.jcrew.com##.nc-nav__style-assistant
+
+! -- https://www.jcrew.com/p/mens/categories/clothing/sweaters/pullover/BC523?display=all&fit=Men&colorProductCode=BC523&colorCode=BK0001
+! Chat with our fit assistant
+www.jcrew.com##[data-qaid="pdpProductLinksfit-assistant"]
+www.jcrew.com##[data-qaid="pdpProductLinksfit-assistant"] + [class^="ProductLinks__links-divider___"]
 
 ! === JCPenney ===
 ! -- https://www.jcpenney.com/
@@ -7097,12 +7291,21 @@ www.lawinsider.com##.zKcZVDrbtr
 www.lawinsider.com##.mdc-menu-surface--anchor:has([data-trigger-paywall-id="CLAUSE_FINDER"])
 www.lawinsider.com##.mdc-menu-surface--anchor:has(> [data-trigger-paywall-id="AI_SEARCH_COLUMNS"])
 
+! === Learn Python ===
+! -- https://www.learnpython.org/en/Hello%2C_World%21
+! Explain Code button
+www.learnpython.org##[data-trackid="exercise-action-bar-explain"]
+
 ! === Lenovo ===
 ! -- https://www.lenovo.com/us/en/p/workstations/thinkstation-p-series/lenovo-thinkstation-p3-tiny-gen-2-intel/30k6000xus
 ! AI Overview (mobile)
 www.lenovo.com##.pdp-ai-summary
 ! Review summary
 www.lenovo.com##[data-bv-show="review-summaries"]
+
+! -- https://psref.lenovo.com/
+! Floating PSREF AI Beta button [support, chatbot] 
+psref.lenovo.com##.ai-icon-container
 
 ! === Les Numériques (French) ===
 ! Floating chat icon
@@ -7213,6 +7416,10 @@ www.macys.com##.ask-something-else
 ! Review summary
 www.macys.com##.generated-summary-main-container
 
+! -- https://www.macys.com/shop/featured/straight-fit-white-pants?ss=true
+! "Ask Macy’s" search suggestions
+www.macys.com##.ai-overview-wrapper
+
 ! === Mailchimp ===
 ! -- https://mailchimp.com/
 ! Ask Mailchimp Assistant
@@ -7227,6 +7434,12 @@ widget.indexfox.ai##.ask-ai-button
 widget.indexfox.ai##.ask-response
 ! Search - Page summary
 ||api.indexfox.ai/api/6383989965980236728/summary$xhr,domain=widget.indexfox.ai
+
+! === MarketBeat ===
+! -- https://www.marketbeat.com/pages/search.aspx?query=test
+! AI search overview
+||www.marketbeat.com/Pages/Search.aspx/GetOverview$xhr,domain=www.marketbeat.com
+www.marketbeat.com###ai-overview
 
 ! === Mathrubhumi ===
 ! -- https://english.mathrubhumi.com/news/india/suvendu-adhikari-aide-murder-bike-recovered-west-bengal-u8r914aj
@@ -7522,6 +7735,14 @@ teams.cloud.microsoft,teams.microsoft.com##[data-tid="store-provider-app:co:copi
 ! "Categories" in Apps sidebar ("Agents we love", "Boost productivity with agents")
 teams.cloud.microsoft,teams.microsoft.com##[data-tid="store-collection-app:co:featuredapps"], [data-tid="store-collection-app:co:abc1"]
 
+! === Million Short ===
+! Switcher for AI Agent mode
+millionshort.com##.ag-switch:has(> [data-side="agents"]:not([aria-current="page"]))
+! Web Search API for AI Agents
+millionshort.com##.home-links > [href="/agents"]
+! Footer - AI Agents
+millionshort.com##footer > [href="/agents"]
+
 ! === MinIO ===
 ! -- https://docs.min.io/aistor/
 ! AI on search results page 
@@ -7662,6 +7883,11 @@ search.naver.com##[data-meta-ssuid-extra="fender_renderer-ai_briefing"]
 ! AI tab
 search.naver.com##[role="tab"][href^="?ssc=tab.ait.all"]
 
+! == ND Mais (Portuguese)
+! -- https://ndmais.com.br/economia/governo-aumenta-valor-da-hora-extra-fim-escala-6x1-nova-regra-data/
+! Summarize article
+ndmais.com.br##.nd-ro__resumo
+
 ! === NDTV ===
 ! -- https://www.ndtv.com/feature/amazon-announces-90-day-code-safety-reset-amid-ai-related-outages-know-details-11203576
 ! "Quick Read" AI summary
@@ -7673,12 +7899,36 @@ www.ndtv.com##.ASum_wr.ASum_Mnon
 www.newegg.com##.header2021-celeste
 ! Search bar (focused) - Ask Celeste
 www.newegg.com##.header2021-search-sec-ask
+! Search bar - Remove sparkle from magnifying glass search button
+www.newegg.com##.ico-search-ai::before {content: "" !important}
 ! Floating AI Assistant icon
 www.newegg.com##.floating-robot
 
-! -- https://www.newegg.com/p/pl?d=test
+! -- https://www.newegg.com/ (mobile)
+! Navbar - AI Mode
+www.newegg.com##.ai-mode-links
+! Floating AI button
+www.newegg.com##.ai-button
+
+! -- https://www.newegg.com/p/pl?d=what+is+the+best+cpu
+! Ask Celeste sidebar/chat widget
+||www.newegg.com/ai/pin$subdocument,domain=www.newegg.com
+www.newegg.com###ai-side-panel
+www.newegg.com##body.ai-panel-open {padding-right: 0px !important}
 ! Sidebar - Ask Celeste about filters
 www.newegg.com##.plp-side-ask
+
+! -- https://www.newegg.com/p/N82E16823167075
+! "Ask Celeste" question suggestions 
+www.newegg.com##.ask-assistant
+! "Any Questions? Ask Celeste"
+www.newegg.com##.assistant_box
+
+! -- https://www.newegg.com/p/N82E16823167075 (mobile)
+! Ask Celeste question suggestions
+www.newegg.com##.ask-ai-assistant
+! Sticky footer - AI Assistant icon
+www.newegg.com##.ai-btn
 
 ! === News18 ===
 ! Search - AI overview
@@ -7688,10 +7938,12 @@ www.news18.com##.aiovwrp
 ! "Ask NikeAI" when search bar is focused
 www.nike.com##.nav-css-1f9nce4:has(> [data-testid="ask-nikeai-search-result"])
 ! De-sparkle search logo
+!#if !env_safari
+www.nike.com###nav-search-icon path {d: path("M13.962 16.296a6.716 6.716 0 01-3.462.954 6.728 6.728 0 01-4.773-1.977A6.728 6.728 0 013.75 10.5c0-1.864.755-3.551 1.977-4.773A6.728 6.728 0 0110.5 3.75c1.864 0 3.551.755 4.773 1.977A6.728 6.728 0 0117.25 10.5a6.726 6.726 0 01-.921 3.407c-.517.882-.434 1.988.289 2.711l3.853 3.853") !important; stroke: currentColor !important; stroke-width: 1.5 !important; fill: none !important}
+!#else
 www.nike.com#%#//scriptlet('trusted-set-attr', '#nav-search-icon path', 'd', 'M13.962 16.296a6.716 6.716 0 01-3.462.954 6.728 6.728 0 01-4.773-1.977A6.728 6.728 0 013.75 10.5c0-1.864.755-3.551 1.977-4.773A6.728 6.728 0 0110.5 3.75c1.864 0 3.551.755 4.773 1.977A6.728 6.728 0 0117.25 10.5a6.726 6.726 0 01-.921 3.407c-.517.882-.434 1.988.289 2.711l3.853 3.853')
-www.nike.com#%#//scriptlet('trusted-set-attr', '#nav-search-icon path', 'stroke', 'currentColor')
-www.nike.com#%#//scriptlet('trusted-set-attr', '#nav-search-icon path', 'stroke-width', '1.5')
-www.nike.com#%#//scriptlet('trusted-set-attr', '#nav-search-icon path', 'fill', '')
+www.nike.com#%#//scriptlet('trusted-set-attr', '#nav-search-icon path', 'style', 'stroke: currentColor !important; stroke-width: 1.5 !important; fill: none !important')
+!#endif
 
 ! === Noble Knight Games ===
 ! -- https://www.nobleknight.com/P/2147376006/1960---The-Making-of-the-President-1st-Edition
@@ -7794,7 +8046,7 @@ www.opera.com##li:has(> .hf__link[href="/ai/articles"])
 ! === Outlook ===
 ! -- https://outlook.office.com/mail/
 ! Copilot icon in top right
-outlook.office.com##[data-app-section="CopilotDabRibbon"]
+outlook.live.com,outlook.office.com##[data-app-section="CopilotDabRibbon"]
 ! Copilot icon in left sidebar
 outlook.office.com##.___77lcry0.f10pi13n[aria-label="Copilot"]
 ! Summarize button while reading a message
@@ -8001,6 +8253,25 @@ www.priceline.com###penny-icon-module
 www.priceline.com##[data-testid="penny-fab-button"]
 www.priceline.com##[data-testid="poptip"]
 
+! === PriceSpy ===
+! Several AI links (header button, explore search results, etc)
+hintaopas.fi,prisjagt.dk,prisjakt.no,prisjakt.nu##a[href^="/open-in-assistant/ask"]
+! Floating AI button
+hintaopas.fi,prisjagt.dk,prisjakt.no,prisjakt.nu##[data-test="StickyAssistantButton"]
+
+! -- https://www.prisjakt.nu/
+! Search mode switcher
+hintaopas.fi,prisjagt.dk,prisjakt.no,prisjakt.nu##[data-sentry-component="HeroModeTabs"]:has(button[aria-pressed="false"] [data-sentry-component="AssistantIcon"])
+hintaopas.fi,prisjagt.dk,prisjakt.no,prisjakt.nu##[data-sentry-component="HeroModeTabs"]:has(button[aria-pressed="false"] [data-sentry-component="AssistantIcon"]) + div:has(> [role="search"]) {border-radius: 32px !important}
+! Promo card for AI Assistant
+hintaopas.fi##[data-sentry-component="CampaignCard"]:has(> [href="https://hintaopas.fi/teema/shoppingavustaja"])
+prisjagt.dk,prisjakt.nu,prisjakt.no##[data-sentry-component="CampaignCard"]:has(> [href$="/tema/shoppingassistent"])
+
+! -- https://www.prisjakt.nu/produkt.php?p=5147004
+! Insights (product comparison) section
+hintaopas.fi,prisjagt.dk,prisjakt.no,prisjakt.nu##[data-sentry-component="AnchorTab"]:has(> [href="#insights"])
+hintaopas.fi,prisjagt.dk,prisjakt.no,prisjakt.nu###insights
+
 ! === Prime Video ===
 ! -- https://www.primevideo.com/search?ie=UTF8&ref_=atv_nb_sug&phrase=Avatar
 ! AI beta recommendations
@@ -8034,6 +8305,15 @@ account.proton.me##.lumo-troubleshoot-launcher
 ! -- https://account.proton.me/apps
 ! Lumo app
 account.proton.me##.explore-apps-list-item:has(> [data-testid="explore-lumo"])
+
+! === Public Domain Files ===
+! Navbar - AI Generated images
+www.publicdomainfiles.com##.mainmenu li:has(> [href="https://www.halfphoto.com"])
+
+! === Puck ===
+! -- https://puck.news/hollywood/2026/11/the-wachowskis-are-reclaiming-the-matrix
+! AI powered article narration
+puck.news##.puck-article-audio:has(.puck-article-audio__disclaimer)
 
 ! === Pydantic ===
 ! -- https://pydantic.dev/docs/
@@ -8165,7 +8445,7 @@ www.reddit.com##.trailing-content-container:has(> [name="trailingContent"])
 
 ! -- https://www.reddit.com/?feed=home
 ! Recommended posts from AI subreddits
-www.reddit.com#?#shreddit-feed:not([reload-url$="?feed=following"]) shreddit-post[recommendation-source]:matches-attr(subreddit-name="/^(3amAI|ADULT_ART_AI|AgentsOfAI|AI_Agents|Ai_and_Digital_arts|AI_ART|AI_Art_Department|AI_Art_Requests|AI_Art_Series|ai_artworld|AI_developers|Ai_Dragons|Ai_HarryPotter|Ai_Husbando_Art|Ai_PeopleOfColor_Art|Ai_Pokemon|Ai_StarWars_Art|AIAliveSentient|aiArt|AiArt_Psych|AIartbattle|AiArtChallenge|aiartcodex|AIArtCreator|aiARTistsUNITE|AIArtistWorkflows|AiArtLounge|AIArtPorn|AiArtShow|AIArtwork|AiArtWow|AIArtZone|aibeingstupid|AiCarArt|AICatgirls|AICharacterDrawing|AiChatGPT|aiCoffeeArt|AiComicBookArt|AiComicBookArt|AIEscher|aifails|AIfreakout|aigamedev|AIGameOfThrones|aiGayArt|AIGenArt|AiGenCarporn|AIGeneratedArt|aigeneratedmemes|AIgeneratednightmares|AIGeneratedPokemon|AIGirlfriend|AiGirlsSexyArt|aigoddesses|AIGrinding|AiHentaiArtwork|Aihotgirl|aiHub|AIisfuckinglit|ailookbook|AImsorryjon|aiMusic|AIpornhub|aipromptprogramming|AIRetrofuturism|aisettings|aispacegirls|aitoolsupdate|AiUncensored|aivideo|AIVideo4all|AiVideoGameArt|AIVisibile|aiwars|AiWholesome|aiyiff|AmazingAI|AnimeAIArt|anyaiart|Art_of_AI|Arthemy|artificial|ArtificialInteligence|ArtIsForEveryone|bard|bigsleep|Celebrity_Ai_Photos|CharacterAI|CharacterAI_No_Filter|Chatbots|ChatGPT|ChatGPTCoding|ChatGPTPro|civitai|claude|ClaudeAI|comfyui|Copilot|craiyon|CursedAI|cursedAIpics|dalle2|dallemini|dawnAi|deepdream|DeepFloydIF|deeplearning|DefendingAI|DefendingAIArt|DimensionTraveler|DiscoDiffusion|dndai|DragonDiffusion|DreamArchitecture|DreamBooth|dreamcasting|DreamstudioAI|DumbAI|DuneAI|DungeonoftheMadMage|EternalAI_org|FanArtAI|FiddlartAi|FurAI|GarfieldAI_art|GeminiAI|GenAI4all|generateforme|generative|generativeAI|GenTube|GithubCopilot|GoogleAI|GoogleAIGoneWild|GoogleGeminiAI|GPT3|hellaflyai|HighEndAI|HQ_AI_Ecchi|ImageGenerators|Indian_AI_Girls|IndianArtAI|indie_games_and_ai|invokeai|JustOneWord|layla_ai|Lensa|LensaFails|leonardoai|lotr_ai_art|LOTRAI|LovingOpenSourceAI|MachineLearning|MBVirtualVixens|MediaSynthesis|microsoft_365_copilot|midjourney|MidJourney2Dalle|midjourney_imagine|MidjourneyArtworks|MidJourneyDiscussions|MidjourneyFails|MidJourneyFantasy|MidjourneyPrompts|momaia|narrative_ai_art|nightcafe|nijijourney|nonutsnightmare|NovelAi|OpenAI|perplexity_ai|Pixai_Official|ProductHunters|PromptArt|promptcraft|PromptDesign|PromptEngineering|PromptSharing|promptsideas|RenaissanceArt_AI|riffusion|sdforall|sdnsfw|SeaArtAI|sexbotlovers|shittyAiArt|SillyTavernAI|singularity|SoraAi|StableDiffusion|StableDiffusionInfo|StableDiffusionUI|starryai|StarWarsAIArt|stupidAI|SukiAI|SunoAI|te_diffusion|TheAIBrain|WaifuDiffusion|weirddalle|WomboArt|Wombodream|wonderAI|WorldbuildingWithAI)$/")
+www.reddit.com#?#shreddit-feed:not([reload-url$="?feed=following"]) shreddit-post[recommendation-source]:matches-attr(subreddit-name="/^(3amAI|ADULT_ART_AI|AgentsOfAI|AI_Agents|Ai_and_Digital_arts|AI_ART|AI_Art_Department|AI_Art_Requests|AI_Art_Series|ai_artworld|AI_developers|Ai_Dragons|Ai_HarryPotter|Ai_Husbando_Art|Ai_PeopleOfColor_Art|Ai_Pokemon|Ai_StarWars_Art|AIAliveSentient|aiArt|AiArt_Psych|AIartbattle|AiArtChallenge|aiartcodex|AIArtCreator|aiARTistsUNITE|AIArtistWorkflows|AiArtLounge|AIArtPorn|AiArtShow|AIArtwork|AiArtWow|AIArtZone|aibeingstupid|AiCarArt|AICatgirls|AICharacterDrawing|AiChatGPT|aiCoffeeArt|AiComicBookArt|AiComicBookArt|AIEscher|aifails|AIfreakout|aigamedev|AIGameOfThrones|aiGayArt|AIGenArt|AiGenCarporn|AIGeneratedArt|aigeneratedmemes|AIgeneratednightmares|AIGeneratedPokemon|AIGirlfriend|AiGirlsSexyArt|aigoddesses|AIGrinding|AiHentaiArtwork|Aihotgirl|aiHub|AIisfuckinglit|ailookbook|AImsorryjon|aiMusic|AIpornhub|aipromptprogramming|AIRetrofuturism|aisettings|aispacegirls|aitoolsupdate|AiUncensored|aivideo|AIVideo4all|AiVideoGameArt|AIVisibile|aiwars|AiWholesome|aiyiff|AmazingAI|AnimeAIArt|anyaiart|Art_of_AI|ArtCraftAI|Arthemy|artificial|ArtificialInteligence|Artificials|ArtIsForEveryone|bard|bigsleep|Celebrity_Ai_Photos|CharacterAI|CharacterAI_No_Filter|Chatbots|ChatGPT|ChatGPTCoding|ChatGPTPro|civitai|claude|ClaudeAI|ClaudeCode|comfyui|Copilot|craiyon|CursedAI|cursedAIpics|dalle2|dallemini|dawnAi|deepdream|DeepFloydIF|deeplearning|DefendingAI|DefendingAIArt|DimensionTraveler|DiscoDiffusion|dndai|DragonDiffusion|DreamArchitecture|DreamBooth|dreamcasting|DreamstudioAI|DumbAI|DuneAI|DungeonoftheMadMage|EternalAI_org|FanArtAI|FiddlartAi|FurAI|GarfieldAI_art|GeminiAI|GenAI4all|generateforme|generative|generativeAI|GenTube|GithubCopilot|GoogleAI|GoogleAIGoneWild|GoogleGeminiAI|GPT3|hellaflyai|HighEndAI|HQ_AI_Ecchi|ImageGenerators|Indian_AI_Girls|IndianArtAI|indie_games_and_ai|invokeai|JustOneWord|layla_ai|Lensa|LensaFails|leonardoai|LocalLLM|lotr_ai_art|LOTRAI|LovingOpenSourceAI|MachineLearning|MBVirtualVixens|MediaSynthesis|microsoft_365_copilot|midjourney|MidJourney2Dalle|midjourney_imagine|MidjourneyArtworks|MidJourneyDiscussions|MidjourneyFails|MidJourneyFantasy|MidjourneyPrompts|momaia|narrative_ai_art|nightcafe|nijijourney|nonutsnightmare|NovelAi|OpenAI|perplexity_ai|Pixai_Official|ProductHunters|PromptArt|promptcraft|PromptDesign|PromptEngineering|PromptSharing|promptsideas|RenaissanceArt_AI|riffusion|sdforall|sdnsfw|SeaArtAI|sexbotlovers|shittyAiArt|SillyTavernAI|singularity|SoraAi|StableDiffusion|StableDiffusionInfo|StableDiffusionUI|starryai|StarWarsAIArt|stupidAI|SukiAI|SunoAI|te_diffusion|TheAIBrain|WaifuDiffusion|weirddalle|WomboArt|Wombodream|wonderAI|WorldbuildingWithAI)$/")
 
 ! -- https://www.reddit.com/search/?q=legal+eagle+bricks+and+minifigs
 ! "Ask" tab
@@ -8184,7 +8464,7 @@ www.reddit.com##.grid:has(> .col-start-2 > conversation-snapshot-text-clamp) + h
 ! "People also ask about" section (Mobile only)
 www.reddit.com##[id^="answers-suggested-queries"]
 ! Suggestions to repost to AI subreddit (If post was by current user)
-www.reddit.com#?#[data-testid="post-recovery-suggested-communities"] a:matches-attr(href="/^\/r\/(3amAI|ADULT_ART_AI|AgentsOfAI|AI_Agents|Ai_and_Digital_arts|AI_ART|AI_Art_Department|AI_Art_Requests|AI_Art_Series|ai_artworld|AI_developers|Ai_Dragons|Ai_HarryPotter|Ai_Husbando_Art|Ai_PeopleOfColor_Art|Ai_Pokemon|Ai_StarWars_Art|AIAliveSentient|aiArt|AiArt_Psych|AIartbattle|AiArtChallenge|aiartcodex|AIArtCreator|aiARTistsUNITE|AIArtistWorkflows|AiArtLounge|AIArtPorn|AiArtShow|AIArtwork|AiArtWow|AIArtZone|aibeingstupid|AiCarArt|AICatgirls|AICharacterDrawing|AiChatGPT|aiCoffeeArt|AiComicBookArt|AiComicBookArt|AIEscher|aifails|AIfreakout|aigamedev|AIGameOfThrones|aiGayArt|AIGenArt|AiGenCarporn|AIGeneratedArt|aigeneratedmemes|AIgeneratednightmares|AIGeneratedPokemon|AIGirlfriend|AiGirlsSexyArt|aigoddesses|AIGrinding|AiHentaiArtwork|Aihotgirl|aiHub|AIisfuckinglit|ailookbook|AImsorryjon|aiMusic|AIpornhub|aipromptprogramming|AIRetrofuturism|aisettings|aispacegirls|aitoolsupdate|AiUncensored|aivideo|AIVideo4all|AiVideoGameArt|AIVisibile|aiwars|AiWholesome|aiyiff|AmazingAI|AnimeAIArt|anyaiart|Art_of_AI|Arthemy|artificial|ArtificialInteligence|ArtIsForEveryone|bard|bigsleep|Celebrity_Ai_Photos|CharacterAI|CharacterAI_No_Filter|Chatbots|ChatGPT|ChatGPTCoding|ChatGPTPro|civitai|claude|ClaudeAI|comfyui|Copilot|craiyon|CursedAI|cursedAIpics|dalle2|dallemini|dawnAi|deepdream|DeepFloydIF|deeplearning|DefendingAI|DefendingAIArt|DimensionTraveler|DiscoDiffusion|dndai|DragonDiffusion|DreamArchitecture|DreamBooth|dreamcasting|DreamstudioAI|DumbAI|DuneAI|DungeonoftheMadMage|EternalAI_org|FanArtAI|FiddlartAi|FurAI|GarfieldAI_art|GeminiAI|GenAI4all|generateforme|generative|generativeAI|GenTube|GithubCopilot|GoogleAI|GoogleAIGoneWild|GoogleGeminiAI|GPT3|hellaflyai|HighEndAI|HQ_AI_Ecchi|ImageGenerators|Indian_AI_Girls|IndianArtAI|indie_games_and_ai|invokeai|JustOneWord|layla_ai|Lensa|LensaFails|leonardoai|lotr_ai_art|LOTRAI|LovingOpenSourceAI|MachineLearning|MBVirtualVixens|MediaSynthesis|microsoft_365_copilot|midjourney|MidJourney2Dalle|midjourney_imagine|MidjourneyArtworks|MidJourneyDiscussions|MidjourneyFails|MidJourneyFantasy|MidjourneyPrompts|momaia|narrative_ai_art|nightcafe|nijijourney|nonutsnightmare|NovelAi|OpenAI|perplexity_ai|Pixai_Official|ProductHunters|PromptArt|promptcraft|PromptDesign|PromptEngineering|PromptSharing|promptsideas|RenaissanceArt_AI|riffusion|sdforall|sdnsfw|SeaArtAI|sexbotlovers|shittyAiArt|SillyTavernAI|singularity|SoraAi|StableDiffusion|StableDiffusionInfo|StableDiffusionUI|starryai|StarWarsAIArt|stupidAI|SukiAI|SunoAI|te_diffusion|TheAIBrain|WaifuDiffusion|weirddalle|WomboArt|Wombodream|wonderAI|WorldbuildingWithAI)/")
+www.reddit.com#?#[data-testid="post-recovery-suggested-communities"] a:matches-attr(href="/^\/r\/(3amAI|ADULT_ART_AI|AgentsOfAI|AI_Agents|Ai_and_Digital_arts|AI_ART|AI_Art_Department|AI_Art_Requests|AI_Art_Series|ai_artworld|AI_developers|Ai_Dragons|Ai_HarryPotter|Ai_Husbando_Art|Ai_PeopleOfColor_Art|Ai_Pokemon|Ai_StarWars_Art|AIAliveSentient|aiArt|AiArt_Psych|AIartbattle|AiArtChallenge|aiartcodex|AIArtCreator|aiARTistsUNITE|AIArtistWorkflows|AiArtLounge|AIArtPorn|AiArtShow|AIArtwork|AiArtWow|AIArtZone|aibeingstupid|AiCarArt|AICatgirls|AICharacterDrawing|AiChatGPT|aiCoffeeArt|AiComicBookArt|AiComicBookArt|AIEscher|aifails|AIfreakout|aigamedev|AIGameOfThrones|aiGayArt|AIGenArt|AiGenCarporn|AIGeneratedArt|aigeneratedmemes|AIgeneratednightmares|AIGeneratedPokemon|AIGirlfriend|AiGirlsSexyArt|aigoddesses|AIGrinding|AiHentaiArtwork|Aihotgirl|aiHub|AIisfuckinglit|ailookbook|AImsorryjon|aiMusic|AIpornhub|aipromptprogramming|AIRetrofuturism|aisettings|aispacegirls|aitoolsupdate|AiUncensored|aivideo|AIVideo4all|AiVideoGameArt|AIVisibile|aiwars|AiWholesome|aiyiff|AmazingAI|AnimeAIArt|anyaiart|Art_of_AI|ArtCraftAI|Arthemy|artificial|ArtificialInteligence|Artificials|ArtIsForEveryone|bard|bigsleep|Celebrity_Ai_Photos|CharacterAI|CharacterAI_No_Filter|Chatbots|ChatGPT|ChatGPTCoding|ChatGPTPro|civitai|claude|ClaudeAI|ClaudeCode|comfyui|Copilot|craiyon|CursedAI|cursedAIpics|dalle2|dallemini|dawnAi|deepdream|DeepFloydIF|deeplearning|DefendingAI|DefendingAIArt|DimensionTraveler|DiscoDiffusion|dndai|DragonDiffusion|DreamArchitecture|DreamBooth|dreamcasting|DreamstudioAI|DumbAI|DuneAI|DungeonoftheMadMage|EternalAI_org|FanArtAI|FiddlartAi|FurAI|GarfieldAI_art|GeminiAI|GenAI4all|generateforme|generative|generativeAI|GenTube|GithubCopilot|GoogleAI|GoogleAIGoneWild|GoogleGeminiAI|GPT3|hellaflyai|HighEndAI|HQ_AI_Ecchi|ImageGenerators|Indian_AI_Girls|IndianArtAI|indie_games_and_ai|invokeai|JustOneWord|layla_ai|Lensa|LensaFails|leonardoai|LocalLLM|lotr_ai_art|LOTRAI|LovingOpenSourceAI|MachineLearning|MBVirtualVixens|MediaSynthesis|microsoft_365_copilot|midjourney|MidJourney2Dalle|midjourney_imagine|MidjourneyArtworks|MidJourneyDiscussions|MidjourneyFails|MidJourneyFantasy|MidjourneyPrompts|momaia|narrative_ai_art|nightcafe|nijijourney|nonutsnightmare|NovelAi|OpenAI|perplexity_ai|Pixai_Official|ProductHunters|PromptArt|promptcraft|PromptDesign|PromptEngineering|PromptSharing|promptsideas|RenaissanceArt_AI|riffusion|sdforall|sdnsfw|SeaArtAI|sexbotlovers|shittyAiArt|SillyTavernAI|singularity|SoraAi|StableDiffusion|StableDiffusionInfo|StableDiffusionUI|starryai|StarWarsAIArt|stupidAI|SukiAI|SunoAI|te_diffusion|TheAIBrain|WaifuDiffusion|weirddalle|WomboArt|Wombodream|wonderAI|WorldbuildingWithAI)/")
 
 ! -- https://www.reddit.com/r/valve/comments/1vo1c7q/comment/p3nmcrh/
 ! AI-linked keywords in comments
@@ -8225,6 +8505,20 @@ www.reddit.com##shreddit-sidebar-ad:is(#t3_1tqih0v, #t3_1tr5maz)
 ! AI-Website Builder
 www.rediff.com##.navlink:has(> [data-secid="nav_aisitebuilder"])
 
+! === Regex101 ===
+! -- https://regex101.com/
+! Sidebar - AI Assistant
+regex101.com##button[data-section="assistant"][aria-pressed="false"]
+! Explanation - AI Assistant paragraph
+regex101.com##section[data-section="explanation"] p:has(button[aria-label="Open AI Assistant"])
+! Update notice for v14.5.0 with AI Assistant
+regex101.com##[aria-label="Notifications"] > [role="dialog"]:has([href="https://docs.regex101.com/application/ai-assistant/"])
+
+! -- https://regex101.com/?regex=test&testString=&flags=gm&flavor=pcre2&delimiter=%2F
+! Match Information - Ask AI
+regex101.com##section[data-section="match-info"] .oEhHv:style(font-size: 0px !important)
+regex101.com##section[data-section="match-info"] .oEhHv button:first-child:style(font-size: 14px !important)
+
 ! === Render ===
 ! -- https://render.com/docs/your-first-deploy
 ! Ask button
@@ -8242,6 +8536,10 @@ replug.io##.mantine-1fndqk8
 ! -- https://risingwave.com/blog/essential-guide-to-find-sql-server-hostname-and-port/
 ! Header promo banner
 risingwave.com##div.bg-\[\#3a88fe\]:has(+ header):has(a[href*="interactive-ai"])
+
+! === Rivulis (Hebrew) ===
+! Chatbot
+||sitegpt.ai/widget/$script,domain=he.rivulis.com
 
 ! === Rock 30 Games ===
 ! Floating AI assistant button
@@ -8373,6 +8671,10 @@ admin.shopify.com##[class^="_ControlsContainer_"] > [class*="_SectionBreak_"]:ha
 ! -- https://admin.shopify.com/store/[id]/settings/general/store-contact-details
 ! Store name - Get name ideas from Sidekick
 admin.shopify.com##[data-component-name="store-name-suggestion-footer"]
+
+! -- https://community.shopify.com/t/new-in-shipping-batching-scan-to-verify-and-more/690349
+! AI topic summary
+community.shopify.com##.ai-topic-summary
 
 ! -- https://shopify.dev/docs
 ! Header - Ask Assistant
@@ -8662,11 +8964,25 @@ www.testmuai.com##.w-\[265px\].flex-shrink-0.desktop\:hidden > div > [title^="Op
 ! Sidebar ad
 www.testmuai.com##.w-\[265px\].flex-shrink-0.desktop\:hidden .mt-20.flex-shrink-0
 
+! === Testsigma ===
+! -- https://testsigma.com/blog/emulate-safari/
+! Sidebar promo for No-Code AI testing
+testsigma.com##section .p-8.sticky:has(img[title="AI-Powered Testing"])
+! Modal popup for AI Agent product demo
+testsigma.com##.popup-backdrop:has([src^="https://website-static.testsigma.com/blog/nextjs/d4bf76/images/v2/common/exit-intent-home.avif"])
+! Footer - Summarize with AI
+testsigma.com##footer div.space-y-4:has([href^="//chat.openai.com/?q="])
+
 ! === The Atlantic ===
 ! -- https://www.theatlantic.com/games/
 ! Lemony Snicket LLM game
 www.theatlantic.com##[data-event-puzzle-name="lemony-snicket-suspicious-incident-dubious-park"]
 www.theatlantic.com##[class^="GamesHubLayout_featuredList__"]:has(> [data-event-puzzle-name="lemony-snicket-suspicious-incident-dubious-park"]:only-child)
+
+! === The Hub ===
+! -- https://thehub.ca/2026/11/23/canada-could-have-enjoyed-a-67-billion-surplus-instead-of-its-62-billion-deficit-heres-how/
+! Policy Chat - Ask about this article
+thehub.ca##.policychat-tile
 
 ! === The Information ===
 ! -- https://www.theinformation.com
@@ -8744,9 +9060,11 @@ tms-outsource.com##.menu-item:has(> [href="https://tms-outsource.com/blog/catego
 ! Ramble promo banner
 www.todoist.com##message-banner[data-banner-name="ramble-1vv4lt6"]
 
-! -- https://app.todoist.com/app/upcoming
-! Ramble button
+! -- https://app.todoist.com/app
+! Sidebar - Ramble button
 app.todoist.com##button[aria-label="Dictate tasks with Ramble"]
+! Sidebar - Todoist Automations
+app.todoist.com###apps-automations
 
 ! === TrialX ===
 ! -- https://www.trialx.com/clinical-trials/listings/273100/early-detection-of-endometrialovarian/
@@ -8799,6 +9117,11 @@ turbotax.intuit.com###aic-entry
 tutorbin.com##[class^="dropdown_li__"]:has(> [class^="dropdown_ai_tool___"])
 ! AI Study Tools section
 tutorbin.com##section:has([href="/ai-homework-helper"] > [class^="Aisection_tryAiText__"])
+
+! === TweakTown ===
+! -- https://www.tweaktown.com/news/114756/intel-claims-new-lpddr5x-d270-gpu-outperforms-rtx-pro-6000-with-gddr7-at-half-the-power-consumption/index.html
+! Story Q&A
+www.tweaktown.com##.tt-faq-wrapper
 
 ! === Twilio ===
 ! -- https://www.twilio.com/docs/sendgrid/api-reference
@@ -8883,6 +9206,12 @@ education.illinois.edu##.gecko-chat-widget-app
 ! * Reposition "back to top" button where AI chatbot would have been
 education.illinois.edu##ilw-back-to-top:style(--ilw-back-to-top--right: 40px !important)
 
+! === University of Melbourne ===
+! -- https://students.unimelb.edu.au/
+! Floating chatbot bubble
+! * Don't hide if user has an active conversation or user is on AI assistant page
+students.unimelb.edu.au##body:not(:has(iframe#embeddedMessagingFrame, .page-local-history [href="https://students.unimelb.edu.au/support-and-wellbeing/stop-1/ai-assistant"])) #stop1-fab
+
 ! === UPS ===
 ! -- https://www.ups.com/track (Track a package)
 ! Bottom right - "Ask UPS" chat button & chat window
@@ -8891,14 +9220,14 @@ ups.com###WACContainer
 
 ! === Urban Dictionary ===
 ! Floating chatbox
-||urbandictionary.ai/widget$subdocument,domain=www.urbandictionary.com
-! "Ask UD" button
+||urbandictionary.ai/widget$subdocument,script,domain=www.urbandictionary.com
+! "Ask UD" button by word definitions
 www.urbandictionary.com##.ud-ask
 
 ! === US News ===
 ! -- https://www.usnews.com/banking/articles/what-is-a-credit-union
 ! Floating Ask AI button
-www.usnews.com##.MuiBox-root:has(> [aria-label="Ask U.S. News AI"])
+usnews.com##.MuiBox-root:has(> [aria-label="Ask U.S. News AI"])
 
 ! === Valnet ===
 ! Sites found via https://www.valnetinc.com/en/our-brands
@@ -8958,6 +9287,11 @@ vercel.com#?#.mt-3 div:has(+ button:has-text(Ask AI))
 ! Floating chatbot
 www.verizon.com###vz-gpt-flare-button
 ||chatbot-exp.verizon.com/chatbot/nsa/nos/h8sv-vzwcb-onebot-proxy/eksprod/public/askverizon.js$script,domain=www.verizon.com
+
+! === Viduki ===
+! -- https://www.viduki.net/
+! Video - Settings - FX - AI Upscale 
+www.viduki.net##.vp-fx-tab:not(.vp-fx-tab-active):has-text(4K AI Upscale)
 
 ! === Vimeo ===
 ! -- https://vimeo.com/ (Homepage - promo materials)
@@ -9101,6 +9435,10 @@ www.wigs.com##.oke-w-reviewsSummaryModule
 ! Floating AI Companion
 ||onlinelibrary.wiley.com/products/acropolis/pericles/releasedAssets/js/ContentAssistant.js$script,domain=onlinelibrary.wiley.com
 
+! -- https://onlinelibrary.wiley.com/doi/epdf/10.1002/zoo.70100
+! Floating AI Companion
+||onlinelibrary.wiley.com/products/pericles/releasedAssets/js/ContentAssistant-$script,domain=onlinelibrary.wiley.com
+
 ! === Wix ===
 ! -- https://manage.wix.com/ai-assistant?flow=main-partner-studio
 ! "Chat with AI" button.
@@ -9159,6 +9497,13 @@ www.wolframalpha.com##.sc-fc1b1463-0:has(> [href^="https://www.wolfram.com/noteb
 www.wolframalpha.com##.sc-fc1b1463-0:has(> [href^="https://www.wolfram.com/language/core-areas/machine-learning"])
 www.wolframalpha.com##.sc-fc1b1463-0:has(> [href^="https://www.wolfram.com/artificial-intelligence"])
 
+! === Woolworths ===
+! -- https://www.woolworths.com.au/shop/help
+! "How can we help?" chatbot section
+! * There's another AI button for "Olive" further down, but you can ask the bot
+!   to contact human customer support.
+www.woolworths.com.au##[class^="gen-faq_component_container__"]
+
 ! === Woman's World ===
 ! -- https://www.womansworld.com/wellness/sleep/lavender-oil-for-sleep-beat-insomnia-naturally
 ! "Ask us your health questions"
@@ -9209,12 +9554,16 @@ x.com##[data-testid="grokImgGen"]
 ! Floating Grok chat button in bottom right
 x.com##[data-testid="GrokDrawer"]
 ! - Promos
-! Top of home feed - Promos for video generation and Grok Build
+! Top of home feed - Promos for Grok
 x.com##[data-testid="cellInnerDiv"]:has([data-testid="inlinePrompt-primaryAction"] > [href^="https://grok.com/"])
 x.com##[data-testid="cellInnerDiv"]:has([data-testid="inlinePrompt-primaryAction"] > [href^="https://grok.com/"]) + [data-testid="cellInnerDiv"]:has(.r-gu4em3:empty)
 x.com##[data-testid="cellInnerDiv"]:has([data-testid="inlinePrompt-primaryAction"] > [href^="https://x.ai/"])
 x.com##[data-testid="cellInnerDiv"]:has([data-testid="inlinePrompt-primaryAction"] > [href^="https://x.ai/"]) + [data-testid="cellInnerDiv"]:has(.r-gu4em3:empty)
+x.com##[data-testid="cellInnerDiv"]:has([data-testid="inlinePrompt-primaryAction"] > [href^="/i/premium_sign_up?referring_page=grok-bot-offer"])
+x.com##[data-testid="cellInnerDiv"]:has([data-testid="inlinePrompt-primaryAction"] > [href^="/i/premium_sign_up?referring_page=grok-bot-offer"]) + [data-testid="cellInnerDiv"]:has(.r-gu4em3:empty)
+
 ! Right sidebar - Grok promos
+x.com##aside[aria-label="Get Grok Bot with X Premium"]
 x.com##.css-175oi2r:has(> .r-kemksi.r-1ifxtd0 > aside > [href="https://grok.com/imagine?referring_page=home_sidebar_grok_promo"])
 x.com##.css-g5y9jx.r-kemksi.r-1kqtdi0.r-1867qdf.r-1phboty.r-rs99b7.r-1ifxtd0.r-1udh08x:has(> aside [href^="https://grok.com/"])
 
@@ -9311,6 +9660,10 @@ finance.yahoo.com##.dock-tablist-capsule:has(#tab-dock-modules[aria-selected="tr
 ! -- https://finance.yahoo.com/markets/article/meta-announces-plans-to-raise-up-to-95-billion-for-ai-buildout-140141962.html
 ! Ask AI button (mobile)
 finance.yahoo.com##.scout-fab-split-half--scout
+
+! -- https://finance.yahoo.com/quote/ANT/
+! "What's happening with [stock]" summary
+finance.yahoo.com##.ai-analyst-hybrid-banner
 
 ! -- https://finance.yahoo.com/technology/ai/articles/us-threatens-sanctions-against-chinese-153705506.html
 ! Mid-article "Ask Yahoo Scout" (No longer used?)
@@ -9473,16 +9826,18 @@ m.youtube.com##+js(json-edit, $..[?@.horizontalCardListRenderer.header.richListH
 ! Partially based on https://github.com/moocj/yt-remove-ai-chapters
 ! TODO: Remove segments on playback bar
 ! * Player - Chapter tooltips when hovering progress bar
-www.youtube.com##ytd-watch-flexy:has([target-id="engagement-panel-macro-markers-auto-chapters"]) .ytp-tooltip-progress-bar-pill-title
+www.youtube.com##.watch-root-element:has([target-id="engagement-panel-macro-markers-auto-chapters"]) .ytp-tooltip-progress-bar-pill-title
 ! * Player - Chapter near video time 
-www.youtube.com##ytd-watch-flexy:has([target-id="engagement-panel-macro-markers-auto-chapters"]) .ytp-chapter-container
+www.youtube.com##.watch-root-element:has([target-id="engagement-panel-macro-markers-auto-chapters"]) .ytp-chapter-container
 ! * Description - Chapter cards
-www.youtube.com##ytd-watch-flexy:has([target-id="engagement-panel-macro-markers-auto-chapters"]) ytd-horizontal-card-list-renderer[modern-chapters]
+www.youtube.com##.watch-root-element:has([target-id="engagement-panel-macro-markers-auto-chapters"]) [modern-chapters]
 ! * Sidebar panel - Chapter tab (Not covered by JSON filters)
-www.youtube.com##ytd-watch-flexy:has([target-id="engagement-panel-macro-markers-auto-chapters"]) .ytChipBarViewModelChipWrapper:has(button[aria-label="Chapters"][aria-selected="false"])
-www.youtube.com##ytd-watch-flexy:has([target-id="engagement-panel-macro-markers-auto-chapters"]) chip-bar-view-model:has(button[aria-label="Chapters"][aria-selected="false"]):has(.ytChipBarViewModelChipWrapper:last-child:nth-child(2))
+www.youtube.com##.watch-root-element:has([target-id="engagement-panel-macro-markers-auto-chapters"]) .ytChipBarViewModelChipWrapper:has(button[aria-label="Chapters"][aria-selected="false"])
+! ** Hide all tabs if only 1 is left
+www.youtube.com##.watch-root-element:has([target-id="engagement-panel-macro-markers-auto-chapters"]) chip-bar-view-model:has(button[aria-label="Chapters"][aria-selected="false"]):has(.ytChipBarViewModelChipWrapper:last-child:nth-child(2))
 ! * Sidebar panel - Transcript chapter headers
-www.youtube.com##ytd-watch-flexy:has([target-id="engagement-panel-macro-markers-auto-chapters"]) [data-target-id="PAmodern_transcript_view"] yt-item-section-renderer > #header
+!   Note: Sometimes transcript auto-chapters appear without a chapters section (https://www.youtube.com/watch?v=LeFPryVXFwQ)
+www.youtube.com###panels:not(:has([target-id="engagement-panel-macro-markers-description-chapters"])) timeline-chapter-view-model
 
 ! -- https://m.youtube.com/watch?v=oh5p5f5_-7A (mobile)
 ! "Ask" slide in comment carousel below video
@@ -9543,9 +9898,24 @@ studio.youtube.com###comment-smart-replies
 ! "Brainstorm video ideas" in action menu (⋮)
 studio.youtube.com##[test-id="VIDEO_BRAINSTORM_IDEA"]
 ! "Get Suggestions" button for thumbnail
+studio.youtube.com##.ytcpVideoThumbnailEditorAskStudioContainer
+! * Possibly no longer used
 studio.youtube.com##.ask-studio-container
 ! Editor - Create - Turn audio into Short
 studio.youtube.com###entrypoint-audiovision-shorts-row
+
+! === Zenni Optical ===
+! Search bar - AI button
+www.zennioptical.com##[data-testid="ai-search-shortcut"]
+! Search bar (focused) - AI Search toggle
+www.zennioptical.com##.tw-group\/aitoggle:has([role="switch"][aria-checked="false"])
+! Search bar (focused) - Try these AI searches
+www.zennioptical.com##.tw-py-4:has([data-testid="ai-example-query"])
+! Search bar - Override placeholder text
+www.zennioptical.com#%#//scriptlet('trusted-set-attr', '.searchInput[placeholder="Search or let AI recommend frames"]', 'placeholder', 'Search glasses')
+! * Backup for non-trusted filters. The text starts as "Search glasses", but changes after page load.
+!   Ideally we'd find a way to block this without trusted filters.
+www.zennioptical.com##.searchInput[placeholder="Search or let AI recommend frames"]::placeholder {color: transparent !important}
 
 ! === Zillow ===
 ! Floating chatbot icon
@@ -9944,6 +10314,10 @@ hentairun.com,imhentai.xxx##[data-tags~="17861"]
 ! === Hentaivox (NSFW) ===
 hentaivox.com##.affil-in-content:has([data-value*="AI Porn Video"])
 
+! === ihentai (NSFW) ===
+! Header - AI Hentai
+ihentai.com##.nav-ai
+
 ! === InPorn (NSFW) ===
 ! Navbar - AI porn tag
 inporn.com##.carousel__list > .tag__item:has-text(AI)
@@ -10061,6 +10435,10 @@ www.nudevista.com##[itemprop="subjectOf"]:has([href="/?t=ai&s=t"])
 ! AI Generated category in sidebar
 ohentai.org##.interlink[href="tagsearch.php?tag=AI Generated"]
 
+! === Omega Scans (NSFW) ===
+! Latest Comic Updates - Ad to create AI Fantasy
+omegascans.org###content section .grid > .flex.flex-row.overflow-hidden:has(iframe[title="Sponsored"])
+
 ! === OOXXX (NSFW) ===
 ! AI porn
 ooxxx.com##.tag__item:has(> [href="https://candyai.gg/home2?oid=1&affid=223&source_id=ooxxx_tablink&creative_id=1"])
@@ -10136,9 +10514,6 @@ www.redtube.com##.paid_tab_element:has(> [data-label2="AI JERK OFF"], [data-labe
 ! -- https://rule34.xxx/index.php?page=post&s=list&tags=all
 ! "AI CUMSLUTS" in header nav
 rule34.xxx##li:has(> [rel="sponsored"])
-! "Filter AI posts" option
-! * Only hide if option has already been enabled
-rule34.xxx###displayOptions:has(#chkFilterAI[checked])
 ! Cookie to enable "Filter AI posts"
 rule34.xxx##+js(set-cookie-reload, filter_ai, 1)
 
@@ -10168,20 +10543,21 @@ www.sankakucomplex.com##[data-test="ai_art"]
 ! Can't block AI art from non-chan site because only a few image tags are present in the metadata.
 ! There are so many AI features, this filter is a drop in the bucket ¯\_(ツ)_/¯
 
-! -- https://chan.sankakucomplex.com/
-! Navbar, Posts > AI Artwork
-chan.sankakucomplex.com###subnavbar > li:has(> [href^="https://chan.sankakucomplex.com/?tags=sankaku_ai"])
-! Navbar, Companions
+! -- https://chan.sankakucomplex.com/ (logged in)
+! Header - Promo for Sankaku Plus
+chan.sankakucomplex.com###news-ticker:has(> [href="https://get.sankaku.plus/"])
+! Navbar - Posts > AI Artwork
+chan.sankakucomplex.com###header li:has(> [href^="https://chan.sankakucomplex.com/?tags=sankaku_ai"])
+! Navbar - Companions
 chan.sankakucomplex.com##.nav-special:has(> [href="/companions"])
 ! Floating companions window
 chan.sankakucomplex.com##.companion--draggable_element
 ! Carousel promos
 chan.sankakucomplex.com##.ai-carousel
 chan.sankakucomplex.com##.companion-carousel
-! Images tagged as AI made
-chan.sankakucomplex.com##.post-preview:has([data-auto_page~="ai-assisted"], [data-auto_page~="ai-created"], [data-auto_page~="ai-upscaled"], [data-auto_page~="ai-voiced"])
-! Sankaku subscription promo mentioning AI
-chan.sankakucomplex.com#?#.premium-carousel:has-text(" AI ")
+! Promo banner for Sankaku Plus
+! * Covers homepage, search, and post view
+chan.sankakucomplex.com##.carousel:has(h5 > [href="https://get.sankaku.plus/"])
 
 ! === Scrolller (NSFW) ===
 ! AI Jerk Off
@@ -10352,6 +10728,11 @@ vxxx.com##.ai
 ! Videos tagged AI
 wanktank.co#?#.thumb:has(> a:not([title*="kizuna ai" i]):matches-attr(title="/\bai\b/i"))
 
+! === Watch Hentai (NSFW) ===
+! -- https://watchhentai.net/3d/
+! Images with AI tag
+watchhentai.net##.item:has(.buttonextra--ai)
+
 ! === WatchPorn (NSFW) ===
 ! Header
 watchporn.to##.header__top-txt:has(> [href="https://www.ourdreamersai.com/78G5886/3QQG7/?uid=11&source_id=wptop"])
@@ -10371,7 +10752,6 @@ xanimu.com##[title="Create AI Slut"]
 xanimu.com##[title="Undress AI"]
 xanimu.com##[title="AI JERK OFF"]
 
-!=====================
 ! === xGroovy (NSFW) ===
 ! -- https://xgroovy.com/best/
 ! AI Tag
@@ -13735,11 +14115,11 @@ zdnet.com##p strong:has-text(/^Also/):upward(p)
 ||thepeoplesvoice.tv^
 ||thephoenixnewtimes.com^
 ||thetechedvocate.org^
-||tierenzyklopaedie.de
+||tierenzyklopaedie.de^
 ||topnews67.com^
 ||trimfeed.com^
 ||trumptized.com^
-||uaf.cafe
+||uaf.cafe^
 ||unitedmediapublishing.com^
 ||usnewsper.com^
 ||vatolu.com^
@@ -13751,7 +14131,9 @@ zdnet.com##p strong:has-text(/^Also/):upward(p)
 ||worldtimetodays.com^
 ||worldtimetodays.comingreport.com^
 ||yournewswire.com^
-||zleague.gg/theportal^
+||zleague.gg^
 ||collabnix.com^
 ||kartikeyasoft.com^
+||digitaloft.net^
+||dockerspot.com^
 
